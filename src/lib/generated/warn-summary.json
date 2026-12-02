@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-11-30T23:49:56.355Z",
+  "generatedAt": "2026-12-02T06:24:51.681Z",
   "coverageNote": "Real WARN notices aggregated from state feeds — structured open-data portals (TX, OR, CA) plus states parsed via biglocalnews/warn-scraper. Not every state has a WARN act or a public feed; this is a growing subset, not a national total.",
   "sourceName": "State WARN Act notices (state open-data portals)",
   "sourceUrl": "https://www.dol.gov/agencies/eta/layoffs/warn",
   "states": [
+    {
+      "code": "MD",
+      "agency": "State WARN portal (via warn-scraper)",
+      "pageUrl": "https://www.dllr.state.md.us/employment/warn.shtml",
+      "datasetUrl": "https://www.dllr.state.md.us/employment/warn.shtml",
+      "dateBasis": "mixed",
+      "noticeCount": 1303,
+      "employeesTotal": 591247,
+      "latestNotice": "2026-11-17",
+      "withNoticeDate": 1301,
+      "withEffectiveOnly": 2
+    },
     {
       "code": "GA",
       "agency": "State WARN portal (via warn-scraper)",
@@ -34,10 +46,10 @@
       "pageUrl": "https://esd.wa.gov/about-employees/WARN",
       "datasetUrl": "https://esd.wa.gov/about-employees/WARN",
       "dateBasis": "notice",
-      "noticeCount": 1548,
-      "employeesTotal": 252636,
-      "latestNotice": "2026-11-18",
-      "withNoticeDate": 1548,
+      "noticeCount": 1549,
+      "employeesTotal": 252749,
+      "latestNotice": "2026-11-27",
+      "withNoticeDate": 1549,
       "withEffectiveOnly": 0
     },
     {
@@ -70,30 +82,31 @@
       "pageUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/",
       "datasetUrl": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
       "dateBasis": "notice",
-      "noticeCount": 585,
-      "employeesTotal": 30914,
-      "latestNotice": "2026-11-18",
-      "withNoticeDate": 585,
+      "noticeCount": 613,
+      "employeesTotal": 32729,
+      "latestNotice": "2026-11-30",
+      "withNoticeDate": 613,
       "withEffectiveOnly": 0
     }
   ],
-  "stateCount": 6,
+  "stateCount": 7,
   "stateCodes": [
     "CA",
     "GA",
+    "MD",
     "NJ",
     "TX",
     "VA",
     "WA"
   ],
-  "noticeCount": 12352,
-  "employeesTotal": 1567607,
-  "employerCount": 9199,
+  "noticeCount": 13684,
+  "employeesTotal": 2160782,
+  "employerCount": 9883,
   "minNoticeDate": "1989-08-17",
-  "maxNoticeDate": "2026-11-18",
+  "maxNoticeDate": "2026-11-30",
   "yearBasisNote": "Yearly totals date each notice by the state-published notice/received date where available, and fall back to the layoff effective date for states that publish only that (e.g. New Jersey). Notices with neither date are excluded from yearly totals but included in the overall counts.",
-  "datedByNoticeDate": 10020,
-  "datedByEffectiveDate": 2321,
+  "datedByNoticeDate": 11350,
+  "datedByEffectiveDate": 2323,
   "noticesWithoutDate": 11,
   "byYear": [
     {
@@ -203,88 +216,88 @@
     },
     {
       "year": 2010,
-      "employees": 30857,
-      "notices": 245
+      "employees": 37145,
+      "notices": 287
     },
     {
       "year": 2011,
-      "employees": 35787,
-      "notices": 270
+      "employees": 41201,
+      "notices": 356
     },
     {
       "year": 2012,
-      "employees": 35358,
-      "notices": 289
+      "employees": 48485,
+      "notices": 334
     },
     {
       "year": 2013,
-      "employees": 28345,
-      "notices": 262
+      "employees": 383634,
+      "notices": 294
     },
     {
       "year": 2014,
-      "employees": 47618,
-      "notices": 312
+      "employees": 161127,
+      "notices": 341
     },
     {
       "year": 2015,
-      "employees": 51073,
-      "notices": 352
+      "employees": 54350,
+      "notices": 384
     },
     {
       "year": 2016,
-      "employees": 31998,
-      "notices": 255
+      "employees": 37159,
+      "notices": 301
     },
     {
       "year": 2017,
-      "employees": 27987,
-      "notices": 277
-    },
-    {
-      "year": 2018,
-      "employees": 33856,
-      "notices": 298
-    },
-    {
-      "year": 2019,
-      "employees": 55431,
-      "notices": 442
-    },
-    {
-      "year": 2020,
-      "employees": 284020,
-      "notices": 2467
-    },
-    {
-      "year": 2021,
-      "employees": 38635,
+      "employees": 30509,
       "notices": 313
     },
     {
+      "year": 2018,
+      "employees": 37522,
+      "notices": 342
+    },
+    {
+      "year": 2019,
+      "employees": 61107,
+      "notices": 502
+    },
+    {
+      "year": 2020,
+      "employees": 311835,
+      "notices": 2779
+    },
+    {
+      "year": 2021,
+      "employees": 41181,
+      "notices": 352
+    },
+    {
       "year": 2022,
-      "employees": 28349,
-      "notices": 242
+      "employees": 35191,
+      "notices": 311
     },
     {
       "year": 2023,
-      "employees": 62450,
-      "notices": 463
+      "employees": 69067,
+      "notices": 541
     },
     {
       "year": 2024,
-      "employees": 58369,
-      "notices": 406
+      "employees": 65650,
+      "notices": 486
     },
     {
       "year": 2025,
-      "employees": 77419,
-      "notices": 569
+      "employees": 94661,
+      "notices": 720
     },
     {
       "year": 2026,
-      "employees": 98789,
-      "notices": 998
+      "employees": 109692,
+      "notices": 1149
     },
     {
       "year": 2027,
@@ -295,163 +308,163 @@
   "byMonth": [
     {
       "month": "2024-04",
-      "employees": 4589,
-      "notices": 27
+      "employees": 5503,
+      "notices": 32
     },
     {
       "month": "2024-05",
-      "employees": 5705,
-      "notices": 33
+      "employees": 6464,
+      "notices": 44
     },
     {
       "month": "2024-06",
-      "employees": 8774,
-      "notices": 45
+      "employees": 10398,
+      "notices": 52
     },
     {
       "month": "2024-07",
-      "employees": 3167,
-      "notices": 31
+      "employees": 3344,
+      "notices": 34
     },
     {
       "month": "2024-08",
-      "employees": 3944,
-      "notices": 57
+      "employees": 4289,
+      "notices": 62
     },
     {
       "month": "2024-09",
-      "employees": 3722,
-      "notices": 29
+      "employees": 3932,
+      "notices": 31
     },
     {
       "month": "2024-10",
-      "employees": 2567,
-      "notices": 19
+      "employees": 3101,
+      "notices": 22
     },
     {
       "month": "2024-11",
-      "employees": 4929,
-      "notices": 40
-    },
-    {
-      "month": "2024-12",
-      "employees": 5815,
-      "notices": 25
-    },
-    {
-      "month": "2025-01",
-      "employees": 3340,
-      "notices": 27
-    },
-    {
-      "month": "2025-02",
-      "employees": 5158,
-      "notices": 33
-    },
-    {
-      "month": "2025-03",
-      "employees": 5429,
-      "notices": 51
-    },
-    {
-      "month": "2025-04",
-      "employees": 3563,
-      "notices": 33
-    },
-    {
-      "month": "2025-05",
-      "employees": 7504,
-      "notices": 66
-    },
-    {
-      "month": "2025-06",
-      "employees": 6342,
-      "notices": 43
-    },
-    {
-      "month": "2025-07",
-      "employees": 6767,
-      "notices": 78
-    },
-    {
-      "month": "2025-08",
-      "employees": 3477,
+      "employees": 5927,
       "notices": 47
     },
     {
-      "month": "2025-09",
-      "employees": 11454,
-      "notices": 46
+      "month": "2024-12",
+      "employees": 6067,
+      "notices": 32
     },
     {
-      "month": "2025-10",
-      "employees": 15699,
-      "notices": 81
-    },
-    {
-      "month": "2025-11",
-      "employees": 5306,
-      "notices": 38
-    },
-    {
-      "month": "2025-12",
-      "employees": 3380,
-      "notices": 26
-    },
-    {
-      "month": "2026-01",
-      "employees": 9052,
-      "notices": 38
-    },
-    {
-      "month": "2026-02",
-      "employees": 5557,
-      "notices": 41
-    },
-    {
-      "month": "2026-03",
-      "employees": 5023,
-      "notices": 48
-    },
-    {
-      "month": "2026-04",
-      "employees": 6378,
+      "month": "2025-01",
+      "employees": 4003,
       "notices": 39
     },
     {
+      "month": "2025-02",
+      "employees": 6663,
+      "notices": 45
+    },
+    {
+      "month": "2025-03",
+      "employees": 9978,
+      "notices": 74
+    },
+    {
+      "month": "2025-04",
+      "employees": 3860,
+      "notices": 44
+    },
+    {
+      "month": "2025-05",
+      "employees": 8010,
+      "notices": 71
+    },
+    {
+      "month": "2025-06",
+      "employees": 6778,
+      "notices": 53
+    },
+    {
+      "month": "2025-07",
+      "employees": 7434,
+      "notices": 88
+    },
+    {
+      "month": "2025-08",
+      "employees": 4255,
+      "notices": 62
+    },
+    {
+      "month": "2025-09",
+      "employees": 11876,
+      "notices": 59
+    },
+    {
+      "month": "2025-10",
+      "employees": 16347,
+      "notices": 92
+    },
+    {
+      "month": "2025-11",
+      "employees": 11461,
+      "notices": 56
+    },
+    {
+      "month": "2025-12",
+      "employees": 3996,
+      "notices": 37
+    },
+    {
+      "month": "2026-01",
+      "employees": 10138,
+      "notices": 50
+    },
+    {
+      "month": "2026-02",
+      "employees": 6194,
+      "notices": 54
+    },
+    {
+      "month": "2026-03",
+      "employees": 5638,
+      "notices": 66
+    },
+    {
+      "month": "2026-04",
+      "employees": 7742,
+      "notices": 54
+    },
+    {
       "month": "2026-05",
-      "employees": 7136,
-      "notices": 43
+      "employees": 8151,
+      "notices": 51
     },
     {
       "month": "2026-06",
-      "employees": 3680,
-      "notices": 36
+      "employees": 3845,
+      "notices": 44
     },
     {
       "month": "2026-07",
-      "employees": 7742,
-      "notices": 105
+      "employees": 8565,
+      "notices": 116
     },
     {
       "month": "2026-08",
-      "employees": 9675,
-      "notices": 169
+      "employees": 10547,
+      "notices": 181
     },
     {
       "month": "2026-09",
-      "employees": 22895,
-      "notices": 175
+      "employees": 23154,
+      "notices": 181
     },
     {
       "month": "2026-10",
-      "employees": 15150,
-      "notices": 137
+      "employees": 16579,
+      "notices": 151
     },
     {
       "month": "2026-11",
-      "employees": 5161,
-      "notices": 155
+      "employees": 7799,
+      "notices": 189
     },
     {
       "month": "2026-12",
@@ -599,9 +612,14 @@
     ],
     "CA": [
       {
+        "year": 2023,
+        "employees": 51,
+        "notices": 4
+      },
+      {
         "year": 2026,
-        "employees": 30914,
-        "notices": 585
+        "employees": 32678,
+        "notices": 609
       }
     ],
     "WA": [
@@ -717,8 +735,95 @@
       },
       {
         "year": 2026,
-        "employees": 29245,
-        "notices": 137
+        "employees": 29358,
+        "notices": 138
+      }
+    ],
+    "MD": [
+      {
+        "year": 2010,
+        "employees": 6288,
+        "notices": 42
+      },
+      {
+        "year": 2011,
+        "employees": 5414,
+        "notices": 86
+      },
+      {
+        "year": 2012,
+        "employees": 13127,
+        "notices": 45
+      },
+      {
+        "year": 2013,
+        "employees": 355289,
+        "notices": 32
+      },
+      {
+        "year": 2014,
+        "employees": 113509,
+        "notices": 29
+      },
+      {
+        "year": 2015,
+        "employees": 3277,
+        "notices": 32
+      },
+      {
+        "year": 2016,
+        "employees": 5161,
+        "notices": 46
+      },
+      {
+        "year": 2017,
+        "employees": 2522,
+        "notices": 36
+      },
+      {
+        "year": 2018,
+        "employees": 3666,
+        "notices": 44
+      },
+      {
+        "year": 2019,
+        "employees": 5676,
+        "notices": 60
+      },
+      {
+        "year": 2020,
+        "employees": 27815,
+        "notices": 312
+      },
+      {
+        "year": 2021,
+        "employees": 2546,
+        "notices": 39
+      },
+      {
+        "year": 2022,
+        "employees": 6842,
+        "notices": 69
+      },
+      {
+        "year": 2023,
+        "employees": 6566,
+        "notices": 74
+      },
+      {
+        "year": 2024,
+        "employees": 7281,
+        "notices": 80
+      },
+      {
+        "year": 2025,
+        "employees": 17242,
+        "notices": 151
+      },
+      {
+        "year": 2026,
+        "employees": 9026,
+        "notices": 126
       }
     ],
     "VA": [
