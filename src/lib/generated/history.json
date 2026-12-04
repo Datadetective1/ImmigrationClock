@@ -1,6 +1,6 @@
 {
   "note": "Real historical archive. cbpNationwideYtd is the cumulative nationwide encounters year-to-date at each CBP monthly release (summed from CBP's published CSVs). Appended on each scheduled refresh.",
-  "lastUpdated": "2026-12-04T08:26:43.800Z",
+  "lastUpdated": "2026-12-04T19:31:48.432Z",
   "cbpNationwideYtd": [
     {
       "period": "October 2025",
