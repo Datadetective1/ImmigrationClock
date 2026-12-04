@@ -91,6 +91,13 @@
       "audienceId": "84934be1-58ef-41f1-8680-3cd665df4d32",
       "broadcastId": "b0d66442-993c-411d-9bb1-77ac79cf5b13",
       "sentAt": "2026-11-26T22:43:11.372Z"
+    },
+    {
+      "issueId": "weekly-en-2026-12-04",
+      "locale": "en",
+      "audienceId": "84934be1-58ef-41f1-8680-3cd665df4d32",
+      "broadcastId": "0e3ff833-a25f-4aa6-8620-0d3d352c8c76",
+      "sentAt": "2026-12-04T08:27:16.533Z"
     }
   ]
 }
