@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:00:51.533Z",
+  "generatedAt": "2026-12-04T08:26:47.343Z",
   "coverageNote": "Real WARN notices aggregated from state feeds — structured open-data portals (TX, OR, CA) plus states parsed via biglocalnews/warn-scraper. Not every state has a WARN act or a public feed; this is a growing subset, not a national total.",
   "sourceName": "State WARN Act notices (state open-data portals)",
   "sourceUrl": "https://www.dol.gov/agencies/eta/layoffs/warn",
@@ -82,10 +82,10 @@
       "pageUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/",
       "datasetUrl": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
       "dateBasis": "notice",
-      "noticeCount": 613,
-      "employeesTotal": 32729,
-      "latestNotice": "2026-11-30",
-      "withNoticeDate": 613,
+      "noticeCount": 631,
+      "employeesTotal": 34212,
+      "latestNotice": "2026-12-02",
+      "withNoticeDate": 631,
       "withEffectiveOnly": 0
     }
   ],
@@ -99,13 +99,13 @@
     "VA",
     "WA"
   ],
-  "noticeCount": 13684,
-  "employeesTotal": 2160782,
-  "employerCount": 9883,
+  "noticeCount": 13702,
+  "employeesTotal": 2162265,
+  "employerCount": 9894,
   "minNoticeDate": "1989-08-17",
-  "maxNoticeDate": "2026-11-30",
+  "maxNoticeDate": "2026-12-02",
   "yearBasisNote": "Yearly totals date each notice by the state-published notice/received date where available, and fall back to the layoff effective date for states that publish only that (e.g. New Jersey). Notices with neither date are excluded from yearly totals but included in the overall counts.",
-  "datedByNoticeDate": 11350,
+  "datedByNoticeDate": 11368,
   "datedByEffectiveDate": 2323,
   "noticesWithoutDate": 11,
   "byYear": [
@@ -296,8 +296,8 @@
     },
     {
       "year": 2026,
-      "employees": 109692,
-      "notices": 1149
+      "employees": 111175,
+      "notices": 1167
     },
     {
       "year": 2027,
@@ -463,13 +463,13 @@
     },
     {
       "month": "2026-11",
-      "employees": 7799,
-      "notices": 189
+      "employees": 8847,
+      "notices": 202
     },
     {
       "month": "2026-12",
-      "employees": 1340,
-      "notices": 12
+      "employees": 1775,
+      "notices": 17
     },
     {
       "month": "2027-01",
@@ -618,8 +618,8 @@
       },
       {
         "year": 2026,
-        "employees": 32678,
-        "notices": 609
+        "employees": 34161,
+        "notices": 627
       }
     ],
     "WA": [

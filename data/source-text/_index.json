@@ -3871,6 +3871,15 @@
       "retrievedAt": "2026-11-21",
       "adapter": "federal-register@2"
     },
+    "federal_register:2026-24450": {
+      "id": "federal_register:2026-24450",
+      "file": "federal_register_2026-24450.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/03/2026-24450.txt",
+      "contentHash": "sha256:a2299ea043aacc3fcf058b8552d526b8da3054146480654a394715b47fe87509",
+      "characters": 6116,
+      "retrievedAt": "2026-12-04",
+      "adapter": "federal-register@2"
+    },
     "federal_register:C1-2026-09289": {
       "id": "federal_register:C1-2026-09289",
       "file": "federal_register_C1-2026-09289.txt",

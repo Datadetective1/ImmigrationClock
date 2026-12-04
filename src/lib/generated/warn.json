@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:00:51.533Z",
+  "generatedAt": "2026-12-04T08:26:47.343Z",
   "coverageNote": "Real WARN notices aggregated from state feeds — structured open-data portals (TX, OR, CA) plus states parsed via biglocalnews/warn-scraper. Not every state has a WARN act or a public feed; this is a growing subset, not a national total.",
   "states": [
     {
@@ -80,19 +80,19 @@
       "pageUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/",
       "datasetUrl": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
       "dateBasis": "notice",
-      "noticeCount": 613,
-      "employeesTotal": 32729,
-      "latestNotice": "2026-11-30",
-      "withNoticeDate": 613,
+      "noticeCount": 631,
+      "employeesTotal": 34212,
+      "latestNotice": "2026-12-02",
+      "withNoticeDate": 631,
       "withEffectiveOnly": 0
     }
   ],
   "stateCount": 7,
-  "noticeCount": 13684,
-  "employeesTotal": 2160782,
-  "employerCount": 9883,
+  "noticeCount": 13702,
+  "employeesTotal": 2162265,
+  "employerCount": 9894,
   "minNoticeDate": "1989-08-17",
-  "maxNoticeDate": "2026-11-30",
+  "maxNoticeDate": "2026-12-02",
   "byEmployer": [
     {
       "normalized": "MARRIOTT INTERNATIONAL",
@@ -1467,6 +1467,20 @@
       "latestNotice": "2022-06-28"
     },
     {
+      "normalized": "MENZIES AVIATION",
+      "name": "Menzies Aviation",
+      "slug": "menzies-aviation",
+      "notices": 7,
+      "employees": 1524,
+      "states": [
+        "CA",
+        "GA",
+        "MD",
+        "WA"
+      ],
+      "latestNotice": "2026-12-02"
+    },
+    {
       "normalized": "TRANSDEV",
       "name": "Transdev Services, Inc",
       "slug": "transdev-services-inc",
@@ -1541,20 +1555,6 @@
         "WA"
       ],
       "latestNotice": "2026-08-28"
-    },
-    {
-      "normalized": "MENZIES AVIATION",
-      "name": "Menzies Aviation",
-      "slug": "menzies-aviation",
-      "notices": 6,
-      "employees": 1484,
-      "states": [
-        "CA",
-        "GA",
-        "MD",
-        "WA"
-      ],
-      "latestNotice": "2026-11-13"
     },
     {
       "normalized": "NORVERGENCE",
@@ -5444,6 +5444,19 @@
       "latestNotice": "2020-01-13"
     },
     {
+      "normalized": "FEDERAL EXPRESS",
+      "name": "Federal Express Corporation",
+      "slug": "federal-express-corporation",
+      "notices": 10,
+      "employees": 571,
+      "states": [
+        "CA",
+        "MD",
+        "NJ"
+      ],
+      "latestNotice": "2026-11-30"
+    },
+    {
       "normalized": "COLUMBIA REACH CHIAWANA ORCHARDS",
       "name": "Columbia Reach Chiawana Orchards",
       "slug": "columbia-reach-chiawana-orchards",
@@ -7513,6 +7526,19 @@
         "GA"
       ],
       "latestNotice": "2000-03-29"
+    },
+    {
+      "normalized": "ECLIPSE ADVANTAGE",
+      "name": "Eclipse Advantage, LLC",
+      "slug": "eclipse-advantage-llc",
+      "notices": 7,
+      "employees": 440,
+      "states": [
+        "CA",
+        "GA",
+        "MD"
+      ],
+      "latestNotice": "2026-11-30"
     },
     {
       "normalized": "THE DRESS BARN ; DBX A SUBSIDIARY OF THE DRESS BARN ; ASCENA RETAIL GROUP",
@@ -11124,19 +11150,6 @@
         "WA"
       ],
       "latestNotice": "2011-06-15"
-    },
-    {
-      "normalized": "ECLIPSE ADVANTAGE",
-      "name": "Eclipse Advantage, LLC",
-      "slug": "eclipse-advantage-llc",
-      "notices": 6,
-      "employees": 330,
-      "states": [
-        "CA",
-        "GA",
-        "MD"
-      ],
-      "latestNotice": "2026-11-04"
     },
     {
       "normalized": "PARADISE LAGARDERE",
@@ -17114,6 +17127,17 @@
       "latestNotice": "1999-03-24"
     },
     {
+      "normalized": "CHAPALA BERRY FARMS",
+      "name": "Chapala Berry Farms, Inc.",
+      "slug": "chapala-berry-farms-inc",
+      "notices": 1,
+      "employees": 228,
+      "states": [
+        "CA"
+      ],
+      "latestNotice": "2026-12-02"
+    },
+    {
       "normalized": "VENTECH",
       "name": "Ventech Solutions, Inc.",
       "slug": "ventech-solutions-inc",
@@ -19041,19 +19065,6 @@
         "GA"
       ],
       "latestNotice": "1998-07-20"
-    },
-    {
-      "normalized": "FEDERAL EXPRESS",
-      "name": "Federal Express Corporation",
-      "slug": "federal-express-corporation",
-      "notices": 5,
-      "employees": 209,
-      "states": [
-        "CA",
-        "MD",
-        "NJ"
-      ],
-      "latestNotice": "2026-08-03"
     },
     {
       "normalized": "BRIARWOOD CARE REHABILITATION CENTER",
@@ -30536,6 +30547,17 @@
       "latestNotice": "2026-12-07"
     },
     {
+      "normalized": "FEDERAL EXPRESS - ROWLAND HEIGHTS",
+      "name": "Federal Express Corporation - Rowland Heights",
+      "slug": "federal-express-corporation-rowland-heights",
+      "notices": 1,
+      "employees": 142,
+      "states": [
+        "CA"
+      ],
+      "latestNotice": "2026-11-30"
+    },
+    {
       "normalized": "WORKDAY",
       "name": "Workday Inc.",
       "slug": "workday-inc",
@@ -41816,6 +41838,17 @@
       "latestNotice": "1996-01-12"
     },
     {
+      "normalized": "FEDERAL EXPRESS - SANTA FE",
+      "name": "Federal Express Corporation - Santa Fe",
+      "slug": "federal-express-corporation-santa-fe",
+      "notices": 1,
+      "employees": 106,
+      "states": [
+        "CA"
+      ],
+      "latestNotice": "2026-11-30"
+    },
+    {
       "normalized": "BALOIAN FARMS",
       "name": "Baloian Farms",
       "slug": "baloian-farms",
@@ -43689,6 +43722,17 @@
         "GA"
       ],
       "latestNotice": "1996-05-28"
+    },
+    {
+      "normalized": "WCP WEST COAST GLASS",
+      "name": "WCP West Coast Glass LLC",
+      "slug": "wcp-west-coast-glass-llc",
+      "notices": 1,
+      "employees": 101,
+      "states": [
+        "CA"
+      ],
+      "latestNotice": "2026-11-30"
     },
     {
       "normalized": "JVS SOCAL",
@@ -46595,6 +46639,17 @@
         "GA"
       ],
       "latestNotice": "1996-01-08"
+    },
+    {
+      "normalized": "FAMILY TREE SERVICE",
+      "name": "Family Tree Service, INc.",
+      "slug": "family-tree-service-inc",
+      "notices": 1,
+      "employees": 96,
+      "states": [
+        "CA"
+      ],
+      "latestNotice": "2026-11-30"
     },
     {
       "normalized": "ONPOINT LOGISTICS",
@@ -52896,6 +52951,17 @@
       "latestNotice": "1995-12-11"
     },
     {
+      "normalized": "NATIONAL DISTBRIBUTION CENTERS",
+      "name": "National Distbribution Centers, LLC",
+      "slug": "national-distbribution-centers-llc",
+      "notices": 1,
+      "employees": 83,
+      "states": [
+        "CA"
+      ],
+      "latestNotice": "2026-12-01"
+    },
+    {
       "normalized": "HAYNES FURNITURE",
       "name": "Haynes Furniture Company Inc.",
       "slug": "haynes-furniture-company-inc",
@@ -54479,6 +54545,17 @@
         "GA"
       ],
       "latestNotice": "2002-07-29"
+    },
+    {
+      "normalized": "HOT 8 YOGA",
+      "name": "Hot 8 Yoga LLC",
+      "slug": "hot-8-yoga-llc",
+      "notices": 1,
+      "employees": 80,
+      "states": [
+        "CA"
+      ],
+      "latestNotice": "2026-12-01"
     },
     {
       "normalized": "BEACHBODY",
@@ -56131,6 +56208,17 @@
         "GA"
       ],
       "latestNotice": "1995-04-18"
+    },
+    {
+      "normalized": "FEDERAL EXPRESS - GARDENA",
+      "name": "Federal Express Corporation - Gardena",
+      "slug": "federal-express-corporation-gardena",
+      "notices": 1,
+      "employees": 78,
+      "states": [
+        "CA"
+      ],
+      "latestNotice": "2026-11-30"
     },
     {
       "normalized": "CRINETICS PHARMACEUTICALS",
@@ -78038,6 +78126,17 @@
         "GA"
       ],
       "latestNotice": "1990-06-18"
+    },
+    {
+      "normalized": "SEMPRA",
+      "name": "Sempra Services Corporation",
+      "slug": "sempra-services-corporation",
+      "notices": 1,
+      "employees": 48,
+      "states": [
+        "CA"
+      ],
+      "latestNotice": "2026-11-17"
     },
     {
       "normalized": "ECHOSTAR (GERMANTOWN EXM FACILITY)",
@@ -100288,6 +100387,17 @@
       "latestNotice": "2007-05-23"
     },
     {
+      "normalized": "FEDERAL EXPRESS - RIDGECREST",
+      "name": "Federal Express Corporation - Ridgecrest",
+      "slug": "federal-express-corporation-ridgecrest",
+      "notices": 1,
+      "employees": 5,
+      "states": [
+        "CA"
+      ],
+      "latestNotice": "2026-11-30"
+    },
+    {
       "normalized": "TIDALHEALTH PRIMARY CARE",
       "name": "TidalHealth Primary Care",
       "slug": "tidalhealth-primary-care",
@@ -101909,6 +102019,17 @@
         "GA"
       ],
       "latestNotice": "2000-04-19"
+    },
+    {
+      "normalized": "ROSEVILLE FACIAL PLASTIC SURGERY",
+      "name": "Roseville Facial Plastic Surgery",
+      "slug": "roseville-facial-plastic-surgery",
+      "notices": 1,
+      "employees": 4,
+      "states": [
+        "CA"
+      ],
+      "latestNotice": "2026-12-02"
     },
     {
       "normalized": "UNIVERSITY OF SOUTHERN CALIFORNIA (HC3)",
@@ -109877,6 +109998,66 @@
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
+      "employer": "Roseville Facial Plastic Surgery",
+      "normalized": "ROSEVILLE FACIAL PLASTIC SURGERY",
+      "city": "Roseville",
+      "county": "Placer",
+      "state": "CA",
+      "noticeDate": "2026-12-02",
+      "effectiveDate": "2027-01-29",
+      "employees": 4,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Menzies Aviation",
+      "normalized": "MENZIES AVIATION",
+      "city": "Los Angeles",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-12-02",
+      "effectiveDate": "2027-01-31",
+      "employees": 40,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Chapala Berry Farms, Inc.",
+      "normalized": "CHAPALA BERRY FARMS",
+      "city": "Watsonville",
+      "county": "Santa Cruz",
+      "state": "CA",
+      "noticeDate": "2026-12-02",
+      "effectiveDate": "2027-01-31",
+      "employees": 228,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Hot 8 Yoga LLC",
+      "normalized": "HOT 8 YOGA",
+      "city": "Los Angeles",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-12-01",
+      "effectiveDate": "2027-02-01",
+      "employees": 80,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "National Distbribution Centers, LLC",
+      "normalized": "NATIONAL DISTBRIBUTION CENTERS",
+      "city": "Torrance",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-12-01",
+      "effectiveDate": "2027-01-30",
+      "employees": 83,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
       "employer": "Psychemedics Corporation",
       "normalized": "PSYCHEMEDICS",
       "city": "Culver City",
@@ -109898,6 +110079,150 @@
       "effectiveDate": "2027-01-31",
       "employees": 58,
       "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Federal Express Corporation - Ridgecrest",
+      "normalized": "FEDERAL EXPRESS - RIDGECREST",
+      "city": "Ridgecrest",
+      "county": "Kern",
+      "state": "CA",
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2027-02-01",
+      "employees": 5,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Federal Express Corporation",
+      "normalized": "FEDERAL EXPRESS",
+      "city": "Signal Hill",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2027-03-01",
+      "employees": 89,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Federal Express Corporation",
+      "normalized": "FEDERAL EXPRESS",
+      "city": "Los Angeles",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2027-03-01",
+      "employees": 126,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Federal Express Corporation - Rowland Heights",
+      "normalized": "FEDERAL EXPRESS - ROWLAND HEIGHTS",
+      "city": "Rowland Heights",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2027-03-01",
+      "employees": 142,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Federal Express Corporation - Santa Fe",
+      "normalized": "FEDERAL EXPRESS - SANTA FE",
+      "city": "Santa Fe Springs",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2027-03-01",
+      "employees": 106,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "WCP West Coast Glass LLC",
+      "normalized": "WCP WEST COAST GLASS",
+      "city": "Cerritos",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2027-01-29",
+      "employees": 101,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Federal Express Corporation - Gardena",
+      "normalized": "FEDERAL EXPRESS - GARDENA",
+      "city": "Gardena",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2027-03-01",
+      "employees": 78,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Family Tree Service, INc.",
+      "normalized": "FAMILY TREE SERVICE",
+      "city": "Laytonville",
+      "county": "Mendocino",
+      "state": "CA",
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2027-01-29",
+      "employees": 96,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Federal Express Corporation",
+      "normalized": "FEDERAL EXPRESS",
+      "city": "San Luis Obispo",
+      "county": "San Luis Obispo",
+      "state": "CA",
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2027-02-01",
+      "employees": 37,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Federal Express Corporation",
+      "normalized": "FEDERAL EXPRESS",
+      "city": "Santa Maria",
+      "county": "Santa Barbara",
+      "state": "CA",
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2027-02-01",
+      "employees": 36,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Eclipse Advantage, LLC",
+      "normalized": "ECLIPSE ADVANTAGE",
+      "city": "Torrance",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2027-01-29",
+      "employees": 110,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Federal Express Corporation",
+      "normalized": "FEDERAL EXPRESS",
+      "city": "Oxnard",
+      "county": "Ventura",
+      "state": "CA",
+      "noticeDate": "2026-11-30",
+      "effectiveDate": "2027-02-01",
+      "employees": 74,
+      "layoffType": "Closure Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
@@ -110305,6 +110630,18 @@
       "noticeDate": "2026-11-17",
       "effectiveDate": "2027-01-19",
       "employees": 121,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Sempra Services Corporation",
+      "normalized": "SEMPRA",
+      "city": "San Diego",
+      "county": "San Diego",
+      "state": "CA",
+      "noticeDate": "2026-11-17",
+      "effectiveDate": "2027-01-18",
+      "employees": 48,
       "layoffType": "Layoff Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
