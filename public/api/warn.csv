@@ -1,5 +1,6 @@
 employer,normalized,city,county,state,noticeDate,effectiveDate,employees,layoffType,sourceUrl
 "EWC Controls, LLC",EWC CONTROLS,Englishtown,,NJ,,2027-04-01,71,,https://www.nj.gov/labor/employer-services/warn/
+Securitas Security Services,SECURITAS SECURITY,Parsippany,,NJ,,2027-03-31,106,,https://www.nj.gov/labor/employer-services/warn/
 Novo Nordisk,NOVO NORDISK,Plainsboro,,NJ,,2027-02-17,215,,https://www.nj.gov/labor/employer-services/warn/
 Vonage Holdings,VONAGE HOLDINGS,Holmdel,,NJ,,2027-02-16,84,,https://www.nj.gov/labor/employer-services/warn/
 "RWJ Barnabas Health, Inc",RWJ BARNABAS HEALTH,West Orange,,NJ,,2027-02-16,106,,https://www.nj.gov/labor/employer-services/warn/
@@ -29,8 +30,12 @@ Optum,OPTUM,Basking Ridge,,NJ,,2026-12-07,57,,https://www.nj.gov/labor/employer-
 Roseville Facial Plastic Surgery,ROSEVILLE FACIAL PLASTIC SURGERY,Roseville,Placer,CA,2026-12-02,2027-01-29,4,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 Menzies Aviation,MENZIES AVIATION,Los Angeles,Los Angeles,CA,2026-12-02,2027-01-31,40,Layoff Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 "Chapala Berry Farms, Inc.",CHAPALA BERRY FARMS,Watsonville,Santa Cruz,CA,2026-12-02,2027-01-31,228,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
+James River Insurance,JAMES RIVER INSURANCE,Richmond VA,,VA,2026-12-02,,17,Layoff,https://www.vec.virginia.gov/warn-notices
+Milgard Windows and Doors,MILGARD WINDOWS AND DOORS,Fife,,WA,2026-12-02,2027-02-12,131,Permanent,https://esd.wa.gov/about-employees/WARN
+SSP America,SSP AMERICA,Seattle,,WA,2026-12-02,2027-01-31,70,Temporary,https://esd.wa.gov/about-employees/WARN
 Hot 8 Yoga LLC,HOT 8 YOGA,Los Angeles,Los Angeles,CA,2026-12-01,2027-02-01,80,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 "National Distbribution Centers, LLC",NATIONAL DISTBRIBUTION CENTERS,Torrance,Los Angeles,CA,2026-12-01,2027-01-30,83,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
+Leidos,LEIDOS,Ashburn VA,,VA,2026-12-01,,84,Layoff,https://www.vec.virginia.gov/warn-notices
 Psychemedics Corporation,PSYCHEMEDICS,Culver City,Los Angeles,CA,2026-11-30,2027-01-29,60,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 "Step Up on Second Street, Inc.",STEP UP ON SECOND STREET,San Bernardino,San Bernardino,CA,2026-11-30,2027-01-31,58,Layoff Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 Federal Express Corporation - Ridgecrest,FEDERAL EXPRESS - RIDGECREST,Ridgecrest,Kern,CA,2026-11-30,2027-02-01,5,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
@@ -49,6 +54,7 @@ Prudential Insurance Company of America,PRUDENTIAL INSURANCE OF AMERICA,Newark,,
 Fred Meyer,FRED MEYER,Tacoma,,WA,2026-11-27,2027-01-31,113,Permanent,https://esd.wa.gov/about-employees/WARN
 "DesigneRx Pharmaceuticals, Inc.",DESIGNERX PHARMACEUTICALS,Vacaville,Solano,CA,2026-11-25,2027-01-26,15,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 UBS,UBS,Weehawken,,NJ,,2026-11-25,41,,https://www.nj.gov/labor/employer-services/warn/
+Owens &amp; Minor (Avid Medical LLC),OWENS AMP; MINOR (AVID MEDICAL ),Toano VA,,VA,2026-11-24,,419,Closure,https://www.vec.virginia.gov/warn-notices
 CANUS LLC,CANUS,Laguna Niguel,Orange,CA,2026-11-23,2027-01-25,67,Layoff Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 CANUS Services LLC,CANUS,Laguna Niguel,Orange,CA,2026-11-23,2027-01-25,326,Layoff Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 "CALINC Services, Inc.",CALINC,Vacaville,Solano,CA,2026-11-23,2027-01-25,137,Layoff Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
@@ -117,6 +123,7 @@ TidalHealth Primary Care,TIDALHEALTH PRIMARY CARE,"3304 Hayman Drive, Federalsbu
 "Weil, Gotshal & Manges LLP",WEIL GOTSHAL MANGES,Redwood Shores,San Mateo,CA,2026-11-10,2027-02-04,78,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 Ryder - 980 E Louise,RYDER - 980 E LOUISE,Lathrop,San Joaquin,CA,2026-11-10,2027-01-10,73,Layoff Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 Ryder - 500 E. Louise Ave.,RYDER - 500 E LOUISE AVE,Lathrop,San Joaquin,CA,2026-11-10,2027-01-10,10,Layoff Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
+Wells Fargo,WELLS FARGO,Roanoke VA,,VA,2026-11-10,,88,Layoff,https://www.vec.virginia.gov/warn-notices
 "Wright Tree Service of the West, Inc. (32134 Auberry Rd)",WRIGHT TREE SERVICE OF THE WEST (32134 AUBERRY RD),Auberry,Fresno,CA,2026-11-09,2026-11-09,54,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 "Wright Tree Service of the West, Inc. (270 N See Vee Ln)",WRIGHT TREE SERVICE OF THE WEST (270 N SEE VEE LN),Bishop,Inyo,CA,2026-11-09,2026-11-09,9,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 "Wright Tree Service of the West, Inc. (4571 Lake Isabella Blvd)",WRIGHT TREE SERVICE OF THE WEST (4571 LAKE ISABELLA BLVD),Lake Isabella,Kern,CA,2026-11-09,2026-11-09,19,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
@@ -282,7 +289,6 @@ Cepheid (B7+),CEPHEID (B7+),Sunnyvale,Santa Clara,CA,2026-10-28,2026-12-28,1,Lay
 Cepheid (Remote),CEPHEID (REMOTE),Sunnyvale,Santa Clara,CA,2026-10-28,2026-12-28,5,Layoff Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 Raley's,RALEY'S,Rohnert Park,Sonoma,CA,2026-10-28,2026-12-13,3,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 Buitoni,BUITONI,Danville VA,,VA,2026-10-28,,251,Closure,https://www.vec.virginia.gov/warn-notices
-Wells Fargo,WELLS FARGO,Roanoke VA,,VA,2026-10-28,,88,Layoff,https://www.vec.virginia.gov/warn-notices
 NIC Global Manufacturing Solutions,NIC GLOBAL MANUFACTURING,Woodinville,,WA,2026-10-28,2027-01-18,103,Permanent,https://esd.wa.gov/about-employees/WARN
 Double M Orchards,DOUBLE M ORCHARDS,Quincy,,WA,2026-10-28,2026-12-18,220,Temporary,https://esd.wa.gov/about-employees/WARN
 "Frontapp, Inc.",FRONTAPP,San Francisco,San Francisco,CA,2026-10-27,2026-10-27,53,Layoff Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
@@ -382,7 +388,6 @@ Baloian Farms,BALOIAN FARMS,Fresno,Fresno,CA,2026-10-01,2026-10-30,106,Layoff Te
 "Headquarters Hotel Mgmt, LLC d/b/a Sheraton Atlantic City Convention Center Hotel",HEADQUARTERS HOTEL MGMT D/B/A SHERATON ATLANTIC CITY CONVENTION CENTER HOTEL,Atlantic City,,NJ,,2026-10-01,99,,https://www.nj.gov/labor/employer-services/warn/
 Fusion Transport LLC,FUSION TRANSPORT,Piscataway,,NJ,,2026-10-01,79,,https://www.nj.gov/labor/employer-services/warn/
 Sumitomo Mitsui Banking Corporation,SUMITOMO MITSUI BANKING,Jersey City,,NJ,,2026-10-01,76,,https://www.nj.gov/labor/employer-services/warn/
-James River Insurance,JAMES RIVER INSURANCE,Richmond VA,,VA,2026-10-01,,19,Layoff,https://www.vec.virginia.gov/warn-notices
 Manson Growers LLC,MANSON GROWERS,Manson,,WA,2026-10-01,2026-10-01,275,Permanent,https://esd.wa.gov/about-employees/WARN
 DLVR (A Corp),DLVR (A ),Culver City,Los Angeles,CA,2026-09-30,2026-12-04,60,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 "Monroe Operations, LLC, dba Newport Healthcare - Pimlico",MONROE OPERATIONS DBA NEWPORT HEALTHCARE - PIMLICO,Moorpark,Ventura,CA,2026-09-30,2026-09-30,3,Layoff Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
@@ -429,7 +434,6 @@ Corteva Agriscience LLC,CORTEVA AGRISCIENCE,Pittsburg,Contra Costa,CA,2026-09-28
 McKinley Paper and Packaging Company,MCKINLEY PAPER AND PACKAGING,Cerritos,Los Angeles,CA,2026-09-28,2026-11-30,45,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 "LifeBridge Suburban Staffing, LLC (LBSS)",LIFEBRIDGE SUBURBAN STAFFING (LBSS),"2021-B Emmorton Road, Suite 110 Bel Air, MD 21015",,MD,2026-09-28,2026-09-30,12,Plant Closure Note: Performing work at the Cardiovascular Associates of Maryland),https://www.dllr.state.md.us/employment/warn.shtml
 Kay and Associates Inc,KAY AND ASSOCIATES,Virginia Beach VA,,VA,2026-09-28,,51,Layoff,https://www.vec.virginia.gov/warn-notices
-Leidos,LEIDOS,Ashburn VA,,VA,2026-09-28,,84,Layoff,https://www.vec.virginia.gov/warn-notices
 "FirstFruits, LLC",FIRSTFRUITS,Prescott,,WA,2026-09-28,2026-11-18,1200,Temporary,https://esd.wa.gov/about-employees/WARN
 Maverick Washington LLC / Chips Casino,MAVERICK WASHINGTON / CHIPS CASINO,Lakewood,,WA,2026-09-28,2026-11-30,131,Permanent,https://esd.wa.gov/about-employees/WARN
 Maverick Washington LLC / Macau Casino,MAVERICK WASHINGTON / MACAU CASINO,Lakewood,,WA,2026-09-28,2026-11-30,106,Permanent,https://esd.wa.gov/about-employees/WARN
@@ -496,7 +500,6 @@ PeaceHealth,PEACEHEALTH,"Clark, Skagit, and Whatcom Counties",,WA,2026-09-17,202
 Sagemoor Group Management Services Inc,SAGEMOOR GROUP MANAGEMENT,"Yakima, Franklin, and Adams Counties",,WA,2026-09-17,2026-11-14,443,Permanent,https://esd.wa.gov/about-employees/WARN
 Maya Cinemas Fresno 16,MAYA CINEMAS FRESNO 16,Fresno,Fresno,CA,2026-09-16,2026-09-15,86,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 "Wonder Group, Inc.",WONDER GROUP,Parsippany,,NJ,,2026-09-16,533,,https://www.nj.gov/labor/employer-services/warn/
-Owens &amp; Minor (Avid Medical LLC),OWENS AMP; MINOR (AVID MEDICAL ),Toano VA,,VA,2026-09-16,,419,Closure,https://www.vec.virginia.gov/warn-notices
 Pacific Ag Services LLC,PACIFIC AG,Grant and Franklin Counties,,WA,2026-09-16,2026-11-15,530,Permanent,https://esd.wa.gov/about-employees/WARN
 Full Steam Staffing (2121 Boeing Way),FULL STEAM STAFFING (2121 BOEING WAY),Stockton,San Joaquin,CA,2026-09-15,2026-11-04,91,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 Full Steam Staffing (4239 Pock Lane),FULL STEAM STAFFING (4239 POCK LANE),Stockton,San Joaquin,CA,2026-09-15,2026-11-04,19,Closure Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
@@ -866,7 +869,7 @@ McDonald's Corporation,MCDONALD'S,City of Industry,Los Angeles,CA,2026-06-30,202
 Athwal FDS Corporation,ATHWAL FDS,San Bernardino,San Bernardino,CA,2026-06-30,2026-08-30,35,Layoff Permanent,https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/
 "Conduent Commercial Solutions, LLC",CONDUENT COMMERCIAL,"100 Campus Drive Florham Park, NJ 07932",,MD,2026-06-29,2026-08-28,5,Mass Layoff - No Recall,https://www.dllr.state.md.us/employment/warn.shtml
 Conduent Commercial Solutions LLC,CONDUENT COMMERCIAL,VA-Statewide VA,,VA,2026-06-29,,24,Layoff,https://www.vec.virginia.gov/warn-notices
-Times Fiber Communications (TFC),TIMES FIBER COMMUNICATIONS (TFC),Pittsylvania County VA,,VA,2026-06-29,,78,Closure,https://www.vec.virginia.gov/warn-notices
+Times Fiber Communications (TFC),TIMES FIBER COMMUNICATIONS (TFC),Pittsylvania County VA,,VA,2026-06-29,,79,Closure,https://www.vec.virginia.gov/warn-notices
 "Conduent Commercial Solutions, LLC",CONDUENT COMMERCIAL,Remote in Washington,,WA,2026-06-29,2026-08-28,4,Permanent,https://esd.wa.gov/about-employees/WARN
 PetVet Care Centers,PETVET CARE CENTERS,Vancouver,,WA,2026-06-29,2026-09-04,50,Permanent,https://esd.wa.gov/about-employees/WARN
 "Citibank, N.A.",CITIBANK N A,Hudson and Bergen Counties,,NJ,,2026-06-28,68,,https://www.nj.gov/labor/employer-services/warn/
@@ -884,7 +887,7 @@ Luna Foods dba Joey's Fine Foods,LUNA FOODS DBA JOEY'S FINE FOODS,Newark,,NJ,,20
 "First Student, Inc.",FIRST STUDENT,Seattle,,WA,2026-06-17,2026-08-17,111,Permanent,https://esd.wa.gov/about-employees/WARN
 KUEHNE + NAGEL (KN) 2026,KUEHNE + NAGEL (KN) 2026,Lewisville,Denton,TX,2026-06-16,2026-06-29,90,,https://data.texas.gov/d/8w53-c4f6
 "Vestis Services, LLC",VESTIS,"1035 Alpharetta Street, Suite 2100 Roswell, Georgia 30075",,MD,2026-06-15,2026-08-15,3,Mass Layoff - No Recall,https://www.dllr.state.md.us/employment/warn.shtml
-Vestis Services LLC,VESTIS,Statewide VA,,VA,2026-06-15,,19,Layoff,https://www.vec.virginia.gov/warn-notices
+Vestis Services LLC,VESTIS,Statewide VA,,VA,2026-06-15,,20,Layoff,https://www.vec.virginia.gov/warn-notices
 "Fortrex (John Soules Foods, Inc.)",FORTREX (JOHN SOULES FOODS ),Tyler,Smith,TX,2026-06-12,2026-06-26,85,,https://data.texas.gov/d/8w53-c4f6
 First Student (DeSoto I.S.D.),FIRST STUDENT (DESOTO I S D ),De Soto,Dallas,TX,2026-06-12,2026-06-30,74,,https://data.texas.gov/d/8w53-c4f6
 SAKS GLOBAL (Neiman Marcus),SAKS GLOBAL (NEIMAN MARCUS),Dallas,Dallas,TX,2026-06-12,2026-09-30,67,,https://data.texas.gov/d/8w53-c4f6
@@ -904,7 +907,7 @@ SMBC Manubank,SMBC MANUBANK,Statewide VA,,VA,2026-06-04,,6,Closure,https://www.v
 SMBC Manubank,SMBC MANUBANK,Remote in Washington,,WA,2026-06-04,2026-08-03,3,Permanent,https://esd.wa.gov/about-employees/WARN
 Federal Express Corporation,FEDERAL EXPRESS,"5255 Falcon Drive Salisbury, MD 21804",,MD,2026-06-03,2026-08-03,25,Mass Layoff - No Recall: Note: Performing work at SBYA facility,https://www.dllr.state.md.us/employment/warn.shtml
 M1 Support Services LP,M1 SUPPORT,Norfolk  VA,,VA,2026-06-01,,168,Closure,https://www.vec.virginia.gov/warn-notices
-General Dynamics Information Technology,GENERAL DYNAMICS INFORMATION,Arlington VA,,VA,2026-06-01,,102,Layoff,https://www.vec.virginia.gov/warn-notices
+General Dynamics Information Technology,GENERAL DYNAMICS INFORMATION,Arlington VA,,VA,2026-06-01,,107,Layoff,https://www.vec.virginia.gov/warn-notices
 General Dynamics Information Technology,GENERAL DYNAMICS INFORMATION,Falls Church VA,,VA,2026-06-01,,133,Layoff,https://www.vec.virginia.gov/warn-notices
 MarketSource,MARKETSOURCE,Jersey City,,NJ,,2026-05-30,57,,https://www.nj.gov/labor/employer-services/warn/
 Toshiba International Corporation,TOSHIBA INTERNATIONAL,Houston,Harris,TX,2026-05-29,2026-09-30,67,,https://data.texas.gov/d/8w53-c4f6
@@ -935,7 +938,7 @@ Scudetto Logistics,SCUDETTO LOGISTICS,Trenton,,NJ,,2026-05-14,120,,https://www.n
 "Diamond Transportation Services, Inc.",DIAMOND TRANSPORTATION,"3201 Hubbard Road Landover, MD 20785",,MD,2026-05-13,2026-05-12,571,Plant Closure,https://www.dllr.state.md.us/employment/warn.shtml
 Diamond Transportation Services Inc.,DIAMOND TRANSPORTATION,Fairfax County VA,,VA,2026-05-12,,144,Closure,https://www.vec.virginia.gov/warn-notices
 Saks & Company,SAKS,East Rutherford,,NJ,,2026-05-11,58,,https://www.nj.gov/labor/employer-services/warn/
-Hilex Poly Co. LLC,HILEX POLY,Henrico VA,,VA,2026-05-11,,117,Closure,https://www.vec.virginia.gov/warn-notices
+Hilex Poly Co. LLC,HILEX POLY,Henrico VA,,VA,2026-05-11,,118,Closure,https://www.vec.virginia.gov/warn-notices
 Starbucks,STARBUCKS,Seattle,,WA,2026-05-08,2026-06-20,61,Permanent,https://esd.wa.gov/about-employees/WARN
 Prudential,PRUDENTIAL,Newark,,NJ,,2026-05-07,54,,https://www.nj.gov/labor/employer-services/warn/
 Novanta Corporation,NOVANTA,Mukilteo,,WA,2026-05-07,2026-07-07,83,Permanent,https://esd.wa.gov/about-employees/WARN
@@ -944,7 +947,7 @@ Tishcon Corp.,TISHCON,"2410 Zion Road & 818 Brown Street Salisbury, MD 21801",,M
 Spirit Airlines,SPIRIT AIRLINES,"Baltimore Washington International Thurgood Marshall Airport (BWI) 7050 Friendship Rd., Baltimore, MD 21240",,MD,2026-05-04,2026-05-02,13,Plant Closure,https://www.dllr.state.md.us/employment/warn.shtml
 Saks & Company,SAKS,Statewide,,NJ,,2026-05-04,69,,https://www.nj.gov/labor/employer-services/warn/
 AT&T,AT T,Bedminster,,NJ,,2026-05-04,87,,https://www.nj.gov/labor/employer-services/warn/
-LumLiq2 LLC d/b/a Lumber Liquidators,LUMLIQ2 D/B/A LUMBER LIQUIDATORS,Henrico VA,,VA,2026-05-04,,64,Closure,https://www.vec.virginia.gov/warn-notices
+LumLiq2 LLC d/b/a Lumber Liquidators,LUMLIQ2 D/B/A LUMBER LIQUIDATORS,Henrico VA,,VA,2026-05-04,,66,Closure,https://www.vec.virginia.gov/warn-notices
 JP Morgan Chase,JP MORGAN CHASE,Jersey City,,NJ,,2026-05-03,120,,https://www.nj.gov/labor/employer-services/warn/
 Spirit Airlines (DFW) May 2026,SPIRIT AIRLINES (DFW) MAY 2026,Dallas,Dallas,TX,2026-05-02,2026-05-02,444,,https://data.texas.gov/d/8w53-c4f6
 Spirit Airlines (IAH) May 2026,SPIRIT AIRLINES (IAH) MAY 2026,Houston,Harris,TX,2026-05-02,2026-05-02,515,,https://data.texas.gov/d/8w53-c4f6
@@ -963,7 +966,7 @@ CBRE Government & Defense Services,CBRE GOVERNMENT DEFENSE,"9000 Rockville Pike,
 "Tuerk House, Inc.",TUERK HOUSE,"2700 Rayner Avenue Baltimore, MD 21216",,MD,2026-04-29,2026-06-30,31,Plant Closure,https://www.dllr.state.md.us/employment/warn.shtml
 Crothall Healthcare,CROTHALL HEALTHCARE,"100 E. Carroll St Salisbury, MD 21801",,MD,2026-04-29,2026-07-01,109,"Mass Layoff - No Recall Note: Work performed at the client’s facility, TidalHealth Peninsula Regional",https://www.dllr.state.md.us/employment/warn.shtml
 Cigna Evernorth Services,CIGNA EVERNORTH,Morris Plains,,NJ,,2026-04-29,134,,https://www.nj.gov/labor/employer-services/warn/
-Milestone Technologies Inc,MILESTONE,Henrico VA,,VA,2026-04-29,,50,Closure,https://www.vec.virginia.gov/warn-notices
+Milestone Technologies Inc,MILESTONE,Henrico VA,,VA,2026-04-29,,51,Closure,https://www.vec.virginia.gov/warn-notices
 AeroFarms Inc. - Rescinded,AEROFARMS - RESCINDED,Ringgold VA,,VA,2026-04-29,,133,Closure,https://www.vec.virginia.gov/warn-notices
 Amazon,AMAZON,"Passaic, Bergen, Monmouth, Hudson, Statewide",,NJ,,2026-04-28,0,,https://www.nj.gov/labor/employer-services/warn/
 Laurel Ridge Treatment Center (Laurel Ridge),LAUREL RIDGE TREATMENT CENTER (LAUREL RIDGE),San Antonio,Bexar,TX,2026-04-27,2026-06-26,648,,https://data.texas.gov/d/8w53-c4f6
@@ -1019,7 +1022,7 @@ Macy's Retail Holdings,MACY'S RETAIL HOLDINGS,"Paramus, Livingston, Ramsey",,NJ,
 Fiserv Solutions LLC,FISERV,Berkeley Heights,,NJ,,2026-03-31,118,,https://www.nj.gov/labor/employer-services/warn/
 Everest Group,EVEREST GROUP,Warren,,NJ,,2026-03-31,110,,https://www.nj.gov/labor/employer-services/warn/
 Pioneer Credit Recovery,PIONEER CREDIT RECOVERY,Burlington,,NJ,,2026-03-31,180,,https://www.nj.gov/labor/employer-services/warn/
-PCA (Packaging Corporation of America),PCA (PACKAGING OF AMERICA),Richmond VA,,VA,2026-03-31,,109,Closure,https://www.vec.virginia.gov/warn-notices
+PCA (Packaging Corporation of America),PCA (PACKAGING OF AMERICA),Richmond VA,,VA,2026-03-31,,110,Closure,https://www.vec.virginia.gov/warn-notices
 "Meta Platforms, Inc",META PLATFORMS,"Seattle, Bellevue, Redmond",,WA,2026-03-31,2026-05-08,168,Permanent,https://esd.wa.gov/about-employees/WARN
 "Oracle America, Inc.",ORACLE AMERICA,Seattle and Remote,,WA,2026-03-31,2026-06-01,475,Permanent,https://esd.wa.gov/about-employees/WARN
 Carnegie Institution for Science,CARNEGIE INSTITUTION FOR SCIENCE,"3520 San Martin Drive Baltimore, MD 21218",,MD,2026-03-30,2026-06-30,15,Mass Layoff - No Recall,https://www.dllr.state.md.us/employment/warn.shtml
@@ -1057,7 +1060,7 @@ Macy's,MACY'S,Statewide,,NJ,,2026-03-07,79,,https://www.nj.gov/labor/employer-se
 Saks & Company LLC (Saks Fifth Avenue - San Antonio),SAKS (SAKS FIFTH AVENUE - SAN ANTONIO),San Antonio,Bexar,TX,2026-03-06,2026-05-06,71,,https://data.texas.gov/d/8w53-c4f6
 Saks & Company LLC,SAKS,"5555 Wisconsin Avenue Chevy Chase, MD 20815",,MD,2026-03-06,2026-05-06,75,Plant Closure,https://www.dllr.state.md.us/employment/warn.shtml
 C2 Technologies,C2,"7601 Lewinsville Road, Suite 200 McLean, Virginia 22102",,MD,2026-03-06,2026-03-06,1,Mass Layoff - No Recall,https://www.dllr.state.md.us/employment/warn.shtml
-Saks &amp; Company LLC (Saks Fifth Avenue Store),SAKS AMP; (SAKS FIFTH AVENUE STORE),McLean VA,,VA,2026-03-06,,70,Closure,https://www.vec.virginia.gov/warn-notices
+Saks &amp; Company LLC (Saks Fifth Avenue Store),SAKS AMP; (SAKS FIFTH AVENUE STORE),McLean VA,,VA,2026-03-06,,71,Closure,https://www.vec.virginia.gov/warn-notices
 Ashley Furniture Industries (Mesquite),ASHLEY FURNITURE INDUSTRIES (MESQUITE),Mesquite,Dallas,TX,2026-03-05,2026-05-07,266,,https://data.texas.gov/d/8w53-c4f6
 CHS Northwest,CHS NORTHWEST,"Whatcom, County",,WA,2026-03-05,2026-05-05,57,Permanent,https://esd.wa.gov/about-employees/WARN
 C2 Technologies,C2,Virtual,,WA,2026-03-05,2026-03-06,1,Permanent,https://esd.wa.gov/about-employees/WARN
@@ -1112,7 +1115,7 @@ Congdon Packing Company,CONGDON PACKING,Yakima,,WA,2026-02-09,2026-04-15,102,Per
 Acme,ACME,Sussex,,NJ,,2026-02-07,71,,https://www.nj.gov/labor/employer-services/warn/
 "LifeBridge Suburban Staffing, LLC",LIFEBRIDGE SUBURBAN STAFFING,"2850 N. Ridge Road Ellicott City, MD",,MD,2026-02-06,2026-03-07,23,"Plant Closure Note: Work performed at Ellicott City Ambulatory Surgery Center, L.L.L.P)",https://www.dllr.state.md.us/employment/warn.shtml
 Hudson News Distributors,HUDSON NEWS DISTRIBUTORS,Parsippany,,NJ,,2026-02-06,236,,https://www.nj.gov/labor/employer-services/warn/
-Liberty Dental Plan Corporation,LIBERTY DENTAL PLAN,Staunton VA,,VA,2026-02-05,,0,Layoff,https://www.vec.virginia.gov/warn-notices
+Liberty Dental Plan Corporation,LIBERTY DENTAL PLAN,Staunton VA,,VA,2026-02-05,,1,Layoff,https://www.vec.virginia.gov/warn-notices
 "Empower Clinic Services, LLC",EMPOWER CLINIC,Houston,Harris,TX,2026-02-04,2026-02-04,57,,https://data.texas.gov/d/8w53-c4f6
 "First Brands Group, LLC",FIRST BRANDS GROUP,Arlington,Tarrant,TX,2026-02-04,2026-01-26,87,,https://data.texas.gov/d/8w53-c4f6
 HGS Solutions,HGS,El Paso,El Paso,TX,2026-02-04,2026-03-31,92,,https://data.texas.gov/d/8w53-c4f6

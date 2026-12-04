@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:26:47.343Z",
+  "generatedAt": "2026-12-04T17:36:43.864Z",
   "coverageNote": "Real WARN notices aggregated from state feeds — structured open-data portals (TX, OR, CA) plus states parsed via biglocalnews/warn-scraper. Not every state has a WARN act or a public feed; this is a growing subset, not a national total.",
   "states": [
     {
@@ -32,11 +32,11 @@
       "pageUrl": "https://www.nj.gov/labor/employer-services/warn/",
       "datasetUrl": "https://www.nj.gov/labor/employer-services/warn/",
       "dateBasis": "effective",
-      "noticeCount": 2332,
-      "employeesTotal": 375361,
+      "noticeCount": 2333,
+      "employeesTotal": 375467,
       "latestNotice": "2027-04-01",
       "withNoticeDate": 0,
-      "withEffectiveOnly": 2321
+      "withEffectiveOnly": 2322
     },
     {
       "code": "WA",
@@ -44,10 +44,10 @@
       "pageUrl": "https://esd.wa.gov/about-employees/WARN",
       "datasetUrl": "https://esd.wa.gov/about-employees/WARN",
       "dateBasis": "notice",
-      "noticeCount": 1549,
-      "employeesTotal": 252749,
-      "latestNotice": "2026-11-27",
-      "withNoticeDate": 1549,
+      "noticeCount": 1551,
+      "employeesTotal": 252950,
+      "latestNotice": "2026-12-02",
+      "withNoticeDate": 1551,
       "withEffectiveOnly": 0
     },
     {
@@ -69,8 +69,8 @@
       "datasetUrl": "https://www.vec.virginia.gov/warn-notices",
       "dateBasis": "notice",
       "noticeCount": 1134,
-      "employeesTotal": 132622,
-      "latestNotice": "2026-11-13",
+      "employeesTotal": 132634,
+      "latestNotice": "2026-12-02",
       "withNoticeDate": 1134,
       "withEffectiveOnly": 0
     },
@@ -88,9 +88,9 @@
     }
   ],
   "stateCount": 7,
-  "noticeCount": 13702,
-  "employeesTotal": 2162265,
-  "employerCount": 9894,
+  "noticeCount": 13705,
+  "employeesTotal": 2162584,
+  "employerCount": 9896,
   "minNoticeDate": "1989-08-17",
   "maxNoticeDate": "2026-12-02",
   "byEmployer": [
@@ -658,7 +658,7 @@
       "name": "General Dynamics Information Technology",
       "slug": "general-dynamics-information-technology",
       "notices": 20,
-      "employees": 2683,
+      "employees": 2688,
       "states": [
         "GA",
         "MD",
@@ -3636,7 +3636,7 @@
         "MD",
         "VA"
       ],
-      "latestNotice": "2026-09-28"
+      "latestNotice": "2026-12-01"
     },
     {
       "normalized": "LINDALE MANUFACTURING",
@@ -4131,7 +4131,7 @@
         "MD",
         "VA"
       ],
-      "latestNotice": "2026-10-28"
+      "latestNotice": "2026-11-10"
     },
     {
       "normalized": "OFFICE DEPOT",
@@ -8115,7 +8115,7 @@
       "states": [
         "VA"
       ],
-      "latestNotice": "2026-09-16"
+      "latestNotice": "2026-11-24"
     },
     {
       "normalized": "LL FLOORING",
@@ -8368,6 +8368,18 @@
         "MD"
       ],
       "latestNotice": "2010-01-18"
+    },
+    {
+      "normalized": "SSP AMERICA",
+      "name": "SSP America",
+      "slug": "ssp-america",
+      "notices": 3,
+      "employees": 410,
+      "states": [
+        "MD",
+        "WA"
+      ],
+      "latestNotice": "2026-12-02"
     },
     {
       "normalized": "GERRESHEIMER GLASS",
@@ -10852,18 +10864,6 @@
         "GA"
       ],
       "latestNotice": "2000-04-19"
-    },
-    {
-      "normalized": "SSP AMERICA",
-      "name": "SSP America",
-      "slug": "ssp-america",
-      "notices": 2,
-      "employees": 340,
-      "states": [
-        "MD",
-        "WA"
-      ],
-      "latestNotice": "2020-07-24"
     },
     {
       "normalized": "BENCHMARK ELECTRONICS",
@@ -33543,6 +33543,17 @@
       "latestNotice": "2000-03-29"
     },
     {
+      "normalized": "MILGARD WINDOWS AND DOORS",
+      "name": "Milgard Windows and Doors",
+      "slug": "milgard-windows-and-doors",
+      "notices": 1,
+      "employees": 131,
+      "states": [
+        "WA"
+      ],
+      "latestNotice": "2026-12-02"
+    },
+    {
       "normalized": "ARTIVA BIOTHERAPEUTICS",
       "name": "Artiva Biotherapeutics, Inc.",
       "slug": "artiva-biotherapeutics-inc",
@@ -37608,6 +37619,17 @@
       "latestNotice": "2026-10-07"
     },
     {
+      "normalized": "HILEX POLY",
+      "name": "Hilex Poly Co. LLC",
+      "slug": "hilex-poly-co-llc",
+      "notices": 1,
+      "employees": 118,
+      "states": [
+        "VA"
+      ],
+      "latestNotice": "2026-05-11"
+    },
+    {
       "normalized": "KBR WYLE",
       "name": "KBR Wyle Services LLC",
       "slug": "kbr-wyle-services-llc",
@@ -37872,17 +37894,6 @@
         "WA"
       ],
       "latestNotice": "2026-05-21"
-    },
-    {
-      "normalized": "HILEX POLY",
-      "name": "Hilex Poly Co. LLC",
-      "slug": "hilex-poly-co-llc",
-      "notices": 1,
-      "employees": 117,
-      "states": [
-        "VA"
-      ],
-      "latestNotice": "2026-05-11"
     },
     {
       "normalized": "ALSTOM TRANSPORTATION",
@@ -39899,6 +39910,17 @@
       "latestNotice": "2026-11-03"
     },
     {
+      "normalized": "SAKS AMP; (SAKS FIFTH AVENUE STORE)",
+      "name": "Saks &amp; Company LLC (Saks Fifth Avenue Store)",
+      "slug": "saks-amp-company-llc-saks-fifth-avenue-store",
+      "notices": 2,
+      "employees": 111,
+      "states": [
+        "VA"
+      ],
+      "latestNotice": "2026-03-06"
+    },
+    {
       "normalized": "ENERVEST",
       "name": "EnerVest Ltd.",
       "slug": "enervest-ltd",
@@ -40185,15 +40207,15 @@
       "latestNotice": "2026-03-31"
     },
     {
-      "normalized": "SAKS AMP; (SAKS FIFTH AVENUE STORE)",
-      "name": "Saks &amp; Company LLC (Saks Fifth Avenue Store)",
-      "slug": "saks-amp-company-llc-saks-fifth-avenue-store",
-      "notices": 2,
+      "normalized": "PCA (PACKAGING OF AMERICA)",
+      "name": "PCA (Packaging Corporation of America)",
+      "slug": "pca-packaging-corporation-of-america",
+      "notices": 1,
       "employees": 110,
       "states": [
         "VA"
       ],
-      "latestNotice": "2026-03-06"
+      "latestNotice": "2026-03-31"
     },
     {
       "normalized": "THE SHERATON ARLINGTON HOTEL (URBANA VARRO HOSPITALITY MANAGEMENT)",
@@ -40712,17 +40734,6 @@
         "GA"
       ],
       "latestNotice": "1989-08-17"
-    },
-    {
-      "normalized": "PCA (PACKAGING OF AMERICA)",
-      "name": "PCA (Packaging Corporation of America)",
-      "slug": "pca-packaging-corporation-of-america",
-      "notices": 1,
-      "employees": 109,
-      "states": [
-        "VA"
-      ],
-      "latestNotice": "2026-03-31"
     },
     {
       "normalized": "MANAGEMENT TRAINING (BILLY MOORE CORRECTIONAL CENTER)",
@@ -41836,6 +41847,17 @@
         "GA"
       ],
       "latestNotice": "1996-01-12"
+    },
+    {
+      "normalized": "SECURITAS SECURITY",
+      "name": "Securitas Security Services",
+      "slug": "securitas-security-services",
+      "notices": 1,
+      "employees": 106,
+      "states": [
+        "NJ"
+      ],
+      "latestNotice": "2027-03-31"
     },
     {
       "normalized": "FEDERAL EXPRESS - SANTA FE",
@@ -55780,6 +55802,17 @@
       "latestNotice": "2026-08-20"
     },
     {
+      "normalized": "TIMES FIBER COMMUNICATIONS (TFC)",
+      "name": "Times Fiber Communications (TFC)",
+      "slug": "times-fiber-communications-tfc",
+      "notices": 1,
+      "employees": 79,
+      "states": [
+        "VA"
+      ],
+      "latestNotice": "2026-06-29"
+    },
+    {
       "normalized": "TOP GUARD SECURITY",
       "name": "Top Guard Security",
       "slug": "top-guard-security",
@@ -56263,17 +56296,6 @@
         "CA"
       ],
       "latestNotice": "2026-07-14"
-    },
-    {
-      "normalized": "TIMES FIBER COMMUNICATIONS (TFC)",
-      "name": "Times Fiber Communications (TFC)",
-      "slug": "times-fiber-communications-tfc",
-      "notices": 1,
-      "employees": 78,
-      "states": [
-        "VA"
-      ],
-      "latestNotice": "2026-06-29"
     },
     {
       "normalized": "W F DELAUTER SON",
@@ -64060,6 +64082,17 @@
       "latestNotice": "2026-08-07"
     },
     {
+      "normalized": "LUMLIQ2 D/B/A LUMBER LIQUIDATORS",
+      "name": "LumLiq2 LLC d/b/a Lumber Liquidators",
+      "slug": "lumliq2-llc-d-b-a-lumber-liquidators",
+      "notices": 1,
+      "employees": 66,
+      "states": [
+        "VA"
+      ],
+      "latestNotice": "2026-05-04"
+    },
+    {
       "normalized": "GXO",
       "name": "GXO",
       "slug": "gxo",
@@ -65489,17 +65522,6 @@
         "CA"
       ],
       "latestNotice": "2026-09-09"
-    },
-    {
-      "normalized": "LUMLIQ2 D/B/A LUMBER LIQUIDATORS",
-      "name": "LumLiq2 LLC d/b/a Lumber Liquidators",
-      "slug": "lumliq2-llc-d-b-a-lumber-liquidators",
-      "notices": 1,
-      "employees": 64,
-      "states": [
-        "VA"
-      ],
-      "latestNotice": "2026-05-04"
     },
     {
       "normalized": "MAPC (MARITIME APPLIED PHYSICS )",
@@ -75376,6 +75398,17 @@
       "latestNotice": "2026-07-22"
     },
     {
+      "normalized": "MILESTONE",
+      "name": "Milestone Technologies Inc",
+      "slug": "milestone-technologies-inc",
+      "notices": 1,
+      "employees": 51,
+      "states": [
+        "VA"
+      ],
+      "latestNotice": "2026-04-29"
+    },
+    {
       "normalized": "VISKON-AIRE",
       "name": "Viskon-Aire Corporation",
       "slug": "viskon-aire-corporation",
@@ -76100,17 +76133,6 @@
         "CA"
       ],
       "latestNotice": "2026-07-27"
-    },
-    {
-      "normalized": "MILESTONE",
-      "name": "Milestone Technologies Inc",
-      "slug": "milestone-technologies-inc",
-      "notices": 1,
-      "employees": 50,
-      "states": [
-        "VA"
-      ],
-      "latestNotice": "2026-04-29"
     },
     {
       "normalized": "NATIONAL SAFETY APPAREL",
@@ -89646,6 +89668,18 @@
       "latestNotice": "2026-08-27"
     },
     {
+      "normalized": "VESTIS",
+      "name": "Vestis Services, LLC",
+      "slug": "vestis-services-llc",
+      "notices": 2,
+      "employees": 23,
+      "states": [
+        "MD",
+        "VA"
+      ],
+      "latestNotice": "2026-06-15"
+    },
+    {
       "normalized": "LIFEBRIDGE SUBURBAN STAFFING",
       "name": "LifeBridge Suburban Staffing, LLC",
       "slug": "lifebridge-suburban-staffing-llc",
@@ -90073,18 +90107,6 @@
         "CA"
       ],
       "latestNotice": "2026-10-29"
-    },
-    {
-      "normalized": "VESTIS",
-      "name": "Vestis Services, LLC",
-      "slug": "vestis-services-llc",
-      "notices": 2,
-      "employees": 22,
-      "states": [
-        "MD",
-        "VA"
-      ],
-      "latestNotice": "2026-06-15"
     },
     {
       "normalized": "HORIZON THERAPEUTICS",
@@ -91497,17 +91519,6 @@
       "latestNotice": "2026-10-29"
     },
     {
-      "normalized": "JAMES RIVER INSURANCE",
-      "name": "James River Insurance",
-      "slug": "james-river-insurance",
-      "notices": 1,
-      "employees": 19,
-      "states": [
-        "VA"
-      ],
-      "latestNotice": "2026-10-01"
-    },
-    {
       "normalized": "FULL STEAM STAFFING (4239 POCK LANE)",
       "name": "Full Steam Staffing (4239 Pock Lane)",
       "slug": "full-steam-staffing-4239-pock-lane",
@@ -92298,6 +92309,17 @@
         "GA"
       ],
       "latestNotice": "2000-04-18"
+    },
+    {
+      "normalized": "JAMES RIVER INSURANCE",
+      "name": "James River Insurance",
+      "slug": "james-river-insurance",
+      "notices": 1,
+      "employees": 17,
+      "states": [
+        "VA"
+      ],
+      "latestNotice": "2026-12-02"
     },
     {
       "normalized": "UNIVERSITY OF SOUTHERN CALIFORNIA (HEALTH SCIENCES CAMPUS)",
@@ -107065,6 +107087,17 @@
       "latestNotice": "2026-07-22"
     },
     {
+      "normalized": "LIBERTY DENTAL PLAN",
+      "name": "Liberty Dental Plan Corporation",
+      "slug": "liberty-dental-plan-corporation",
+      "notices": 1,
+      "employees": 1,
+      "states": [
+        "VA"
+      ],
+      "latestNotice": "2026-02-05"
+    },
+    {
       "normalized": "CRST EXPEDITED D/B/A CRST THE TRANSPORTATION SOLUTION",
       "name": "CRST Expedited, Inc. d/b/a CRST The Transportation Solution, Inc.",
       "slug": "crst-expedited-inc-d-b-a-crst-the-transportation-solution-inc",
@@ -108968,17 +109001,6 @@
       "latestNotice": "2006-12-18"
     },
     {
-      "normalized": "LIBERTY DENTAL PLAN",
-      "name": "Liberty Dental Plan Corporation",
-      "slug": "liberty-dental-plan-corporation",
-      "notices": 1,
-      "employees": 0,
-      "states": [
-        "VA"
-      ],
-      "latestNotice": "2026-02-05"
-    },
-    {
       "normalized": "SUNNOVA ENERGY",
       "name": "Sunnova Energy Corporation",
       "slug": "sunnova-energy-corporation",
@@ -109686,6 +109708,18 @@
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
+      "employer": "Securitas Security Services",
+      "normalized": "SECURITAS SECURITY",
+      "city": "Parsippany",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2027-03-31",
+      "employees": 106,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
       "employer": "Novo Nordisk",
       "normalized": "NOVO NORDISK",
       "city": "Plainsboro",
@@ -110034,6 +110068,42 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
+      "employer": "James River Insurance",
+      "normalized": "JAMES RIVER INSURANCE",
+      "city": "Richmond VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-12-02",
+      "effectiveDate": null,
+      "employees": 17,
+      "layoffType": "Layoff",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
+    },
+    {
+      "employer": "Milgard Windows and Doors",
+      "normalized": "MILGARD WINDOWS AND DOORS",
+      "city": "Fife",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-12-02",
+      "effectiveDate": "2027-02-12",
+      "employees": 131,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "SSP America",
+      "normalized": "SSP AMERICA",
+      "city": "Seattle",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-12-02",
+      "effectiveDate": "2027-01-31",
+      "employees": 70,
+      "layoffType": "Temporary",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
       "employer": "Hot 8 Yoga LLC",
       "normalized": "HOT 8 YOGA",
       "city": "Los Angeles",
@@ -110056,6 +110126,18 @@
       "employees": 83,
       "layoffType": "Closure Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Leidos",
+      "normalized": "LEIDOS",
+      "city": "Ashburn VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-12-01",
+      "effectiveDate": null,
+      "employees": 84,
+      "layoffType": "Layoff",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
       "employer": "Psychemedics Corporation",
@@ -110272,6 +110354,18 @@
       "employees": 41,
       "layoffType": null,
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "Owens &amp; Minor (Avid Medical LLC)",
+      "normalized": "OWENS AMP; MINOR (AVID MEDICAL )",
+      "city": "Toano VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-11-24",
+      "effectiveDate": null,
+      "employees": 419,
+      "layoffType": "Closure",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
       "employer": "CANUS LLC",
@@ -111088,6 +111182,18 @@
       "employees": 10,
       "layoffType": "Layoff Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Wells Fargo",
+      "normalized": "WELLS FARGO",
+      "city": "Roanoke VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-11-10",
+      "effectiveDate": null,
+      "employees": 88,
+      "layoffType": "Layoff",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
       "employer": "Wright Tree Service of the West, Inc. (32134 Auberry Rd)",
@@ -113070,18 +113176,6 @@
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
-      "employer": "Wells Fargo",
-      "normalized": "WELLS FARGO",
-      "city": "Roanoke VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-10-28",
-      "effectiveDate": null,
-      "employees": 88,
-      "layoffType": "Layoff",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
-    },
-    {
       "employer": "NIC Global Manufacturing Solutions",
       "normalized": "NIC GLOBAL MANUFACTURING",
       "city": "Woodinville",
@@ -114270,18 +114364,6 @@
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
-      "employer": "James River Insurance",
-      "normalized": "JAMES RIVER INSURANCE",
-      "city": "Richmond VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-10-01",
-      "effectiveDate": null,
-      "employees": 19,
-      "layoffType": "Layoff",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
-    },
-    {
       "employer": "Manson Growers LLC",
       "normalized": "MANSON GROWERS",
       "city": "Manson",
@@ -114830,18 +114912,6 @@
       "noticeDate": "2026-09-28",
       "effectiveDate": null,
       "employees": 51,
-      "layoffType": "Layoff",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
-    },
-    {
-      "employer": "Leidos",
-      "normalized": "LEIDOS",
-      "city": "Ashburn VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-09-28",
-      "effectiveDate": null,
-      "employees": 84,
       "layoffType": "Layoff",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
@@ -115636,18 +115706,6 @@
       "employees": 533,
       "layoffType": null,
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "Owens &amp; Minor (Avid Medical LLC)",
-      "normalized": "OWENS AMP; MINOR (AVID MEDICAL )",
-      "city": "Toano VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-09-16",
-      "effectiveDate": null,
-      "employees": 419,
-      "layoffType": "Closure",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
       "employer": "Pacific Ag Services LLC",
@@ -120085,7 +120143,7 @@
       "state": "VA",
       "noticeDate": "2026-06-29",
       "effectiveDate": null,
-      "employees": 78,
+      "employees": 79,
       "layoffType": "Closure",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
@@ -120301,7 +120359,7 @@
       "state": "VA",
       "noticeDate": "2026-06-15",
       "effectiveDate": null,
-      "employees": 19,
+      "employees": 20,
       "layoffType": "Layoff",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
@@ -120541,7 +120599,7 @@
       "state": "VA",
       "noticeDate": "2026-06-01",
       "effectiveDate": null,
-      "employees": 102,
+      "employees": 107,
       "layoffType": "Layoff",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
@@ -120913,7 +120971,7 @@
       "state": "VA",
       "noticeDate": "2026-05-11",
       "effectiveDate": null,
-      "employees": 117,
+      "employees": 118,
       "layoffType": "Closure",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
@@ -121021,7 +121079,7 @@
       "state": "VA",
       "noticeDate": "2026-05-04",
       "effectiveDate": null,
-      "employees": 64,
+      "employees": 66,
       "layoffType": "Closure",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
@@ -121249,7 +121307,7 @@
       "state": "VA",
       "noticeDate": "2026-04-29",
       "effectiveDate": null,
-      "employees": 50,
+      "employees": 51,
       "layoffType": "Closure",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
@@ -121921,7 +121979,7 @@
       "state": "VA",
       "noticeDate": "2026-03-31",
       "effectiveDate": null,
-      "employees": 109,
+      "employees": 110,
       "layoffType": "Closure",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
@@ -122377,7 +122435,7 @@
       "state": "VA",
       "noticeDate": "2026-03-06",
       "effectiveDate": null,
-      "employees": 70,
+      "employees": 71,
       "layoffType": "Closure",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
@@ -123037,7 +123095,7 @@
       "state": "VA",
       "noticeDate": "2026-02-05",
       "effectiveDate": null,
-      "employees": 0,
+      "employees": 1,
       "layoffType": "Layoff",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
