@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T21:44:18.019Z",
+  "updatedAt": "2026-12-06T02:04:29.774Z",
   "items": [
     {
       "id": "explainer:effective-date-vs-publication-date::explainer",
@@ -5929,6 +5929,16 @@
           "at": "2026-12-05T21:44:18.019Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-06T02:04:29.774Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-06T02:04:29.774Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -6339,6 +6349,16 @@
           "at": "2026-12-05T21:44:18.019Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-06T02:04:29.774Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-06T02:04:29.774Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -6713,6 +6733,16 @@
         },
         {
           "at": "2026-12-05T21:44:18.019Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-06T02:04:29.774Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-06T02:04:29.774Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
         }
