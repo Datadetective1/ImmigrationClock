@@ -2,7 +2,7 @@ IMMIGRATIONCLOCK | IMMIGRATION PULSE
 Week of 1 December 2026 – 8 December 2026
 
 Quiet week for H-1B and EB green cards
-4 official updates · 3 min read
+5 official updates · 4 min read
 
 THE TOPICS WE TRACK
 
@@ -15,16 +15,16 @@ THE TOPICS WE TRACK
 
 “No change” means our sources recorded nothing on that topic this week. That describes our archive, not the whole world, so check the official source before acting.
 
-This week brought 4 official immigration updates.
+This week brought 5 official immigration updates.
 
 THIS WEEK AT A GLANCE
 
-  - 2 Court decisions
+  - 3 Court decisions
   - 1 Federal Register documents
   - 1 USCIS policy updates
   - No executive orders & proclamations
 
-Estimated reading time: 3 minutes
+Estimated reading time: 4 minutes
 
 OTHER OFFICIAL UPDATES THIS WEEK
 
@@ -36,6 +36,10 @@ OTHER OFFICIAL UPDATES THIS WEEK
     Court decision | Immigration courts (EOIR) | 1 December 2026
     Who it's about: People with cases in immigration court
     Read the official document: https://www.justice.gov/eoir/media/1474811/dl?inline
+  - Board of Immigration Appeals precedent: 30 I&N Dec. 285 (BIA 2026)
+    Court decision | Immigration courts (EOIR) | 8 December 2026
+    Who it's about: Asylum seekers and refugees
+    Read the official document: https://www.justice.gov/eoir/media/1476441/dl?inline
   - Two Individuals Charged in Separate Complaints With Voter Fraud
     Announcement | USCIS | 4 December 2026
     Read the official document: https://www.uscis.gov/newsroom/news-releases/two-individuals-charged-in-separate-complaints-with-voter-fraud
@@ -63,10 +67,10 @@ Dates published by the agency itself. They can move; the source link is the auth
 
 BY THE NUMBERS
 
-  Court decisions: 2
+  Court decisions: 3
   Federal Register documents: 1
   USCIS policy updates: 1
-  Total changes recorded: 4
+  Total changes recorded: 5
 
 MORE ON IMMIGRATIONCLOCK
 

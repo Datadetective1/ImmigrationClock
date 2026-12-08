@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-08T00:12:30.761Z",
+  "generatedAt": "2026-12-08T22:11:02.251Z",
   "since": "2026-09-09",
   "adapters": [
     {
       "key": "federal-register",
       "name": "Federal Register",
       "status": "ready",
-      "lastRunAt": "2026-12-08T00:12:20.442Z",
+      "lastRunAt": "2026-12-08T22:10:58.338Z",
       "ok": true,
-      "eventCount": 84,
-      "newCount": 0,
-      "latestPublishedAt": "2026-12-07",
+      "eventCount": 86,
+      "newCount": 2,
+      "latestPublishedAt": "2026-12-08",
       "warnings": [
-        "633 of 717 document(s) from tracked agencies were not immigration-related"
+        "640 of 726 document(s) from tracked agencies were not immigration-related"
       ]
     },
     {
       "key": "executive-actions",
       "name": "Executive Orders & Presidential Proclamations",
       "status": "ready",
-      "lastRunAt": "2026-12-08T00:12:29.443Z",
+      "lastRunAt": "2026-12-08T22:11:01.340Z",
       "ok": true,
       "eventCount": 4,
       "newCount": 0,
       "latestPublishedAt": "2026-09-25",
       "warnings": [
-        "60 of 64 presidential document(s) were not immigration-related"
+        "62 of 66 presidential document(s) were not immigration-related"
       ]
     },
     {
       "key": "white-house-actions",
       "name": "White House presidential actions",
       "status": "ready",
-      "lastRunAt": "2026-12-08T00:12:29.721Z",
+      "lastRunAt": "2026-12-08T22:11:01.493Z",
       "ok": true,
       "eventCount": 0,
       "newCount": 0,
@@ -47,13 +47,13 @@
       "key": "uscis-newsroom",
       "name": "USCIS newsroom & policy alerts",
       "status": "ready",
-      "lastRunAt": "2026-12-08T00:12:29.810Z",
+      "lastRunAt": "2026-12-08T22:11:01.633Z",
       "ok": true,
       "eventCount": 13,
       "newCount": 0,
       "latestPublishedAt": "2026-12-04",
       "warnings": [
-        "26 individual criminal-case press release(s) excluded by editorial policy (see adapter header)",
+        "28 individual criminal-case press release(s) excluded by editorial policy (see adapter header)",
         "1 item(s) were not policy-relevant"
       ]
     },
@@ -61,7 +61,7 @@
       "key": "uscis-policy-manual",
       "name": "USCIS Policy Manual",
       "status": "ready",
-      "lastRunAt": "2026-12-08T00:12:29.909Z",
+      "lastRunAt": "2026-12-08T22:11:01.704Z",
       "ok": true,
       "eventCount": 10,
       "newCount": 0,
@@ -72,7 +72,7 @@
       "key": "federal-courts",
       "name": "Federal court decisions",
       "status": "ready",
-      "lastRunAt": "2026-12-08T00:12:29.910Z",
+      "lastRunAt": "2026-12-08T22:11:01.704Z",
       "ok": true,
       "eventCount": 0,
       "newCount": 0,
@@ -85,18 +85,18 @@
       "key": "eoir-precedents",
       "name": "Immigration appeals precedent decisions",
       "status": "ready",
-      "lastRunAt": "2026-12-08T00:12:30.066Z",
+      "lastRunAt": "2026-12-08T22:11:01.898Z",
       "ok": true,
-      "eventCount": 0,
-      "newCount": 0,
-      "latestPublishedAt": null,
+      "eventCount": 1,
+      "newCount": 1,
+      "latestPublishedAt": "2026-12-08",
       "warnings": []
     },
     {
       "key": "congress",
       "name": "Congress: bills and public laws",
       "status": "ready",
-      "lastRunAt": "2026-12-08T00:12:30.066Z",
+      "lastRunAt": "2026-12-08T22:11:01.898Z",
       "ok": true,
       "eventCount": 0,
       "newCount": 0,
@@ -109,7 +109,7 @@
       "key": "cbp-encounters",
       "name": "CBP nationwide encounters",
       "status": "live",
-      "lastRunAt": "2026-12-08T00:12:30.085Z",
+      "lastRunAt": "2026-12-08T22:11:01.917Z",
       "ok": true,
       "eventCount": 1,
       "newCount": 0,
@@ -122,7 +122,7 @@
       "key": "eoir-caseload",
       "name": "Immigration court caseload (EOIR)",
       "status": "live",
-      "lastRunAt": "2026-12-08T00:12:30.086Z",
+      "lastRunAt": "2026-12-08T22:11:01.918Z",
       "ok": true,
       "eventCount": 1,
       "newCount": 0,
@@ -133,7 +133,7 @@
       "key": "dol-oflc",
       "name": "DOL Office of Foreign Labor Certification",
       "status": "ready",
-      "lastRunAt": "2026-12-08T00:12:30.746Z",
+      "lastRunAt": "2026-12-08T22:11:02.235Z",
       "ok": true,
       "eventCount": 0,
       "newCount": 0,
@@ -142,17 +142,17 @@
     }
   ],
   "counts": {
-    "total": 708,
+    "total": 711,
     "bySeverity": {
-      "routine": 309,
-      "major": 209,
+      "major": 210,
+      "routine": 311,
       "notable": 190
     },
     "byClassification": {
+      "court_decision": 58,
+      "announcement": 420,
       "data_release": 12,
       "final_rule": 67,
-      "announcement": 418,
-      "court_decision": 57,
       "updated_information": 78,
       "proposed_rule": 27,
       "executive_action": 33,
@@ -160,8 +160,221 @@
       "deadline": 12
     }
   },
-  "addedIds": [],
+  "addedIds": [
+    "eoir_precedents:30-in-dec-285",
+    "federal_register:2026-24865",
+    "federal_register:2026-24860"
+  ],
   "events": [
+    {
+      "id": "eoir_precedents:30-in-dec-285",
+      "sourceKey": "eoir_precedents",
+      "issuingAgencyId": "agency:eoir",
+      "classification": "court_decision",
+      "severity": "major",
+      "title": "Board of Immigration Appeals precedent: 30 I&N Dec. 285 (BIA 2026)",
+      "summary": "Where an asylum applicant’s claim of persecution is based upon political opposition to an authority, a change in such authority constitutes a fundamental change in circumstances for purposes of assessing the applicant’s prospective fear of persecution. An overwhelming shift of power away from the Badal Party and the Bharatiya Janata Party to the National Congress Party in Punjab, India constitutes a fundamental change in circumstances.",
+      "publishedAt": "2026-12-08",
+      "effectiveAt": null,
+      "lastVerifiedAt": "2026-12-08",
+      "sourceUrl": "https://www.justice.gov/eoir/media/1476441/dl?inline",
+      "sourceDataUrl": "https://www.justice.gov/eoir/volume-30",
+      "entities": [
+        {
+          "entityId": "agency:eoir",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "topic:policy-changes",
+          "relation": "categorized_as",
+          "basis": "matched",
+          "confidence": 0.8
+        },
+        {
+          "entityId": "country:india",
+          "relation": "mentions",
+          "basis": "matched",
+          "confidence": 0.6
+        }
+      ],
+      "impact": {
+        "countries": [],
+        "visaCategories": [
+          {
+            "entityId": "visa:asylum",
+            "basis": "stated",
+            "evidence": "Where an asylum applicant’s claim of persecution is based upon political opposition to an authority, a change in such authority constitutes a fundamental change in circumstances for purposes of…",
+            "method": "derived_high_confidence",
+            "confidence": 0.9
+          }
+        ],
+        "forms": [],
+        "processes": [],
+        "agencies": [
+          {
+            "entityId": "agency:eoir",
+            "basis": "derived",
+            "confidence": 0.99
+          }
+        ],
+        "employers": [],
+        "universities": [],
+        "states": [],
+        "completeness": "partial"
+      },
+      "provenance": "reported",
+      "reviewStatus": "auto",
+      "limitations": [
+        "A precedent decision binds immigration judges and DHS nationwide unless a federal court of appeals has ruled otherwise in its own circuit, or it is later modified or overruled.",
+        "The summary is the decision's headnote, written by the issuing body. The full reasoning is in the decision itself.",
+        "Dated by when EOIR posted the decision file. The decision states the date it was decided, which is usually the same day."
+      ]
+    },
+    {
+      "id": "federal_register:2026-24865",
+      "sourceKey": "federal_register",
+      "issuingAgencyId": "agency:doj",
+      "classification": "announcement",
+      "severity": "routine",
+      "title": "Agency Information Collection Activities; Proposed Collection eComments Requested; Revision and Extension of a Previously Approved Collection; Title-Notice of Entry of Appearance as Attorney or Representative Before the Board of Immigration Appeals",
+      "summary": "The Executive Office for Immigration Review (EOIR), Department of Justice (DOJ), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
+      "publishedAt": "2026-12-08",
+      "effectiveAt": null,
+      "lastVerifiedAt": "2026-12-08",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/08/2026-24865/agency-information-collection-activities-proposed-collection-ecomments-requested-revision-and",
+      "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24865?publication_date=2026-12-08",
+      "entities": [
+        {
+          "entityId": "agency:doj",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "topic:policy-changes",
+          "relation": "categorized_as",
+          "basis": "matched",
+          "confidence": 0.6
+        },
+        {
+          "entityId": "agency:eoir",
+          "relation": "mentions",
+          "basis": "matched",
+          "confidence": 0.95
+        }
+      ],
+      "impact": {
+        "countries": [],
+        "visaCategories": [],
+        "forms": [
+          {
+            "entityId": "form:eoir-27",
+            "basis": "stated",
+            "evidence": "…practitioners must enter an appearance on the record in immigration proceedings before the Board. To enter an appearance, the practitioner must file a completed Form EOIR-27, Notice of Entry of Appearance as Attorney or Representative Before the Board of Immigration Appeals, and serve a copy on…",
+            "method": "derived_weak",
+            "confidence": 0.5
+          }
+        ],
+        "processes": [],
+        "agencies": [
+          {
+            "entityId": "agency:doj",
+            "basis": "derived",
+            "confidence": 0.99
+          }
+        ],
+        "employers": [],
+        "universities": [],
+        "states": [],
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
+      },
+      "reviewStatus": "auto",
+      "sourceDocument": {
+        "file": "federal_register_2026-24865.txt",
+        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/08/2026-24865.txt",
+        "contentHash": "sha256:cca200ebbe13a449382b649f16fc02de13ffc8a74752fdc505cb7d2d4461c6b9",
+        "characters": 7922,
+        "retrievedAt": "2026-12-08",
+        "adapter": "federal-register@2"
+      }
+    },
+    {
+      "id": "federal_register:2026-24860",
+      "sourceKey": "federal_register",
+      "issuingAgencyId": "agency:dhs",
+      "classification": "announcement",
+      "severity": "routine",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Record of Abandonment of Lawful Permanent Resident Status",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed extension of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e., the time, effort, and resources used by the respondents to respond), the estimated cost to the respondent, and the actual information collection instruments.",
+      "publishedAt": "2026-12-08",
+      "effectiveAt": null,
+      "lastVerifiedAt": "2026-12-08",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/08/2026-24860/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24860?publication_date=2026-12-08",
+      "entities": [
+        {
+          "entityId": "agency:dhs",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "agency:uscis",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "topic:policy-changes",
+          "relation": "categorized_as",
+          "basis": "matched",
+          "confidence": 0.6
+        }
+      ],
+      "impact": {
+        "countries": [],
+        "visaCategories": [],
+        "forms": [
+          {
+            "entityId": "form:i-407",
+            "basis": "stated",
+            "evidence": "…Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or households. Lawful Permanent Residents (LPRs) use Form I-407 to inform USCIS and formally record their abandonment of lawful permanent resident status. U.S. Citizenship and Immigration…",
+            "method": "derived_weak",
+            "confidence": 0.5
+          }
+        ],
+        "processes": [],
+        "agencies": [
+          {
+            "entityId": "agency:dhs",
+            "basis": "derived",
+            "confidence": 0.99
+          },
+          {
+            "entityId": "agency:uscis",
+            "basis": "derived",
+            "confidence": 0.99
+          }
+        ],
+        "employers": [],
+        "universities": [],
+        "states": [],
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
+      },
+      "reviewStatus": "auto",
+      "sourceDocument": {
+        "file": "federal_register_2026-24860.txt",
+        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/08/2026-24860.txt",
+        "contentHash": "sha256:8673b46fbb213c7dc05a5df9f4e7bf789aa384ca57f948cc6d2a50ff81d39732",
+        "characters": 5998,
+        "retrievedAt": "2026-12-08",
+        "adapter": "federal-register@2"
+      }
+    },
     {
       "id": "cbp_encounters:fy2027-oct",
       "sourceKey": "cbp_encounters",
