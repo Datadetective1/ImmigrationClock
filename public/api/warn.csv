@@ -1,6 +1,7 @@
 employer,normalized,city,county,state,noticeDate,effectiveDate,employees,layoffType,sourceUrl
 "EWC Controls, LLC",EWC CONTROLS,Englishtown,,NJ,,2027-04-01,71,,https://www.nj.gov/labor/employer-services/warn/
 Securitas Security Services,SECURITAS SECURITY,Parsippany,,NJ,,2027-03-31,106,,https://www.nj.gov/labor/employer-services/warn/
+Communications Test Design Inc.,COMMUNICATIONS TEST DESIGN,Logan Twp,,NJ,,2027-03-19,207,,https://www.nj.gov/labor/employer-services/warn/
 Novo Nordisk,NOVO NORDISK,Plainsboro,,NJ,,2027-02-17,215,,https://www.nj.gov/labor/employer-services/warn/
 Vonage Holdings,VONAGE HOLDINGS,Holmdel,,NJ,,2027-02-16,84,,https://www.nj.gov/labor/employer-services/warn/
 "RWJ Barnabas Health, Inc",RWJ BARNABAS HEALTH,West Orange,,NJ,,2027-02-16,106,,https://www.nj.gov/labor/employer-services/warn/
@@ -27,9 +28,14 @@ Reovery Centers of America,REOVERY CENTERS OF AMERICA,Mays Landing,,NJ,,2026-12-
 Barrette Outdoor Living,BARRETTE OUTDOOR LIVING,Egg Harbor City,,NJ,,2026-12-13,59,,https://www.nj.gov/labor/employer-services/warn/
 Merck & Co,MERCK,Rahway,,NJ,,2026-12-11,54,,https://www.nj.gov/labor/employer-services/warn/
 Optum,OPTUM,Basking Ridge,,NJ,,2026-12-07,57,,https://www.nj.gov/labor/employer-services/warn/
+Kontoor Brands_Helly Hansen (U.S.) Inc,KONTOOR BRANDS_HELLY HANSEN (U S ),Sumner,,WA,2026-12-07,2027-03-01,61,Permanent,https://esd.wa.gov/about-employees/WARN
+"Blue Star Growers, Inc.",BLUE STAR GROWERS,Cashmere,,WA,2026-12-07,2027-02-02,148,Permanent,https://esd.wa.gov/about-employees/WARN
+Catalight Foundation,CATALIGHT FOUNDATION,Teleworking in State,,WA,2026-12-06,2026-12-04,3,Permanent,https://esd.wa.gov/about-employees/WARN
+"Enterprise Community Partners, Inc.",ENTERPRISE COMMUNITY PARTNERS,"20 Hollins Street, Suite 202 Baltimore, MD 21201",,MD,2026-12-03,2027-02-01,292,Mass Layoff - No Recall,https://www.dllr.state.md.us/employment/warn.shtml
 James River Insurance,JAMES RIVER INSURANCE,Richmond VA,,VA,2026-12-02,,17,Layoff,https://www.vec.virginia.gov/warn-notices
 Milgard Windows and Doors,MILGARD WINDOWS AND DOORS,Fife,,WA,2026-12-02,2027-02-12,131,Permanent,https://esd.wa.gov/about-employees/WARN
 SSP America,SSP AMERICA,Seattle,,WA,2026-12-02,2027-01-31,70,Temporary,https://esd.wa.gov/about-employees/WARN
+The Catalight Foundation,THE CATALIGHT FOUNDATION,"2730 Shadelands Drive Walnut Creek, CA 94598",,MD,2026-12-01,2026-12-04,1,Mass Layoff - No Recall,https://www.dllr.state.md.us/employment/warn.shtml
 Leidos,LEIDOS,Ashburn VA,,VA,2026-12-01,,84,Layoff,https://www.vec.virginia.gov/warn-notices
 Prudential Insurance Company of America,PRUDENTIAL INSURANCE OF AMERICA,Newark,,NJ,,2026-11-28,125,,https://www.nj.gov/labor/employer-services/warn/
 Fred Meyer,FRED MEYER,Tacoma,,WA,2026-11-27,2027-01-31,113,Permanent,https://esd.wa.gov/about-employees/WARN
@@ -271,7 +277,6 @@ Alan Ritchey Incorporated,ALAN RITCHEY,Irving,Dallas,TX,2026-06-08,2026-09-14,23
 El Paso Independent School District,EL PASO INDEPENDENT SCHOOL DISTRICT,El Paso,El Paso,TX,2026-06-08,2026-06-19,250,,https://data.texas.gov/d/8w53-c4f6
 "AGI Ground, Inc.",AGI GROUND,"7050 Friendship Rd Baltimore, MD 21240",,MD,2026-06-08,2026-05-02,54,Plant Closure,https://www.dllr.state.md.us/employment/warn.shtml
 "Expeditors International of Washington, Inc.",EXPEDITORS INTERNATIONAL OF WASHINGTON,Various locations in Washington,,WA,2026-06-08,2026-08-08,230,Permanent,https://esd.wa.gov/about-employees/WARN
-"Lavish Roots, Inc.",LAVISH ROOTS,"Seattle, Bellevue, Redmond",,WA,2026-06-08,2026-08-09,263,Permanent,https://esd.wa.gov/about-employees/WARN
 Parkhurst Dining LLC (Randolph Macon College Site),PARKHURST DINING (RANDOLPH MACON COLLEGE SITE),Ashland VA,,VA,2026-06-05,,80,Closure,https://www.vec.virginia.gov/warn-notices
 MW Components (Matthew Warren Inc's USA Fastner Facility),MW COMPONENTS (MATTHEW WARREN 'S FASTNER FACILITY),Houston,Harris,TX,2026-06-04,2026-08-10,53,,https://data.texas.gov/d/8w53-c4f6
 Kennedy Krieger Institute,KENNEDY KRIEGER INSTITUTE,"3901 Greenspring Drive Baltimore, MD 21211",,MD,2026-06-04,2026-08-07,8,"Mass Layoff - No Recall Note: Performing work at the Center for Autism Services, Science and Innovation- Classrooms",https://www.dllr.state.md.us/employment/warn.shtml
