@@ -28,6 +28,9 @@ Temps de lecture estimé : 3 minutes
 
 AUTRES MISES À JOUR OFFICIELLES DE LA SEMAINE
 
+  - Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program
+    Règle définitive | DHS | 7 décembre 2026
+    Lire le document officiel: https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program
   - Board of Immigration Appeals precedent: 30 I&N Dec. 267 (BIA 2026)
     Décision de justice | Immigration courts (EOIR) | 4 décembre 2026
     Qui est concerné: Personnes ayant une affaire devant un tribunal de l'immigration
@@ -41,9 +44,6 @@ AUTRES MISES À JOUR OFFICIELLES DE LA SEMAINE
   - Secure Travel and Identity Document Replacement
     Mise à jour de politique | USCIS | 9 décembre 2026
     Lire le document officiel: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-SecureDocs.pdf
-  - Executive Order: Establishing the National Compact to Defeat Violent Crime
-    Action de l'exécutif | The White House | 10 décembre 2026
-    Lire le document officiel: https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/
 
 VOUS SUIVEZ LE VISA BULLETIN ?
 Inscrivez-vous aux alertes gratuites par e-mail avec les deux dates de votre catégorie et de votre pays.
@@ -82,6 +82,7 @@ Chaque mise à jour renvoie directement à la source gouvernementale d'origine. 
 Les titres et résumés sont cités exactement tels que publiés par le gouvernement américain, en anglais. Nous ne traduisons pas les textes officiels : une citation traduite n'est plus une citation.
 
 Lire ce numéro en ligne: https://immigrationclock.com/newsletter/weekly-fr-2026-12-11/fr.html
+Contact: contact@immigrationclock.com
 Se désabonner: {{{RESEND_UNSUBSCRIBE_URL}}}
 
 ImmigrationClock publie des données publiques du gouvernement américain. Ce n'est pas un cabinet d'avocats et ne fournit aucun conseil juridique.

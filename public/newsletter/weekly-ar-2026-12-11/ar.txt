@@ -28,6 +28,9 @@ IMMIGRATIONCLOCK | IMMIGRATION PULSE
 
 تحديثات رسمية أخرى هذا الأسبوع
 
+  - Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program
+    قاعدة نهائية | DHS | 7 ديسمبر 2026
+    اقرأ الوثيقة الرسمية: https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program
   - Board of Immigration Appeals precedent: 30 I&N Dec. 267 (BIA 2026)
     قرار قضائي | Immigration courts (EOIR) | 4 ديسمبر 2026
     من يعنيه الأمر: أصحاب القضايا أمام محاكم الهجرة
@@ -41,9 +44,6 @@ IMMIGRATIONCLOCK | IMMIGRATION PULSE
   - Secure Travel and Identity Document Replacement
     تحديث سياسة | USCIS | 9 ديسمبر 2026
     اقرأ الوثيقة الرسمية: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-SecureDocs.pdf
-  - Executive Order: Establishing the National Compact to Defeat Violent Crime
-    إجراء تنفيذي | The White House | 10 ديسمبر 2026
-    اقرأ الوثيقة الرسمية: https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/
 
 تنتظر نشرة التأشيرات (VISA BULLETIN)؟
 اشترك في تنبيهات مجانية بالبريد الإلكتروني بالتاريخين الخاصين بفئتك وبلدك.
@@ -82,6 +82,7 @@ IMMIGRATIONCLOCK | IMMIGRATION PULSE
 عناوين الوثائق وملخصاتها منقولة حرفياً كما نشرتها الحكومة الأمريكية، باللغة الإنجليزية. لا نترجم النص الرسمي، لأن الاقتباس المترجم لم يعد اقتباساً.
 
 اقرأ هذا العدد على الويب: https://immigrationclock.com/newsletter/weekly-ar-2026-12-11/ar.html
+اتصل بنا: contact@immigrationclock.com
 إلغاء الاشتراك: {{{RESEND_UNSUBSCRIBE_URL}}}
 
 ينشر ImmigrationClock بيانات حكومية أمريكية عامة. وهو ليس مكتب محاماة ولا يقدّم استشارات قانونية.

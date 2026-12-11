@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T04:01:33.891Z",
+  "generatedAt": "2026-12-11T06:53:53.215Z",
   "since": "2026-09-12",
   "adapters": [
     {
       "key": "federal-register",
       "name": "Federal Register",
       "status": "ready",
-      "lastRunAt": "2026-12-11T04:01:32.175Z",
+      "lastRunAt": "2026-12-11T06:53:49.246Z",
       "ok": true,
       "eventCount": 86,
       "newCount": 0,
@@ -19,27 +19,23 @@
       "key": "executive-actions",
       "name": "Executive Orders & Presidential Proclamations",
       "status": "ready",
-      "lastRunAt": "2026-12-11T04:01:32.697Z",
+      "lastRunAt": "2026-12-11T06:53:52.253Z",
       "ok": true,
       "eventCount": 4,
       "newCount": 0,
       "latestPublishedAt": "2026-09-25",
       "warnings": [
-        "58 of 62 presidential document(s) were not immigration-related",
-        "could not fetch full text for 2026-20318",
-        "could not fetch full text for 2026-19333",
-        "could not fetch full text for 2026-19555",
-        "could not fetch full text for 2026-19554"
+        "58 of 62 presidential document(s) were not immigration-related"
       ]
     },
     {
       "key": "white-house-actions",
       "name": "White House presidential actions",
       "status": "ready",
-      "lastRunAt": "2026-12-11T04:01:32.896Z",
+      "lastRunAt": "2026-12-11T06:53:52.347Z",
       "ok": true,
       "eventCount": 1,
-      "newCount": 1,
+      "newCount": 0,
       "latestPublishedAt": "2026-12-10",
       "warnings": [
         "7 nomination or appointment post(s) skipped",
@@ -51,10 +47,10 @@
       "key": "uscis-newsroom",
       "name": "USCIS newsroom & policy alerts",
       "status": "ready",
-      "lastRunAt": "2026-12-11T04:01:32.994Z",
+      "lastRunAt": "2026-12-11T06:53:52.469Z",
       "ok": true,
       "eventCount": 14,
-      "newCount": 2,
+      "newCount": 0,
       "latestPublishedAt": "2026-12-10",
       "warnings": [
         "28 individual criminal-case press release(s) excluded by editorial policy (see adapter header)",
@@ -65,7 +61,7 @@
       "key": "uscis-policy-manual",
       "name": "USCIS Policy Manual",
       "status": "ready",
-      "lastRunAt": "2026-12-11T04:01:33.107Z",
+      "lastRunAt": "2026-12-11T06:53:52.524Z",
       "ok": true,
       "eventCount": 11,
       "newCount": 0,
@@ -76,7 +72,7 @@
       "key": "federal-courts",
       "name": "Federal court decisions",
       "status": "ready",
-      "lastRunAt": "2026-12-11T04:01:33.107Z",
+      "lastRunAt": "2026-12-11T06:53:52.524Z",
       "ok": true,
       "eventCount": 0,
       "newCount": 0,
@@ -89,18 +85,20 @@
       "key": "eoir-precedents",
       "name": "Immigration appeals precedent decisions",
       "status": "ready",
-      "lastRunAt": "2026-12-11T04:01:33.266Z",
-      "ok": true,
-      "eventCount": 1,
-      "newCount": 1,
-      "latestPublishedAt": "2026-12-10",
-      "warnings": []
+      "lastRunAt": "2026-12-11T06:53:52.606Z",
+      "ok": false,
+      "eventCount": 0,
+      "newCount": 0,
+      "latestPublishedAt": null,
+      "warnings": [
+        "HTTP 401 from https://www.justice.gov/eoir/ag-bia-decisions"
+      ]
     },
     {
       "key": "congress",
       "name": "Congress: bills and public laws",
       "status": "ready",
-      "lastRunAt": "2026-12-11T04:01:33.267Z",
+      "lastRunAt": "2026-12-11T06:53:52.606Z",
       "ok": true,
       "eventCount": 0,
       "newCount": 0,
@@ -113,7 +111,7 @@
       "key": "cbp-encounters",
       "name": "CBP nationwide encounters",
       "status": "live",
-      "lastRunAt": "2026-12-11T04:01:33.290Z",
+      "lastRunAt": "2026-12-11T06:53:52.625Z",
       "ok": true,
       "eventCount": 1,
       "newCount": 0,
@@ -126,18 +124,20 @@
       "key": "eoir-caseload",
       "name": "Immigration court caseload (EOIR)",
       "status": "live",
-      "lastRunAt": "2026-12-11T04:01:33.292Z",
-      "ok": true,
+      "lastRunAt": "2026-12-11T06:53:52.626Z",
+      "ok": false,
       "eventCount": 1,
       "newCount": 0,
       "latestPublishedAt": "2026-10-28",
-      "warnings": []
+      "warnings": [
+        "EOIR's caseload table could not be read (HTTP 401); last read 2026-12-11"
+      ]
     },
     {
       "key": "dol-oflc",
       "name": "DOL Office of Foreign Labor Certification",
       "status": "ready",
-      "lastRunAt": "2026-12-11T04:01:33.871Z",
+      "lastRunAt": "2026-12-11T06:53:53.197Z",
       "ok": true,
       "eventCount": 0,
       "newCount": 0,
@@ -164,12 +164,7 @@
       "deadline": 12
     }
   },
-  "addedIds": [
-    "white_house_actions:establishing-the-national-compact-to-defeat-violent-crime",
-    "uscis_newsroom:8e401ff5-8c3d-4db7-bacc-4c57a19a618d",
-    "eoir_precedents:30-in-dec-296",
-    "uscis_newsroom:deba385f-a4a0-4f24-b2bb-703b62380f06"
-  ],
+  "addedIds": [],
   "events": [
     {
       "id": "cbp_encounters:fy2027-oct",
@@ -780,9 +775,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-24995.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/09/2026-24995.txt",
-        "contentHash": "sha256:ab8a8357f39d979b458232fa70ed242e4513532ac778098f415f2dac98ed5649",
-        "characters": 6414,
-        "retrievedAt": "2026-12-10",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -822,15 +817,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:n-600",
-            "basis": "stated",
-            "evidence": "…component of the DHS sponsoring the collection: N-600; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Form N-600 collects information from applicants who are requesting a Certificate of Citizenship because they acquired United States…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -854,9 +841,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-24994.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/09/2026-24994.txt",
-        "contentHash": "sha256:f04a1697a2bb520985a42672a778e1db95ae5129313c5a9d31ad389ee760ded4",
-        "characters": 7465,
-        "retrievedAt": "2026-12-10",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -896,15 +883,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-140",
-            "basis": "stated",
-            "evidence": "…of the Form/Collection: Immigrant Petition for Alien Workers. (3) Agency form number, if any, and the applicable component of the DHS sponsoring the collection: I-140; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Business or other…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -928,9 +907,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-24992.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/09/2026-24992.txt",
-        "contentHash": "sha256:469d331201b0c4f2db5985a87f2a0966b5b6c413056fac3caa5d7b32ac6fabe0",
-        "characters": 6317,
-        "retrievedAt": "2026-12-10",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -1001,9 +980,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-24987.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/09/2026-24987.txt",
-        "contentHash": "sha256:2a67bc734fdba81eee6883da72bcfd2806c07d7674abbe86e05dd2deebe5e56f",
-        "characters": 6123,
-        "retrievedAt": "2026-12-10",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -1067,9 +1046,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-24986.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/09/2026-24986.txt",
-        "contentHash": "sha256:03dda1c770d78efd1a1d1a56d5053609bb56b495acc002e3c22e33c31c9ae95e",
-        "characters": 7490,
-        "retrievedAt": "2026-12-10",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -1103,15 +1082,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-797",
-            "basis": "stated",
-            "evidence": "…question ``Are you represented by Counsel/Attorney.'' The commentators also state that there appears to be a typo as the proposed form refers to 1-797, not USCIS Form I-797 Notice of Action. The commentators also state that the additionally necessary information in guidance comments is not…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -1124,20 +1095,15 @@
         "universities": [],
         "states": [],
         "completeness": "unspecified",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "The proposed form will have instructions that the applicant must provide at least either a phone number or an email address for the investigating agency official.",
-          "effectiveFrom": null
-        },
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-24973.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/09/2026-24973.txt",
-        "contentHash": "sha256:41a932b468a2eec6d3d256d73aa4a17ced7250a75b586e794825e398d7757c0b",
-        "characters": 23544,
-        "retrievedAt": "2026-12-10",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -1243,15 +1209,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:eoir-27",
-            "basis": "stated",
-            "evidence": "…practitioners must enter an appearance on the record in immigration proceedings before the Board. To enter an appearance, the practitioner must file a completed Form EOIR-27, Notice of Entry of Appearance as Attorney or Representative Before the Board of Immigration Appeals, and serve a copy on…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -1270,9 +1228,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-24865.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/08/2026-24865.txt",
-        "contentHash": "sha256:cca200ebbe13a449382b649f16fc02de13ffc8a74752fdc505cb7d2d4461c6b9",
-        "characters": 7922,
-        "retrievedAt": "2026-12-08",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -1312,15 +1270,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-407",
-            "basis": "stated",
-            "evidence": "…Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or households. Lawful Permanent Residents (LPRs) use Form I-407 to inform USCIS and formally record their abandonment of lawful permanent resident status. U.S. Citizenship and Immigration…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -1344,9 +1294,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-24860.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/08/2026-24860.txt",
-        "contentHash": "sha256:8673b46fbb213c7dc05a5df9f4e7bf789aa384ca57f948cc6d2a50ff81d39732",
-        "characters": 5998,
-        "retrievedAt": "2026-12-08",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -1384,16 +1334,7 @@
         }
       ],
       "impact": {
-        "countries": [
-          {
-            "entityId": "country:taiwan",
-            "basis": "stated",
-            "evidence": "DHS publishes the list of countries designated for VWP participation on the DHS VWP website at www.dhs.gov/visa-waiver-program . --------------------------------------------------------------------------- \\1\\ All references to ``country'' or ``countries'' in the laws authorizing the VWP are read to include Taiwan.",
-            "method": "derived_weak",
-            "relation": "designated_list",
-            "confidence": 0.5
-          }
-        ],
+        "countries": [],
         "visaCategories": [],
         "forms": [],
         "processes": [],
@@ -1407,15 +1348,16 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial"
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-24768.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/07/2026-24768.txt",
-        "contentHash": "sha256:fd106767d97f81ed80372e36dc6ad1e20c612216c8ab52c3a9a31560d56dfc99",
-        "characters": 16982,
-        "retrievedAt": "2026-12-06",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -1487,9 +1429,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-24766.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/07/2026-24766.txt",
-        "contentHash": "sha256:068e0688cf52ac03c5f01d6c4a0df3387c3c80797e25a1dbbfd9d58a248c83ac",
-        "characters": 4966,
-        "retrievedAt": "2026-12-06",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -1542,9 +1484,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-24739.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/07/2026-24739.txt",
-        "contentHash": "sha256:9517334a8264b88056e8f22aecec566479cadeb91fd919cbd2294eceb3214c4f",
-        "characters": 4046,
-        "retrievedAt": "2026-12-06",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -1686,15 +1628,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-907",
-            "basis": "stated",
-            "evidence": "…the Form/Collection: Request for Premium Processing Service. (3) Agency form number, if any, and the applicable component of the DHS sponsoring the collection: I-907; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [
           {
             "entityId": "process:premium-processing",
@@ -1726,9 +1660,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-24450.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/03/2026-24450.txt",
-        "contentHash": "sha256:a2299ea043aacc3fcf058b8552d526b8da3054146480654a394715b47fe87509",
-        "characters": 6116,
-        "retrievedAt": "2026-12-04",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -1889,20 +1823,15 @@
         "universities": [],
         "states": [],
         "completeness": "unspecified",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "…``based on the worker being in business for themself,'' \\119\\ which of course is the overarching inquiry of the economic reality test.\\120\\ And, the factor further stated that a worker must be ``marketing their services or labor to multiple entities'' for an impermanent relationship to be indicative of independent contractor status, when ``whether the worker engages in marketing, advertising, or…",
-          "effectiveFrom": "2027-01-22"
-        },
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-23777.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/11/23/2026-23777.txt",
-        "contentHash": "sha256:c6bcb38cdea510cce6407a1d35109b89a062be0c31ee443495dff7361593d6ae",
-        "characters": 194858,
-        "retrievedAt": "2026-11-21",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -2128,9 +2057,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-23635.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/11/20/2026-23635.txt",
-        "contentHash": "sha256:dc4cedd3bb8018b10db6726da7f0525bf41f22f09edc4422e2ca1d7b345f3d7f",
-        "characters": 4896,
-        "retrievedAt": "2026-11-20",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -2216,52 +2145,8 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:eb-2",
-            "basis": "stated",
-            "evidence": "…provisions of the INA.\\5\\ The INA provides one exception, which applies only to certain aliens eligible for the EB-2 visa classification.",
-            "method": "derived_high_confidence",
-            "confidence": 0.9
-          },
-          {
-            "entityId": "visa:eb-3",
-            "basis": "stated",
-            "evidence": "Section 1153(b)(3) governs the EB-3 classification of immigrant work visas granted to aliens who are either ``skilled workers,'' ``professionals,'' or ``other'' (unskilled) workers, as defined by the statute.",
-            "method": "derived_high_confidence",
-            "confidence": 0.9
-          }
-        ],
-        "forms": [
-          {
-            "entityId": "form:i-140",
-            "basis": "stated",
-            "evidence": "…certification applications and resulting certifications; established a 180-day validity period for the use of approved labor certifications filed in connection with an I-140 Immigrant Petition with USCIS; prohibited the sale, barter or purchase of permanent labor certifications and applications;…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:eta-9089",
-            "basis": "stated",
-            "evidence": "…domestic labor market for qualified U.S. workers, and post a NOF to employees before submitting an Application for Permanent Employment Certification (the current Form ETA-9089) to OFLC for review and processing. A request for a PWD, which is collected through the Application for Prevailing Wage…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:eta-9141",
-            "basis": "stated",
-            "evidence": "…Form ETA-9089) to OFLC for review and processing. A request for a PWD, which is collected through the Application for Prevailing Wage Determination (the current Form ETA-9141), enables OFLC to review the duties, requirements, and worksite location(s) of the job opportunity and provide the employer…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:eta-750a",
-            "basis": "stated",
-            "evidence": "…form number, or its associated appendices and related information collections. --------------------------------------------------------------------------- \\36\\ Forms ETA-750A and ETA-750B were used to process professional athlete applications and National Interest Waiver applications, prior to the…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "visaCategories": [],
+        "forms": [],
         "processes": [
           {
             "entityId": "process:labor-certification",
@@ -2281,12 +2166,8 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "exhaustive",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "…worker for an immigrant visa under the EB-2 or EB-3 preference categories generally must file a visa petition with the Department of Homeland Security (DHS) on the alien's behalf, and the petition must include a labor certification from the Secretary.\\4\\ Further, the Department of State (DOS) may not issue a visa unless the Secretary has issued a labor certification in conformity with the…",
-          "effectiveFrom": null
-        }
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "limitations": [
@@ -2295,9 +2176,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-23370.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/11/17/2026-23370.txt",
-        "contentHash": "sha256:8ab17eba7170435ac437a525752948373e1e3d559df2ed12ba51e361ca23eb51",
-        "characters": 192850,
-        "retrievedAt": "2026-11-17",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -2336,15 +2217,7 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:asylum",
-            "basis": "stated",
-            "evidence": "Other than the narrow exception for certain cases involving asylum applications, the Department intended for the 10-day appeal deadline to apply to all appeals, including appeals from decisions of an adjudicating official in practitioner discipline cases.",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "visaCategories": [],
         "forms": [],
         "processes": [],
         "agencies": [
@@ -2362,20 +2235,16 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "The IFR explained that this language ``would not change any existing understandings regarding when a removal order becomes final or when a petition for review must be filed.'' 91 FR 5271.",
-          "effectiveFrom": "2026-12-17"
-        }
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-23320.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/11/17/2026-23320.txt",
-        "contentHash": "sha256:ecb1dd646f31ee2b5024012df684e1d7a18757ff0ee2d92dac1e1ef0cd181209",
-        "characters": 193012,
-        "retrievedAt": "2026-11-17",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -2731,22 +2600,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:g-1190",
-            "basis": "stated",
-            "evidence": "…number of respondents and the amount of time estimated for an average respondent to respond: The estimated total number of respondents for the information collection Form G-1190 is 2,500 and the estimated hour burden per response is 0.083 hours. The estimated total number of respondents for the…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:g-1515",
-            "basis": "stated",
-            "evidence": "…collection Form G-1190 is 2,500 and the estimated hour burden per response is 0.083 hours. The estimated total number of respondents for the information collection Form G-1515 is 1,200 and the estimated hour burden per response is responses is 0.166 hours. (6) An estimate of the total public…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -2770,9 +2624,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-22320.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/11/02/2026-22320.txt",
-        "contentHash": "sha256:29cf3f5dcbc906f13ea243d17b718697427173c22f80e59acbb79ed274642653",
-        "characters": 6511,
-        "retrievedAt": "2026-10-31",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -2884,9 +2738,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-22212.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22212.txt",
-        "contentHash": "sha256:a3cecb2230580483c2f5c193fc112ffef5fda2568a61ef1cbc41104bfa6f3412",
-        "characters": 5606,
-        "retrievedAt": "2026-10-30",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -2926,15 +2780,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-936",
-            "basis": "stated",
-            "evidence": "…Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or households. USCIS will use the information collected on Form I-936 to discretionarily determine whether applicant or beneficiary may file a paper benefit request based on a claim that…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -2958,9 +2804,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-22139.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22139.txt",
-        "contentHash": "sha256:7e5e8be5ddf2d586e85dafda63200a24e1345109d9f04204b7608397f1d57b62",
-        "characters": 6605,
-        "retrievedAt": "2026-10-30",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -3518,7 +3364,7 @@
           {
             "entityId": "country:china",
             "basis": "stated",
-            "evidence": "…https://www.justice.gov/usao-gu/pr/prc-citizen-sentenced-conspiring-transport-illegal-aliens-guam , last accessed: Sept. 30, 2026. \\6\\ The Department of Justice, Citizen from the People's Republic of China Sentenced for Conspiracy to Transport Illegal Aliens, Feb. 25, 2025.…",
+            "evidence": "EVS-TAP allows prescreened nationals of the People's Republic of China (PRC) to travel to the CNMI without a visa for temporary visits under specified conditions.",
             "method": "derived_high_confidence",
             "relation": "nationals_of",
             "confidence": 0.9
@@ -3537,20 +3383,15 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Background Generally, under the Immigration and Nationality Act (INA), 8 U.S.C. 1101 et. seq., aliens seeking admission to the United States, including nonimmigrants visiting temporarily for business or pleasure, must obtain a visa before traveling to the United States.",
-          "effectiveFrom": "2026-10-30"
-        }
+        "completeness": "partial"
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-21880.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/27/2026-21880.txt",
-        "contentHash": "sha256:d4641115c3d2033e3e9032b7ebd715830d8ec54e9198219f5368d522806b2fa0",
-        "characters": 21885,
-        "retrievedAt": "2026-10-27",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -3744,9 +3585,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-21775.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/26/2026-21775.txt",
-        "contentHash": "sha256:0808de5a0fc686e2223dc5d47d567286caa412bc99df4b67bf9afdd47c27fd57",
-        "characters": 9438,
-        "retrievedAt": "2026-10-24",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -3785,31 +3626,8 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:eb-2",
-            "basis": "stated",
-            "evidence": "The Physicians National Interest Waiver will be used to notify foreign physician applicants of the medical service requirements for national interest waiver physicians applying for adjustment of status.",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
-        "forms": [
-          {
-            "entityId": "form:i-140",
-            "basis": "stated",
-            "evidence": "…used if you are an employment-based applicant for adjustment of status who is filing or has previously filed a Form I-485 as the principal beneficiary of a valid Form I-140 in an employment-based immigrant visa category that requires a job offer, and you now seek, in connection with your Form I-…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-485",
-            "basis": "stated",
-            "evidence": "…Without Change, of a Currently Approved Collection. (2) Title of the Form/Collection: Application to Register Permanent Residence or Adjust Status; Supplement A to Form I-485, Adjustment of Status Under Section 245(i); Supplement J, Confirmation of Bona Fide Offer or Request for Job Portability…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "visaCategories": [],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -3826,15 +3644,16 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial"
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-21698.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/23/2026-21698.txt",
-        "contentHash": "sha256:1b2b0943ca41e4b0fe71f1cc7a34d81eec92ff2347d1b236e1aa1d0abc54551f",
-        "characters": 7878,
-        "retrievedAt": "2026-10-23",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -3873,31 +3692,8 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:daca",
-            "basis": "stated",
-            "evidence": "Certain individuals, principally lawful permanent residents, conditional permanent residents, refugees, asylees, applicants for adjustment of status, noncitizens with pending Temporary Protected Status (TPS) applications and granted TPS, eligible recipients of Deferred Action for Childhood Arrivals (DACA),…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "visa:tps",
-            "basis": "stated",
-            "evidence": "Certain individuals, principally lawful permanent residents, conditional permanent residents, refugees, asylees, applicants for adjustment of status, noncitizens with pending Temporary Protected Status (TPS) applications and granted TPS, eligible recipients of Deferred Action for Childhood Arrivals (DACA),…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
-        "forms": [
-          {
-            "entityId": "form:i-131",
-            "basis": "stated",
-            "evidence": "…Travel Documents, Parole Documents, and Arrival/Departure Records. (3) Agency form number, if any, and the applicable component of the DHS sponsoring the collection: Form I-131; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "visaCategories": [],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -3914,15 +3710,16 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial"
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-21684.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/23/2026-21684.txt",
-        "contentHash": "sha256:956d3173cfe8839bcd9edae50b0d5197d2d9df7f01d6180985c6bf0c03711c77",
-        "characters": 7476,
-        "retrievedAt": "2026-10-23",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -3986,9 +3783,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-21683.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/23/2026-21683.txt",
-        "contentHash": "sha256:2a5a050fbf760e35e252dc2bc247538db80fb2dd3d55610c566c560019e96100",
-        "characters": 4908,
-        "retrievedAt": "2026-10-23",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -4052,9 +3849,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-21682.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/23/2026-21682.txt",
-        "contentHash": "sha256:38a6abe694c295ea7eb53e12f810b59396c668e82c5168535a5054be8d9d8621",
-        "characters": 4930,
-        "retrievedAt": "2026-10-23",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -4107,9 +3904,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-21662.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/23/2026-21662.txt",
-        "contentHash": "sha256:bf213987532e4f50dd86b4f2393a60f53d32ae4fb00852163e0980769d889f1a",
-        "characters": 6495,
-        "retrievedAt": "2026-10-23",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -4544,9 +4341,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-21063.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/15/2026-21063.txt",
-        "contentHash": "sha256:86ec5cfa67690e171c700996c8e85246cdb706cbca61c649c4f3c7a36c9d7429",
-        "characters": 17360,
-        "retrievedAt": "2026-10-15",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -4586,15 +4383,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:eoir-59",
-            "basis": "stated",
-            "evidence": "…place of birth. The request must be signed and either notarized or submitted under penalty of perjury. Although no specific form is required, individuals may use Form EOIR-59, Certification and Release of Records, available at https://www.justice.gov/eoir/eoir-forms . More information regarding…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -4607,20 +4396,15 @@
         "universities": [],
         "states": [],
         "completeness": "unspecified",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "The request must be signed and either notarized or submitted under penalty of perjury.",
-          "effectiveFrom": null
-        },
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-21062.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/15/2026-21062.txt",
-        "contentHash": "sha256:d69fddc2fed630144aa6116ad51a90eb83f27c1013d6efd0629f0c11287ee90c",
-        "characters": 25306,
-        "retrievedAt": "2026-10-15",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -4662,29 +4446,7 @@
             "confidence": 0.9
           }
         ],
-        "forms": [
-          {
-            "entityId": "form:i-485",
-            "basis": "stated",
-            "evidence": "…Determination No. 2020-02, 84 FR 65535 (Nov. 1, 2019). See also DHS, U.S. Citizenship and Immigration Services, Office of Performance and Quality Refugee Arrival and I-485 Applications to Register Permanent Residence or Adjust Status (data queried Feb. 2026). Department of State, Bureau of…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-590",
-            "basis": "stated",
-            "evidence": "…post-USCIS interview support, and facilitates the Priority 1 referrals to the USRAP process. After an alien is determined to have access to the USRAP, they may file a Form I-590, Registration for Classification as Refugee.\\10\\ Applications for refugee classification are primarily processed…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-730",
-            "basis": "stated",
-            "evidence": "…6, 1997). Other minor changes included renumbering from 207.8 to 207.9 and including updated DHS service procedures. Procedures for Filing a Derivative Petition (Form I-730) for a Spouse and Unmarried Children of a Refugee/Asylee, 63 FR 3792 (Jan. 27, 1998); Immigration Benefits Business…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -4696,20 +4458,15 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "In order to be eligible for refugee status, principal applicants must meet the requirements of the refugee definition in INA 101(a)(42), 8 U.S.C. 1101(a)(42), must be admissible to the United States, and must qualify under one of the designated USRAP processing priorities.\\17\\ USCIS may in turn terminate a derivative refugee's status if the principal's status is terminated.\\18\\…",
-          "effectiveFrom": "2026-10-14"
-        }
+        "completeness": "partial"
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-20956.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/14/2026-20956.txt",
-        "contentHash": "sha256:dff82adbf5818ff8be06cad117223d20834dcc22852e16be53c9fe510203447a",
-        "characters": 121877,
-        "retrievedAt": "2026-10-14",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -4754,31 +4511,8 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:tps",
-            "basis": "stated",
-            "evidence": "The commenter asserted that the application is not broadly accessible to all aliens subject to civil monetary penalties under the IFR but is limited to aliens who entered at or between a port of entry, those who arrived under a parole program, and those whose Temporary Protected Status had been terminated.",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "visa:asylum",
-            "basis": "stated",
-            "evidence": "Aliens who present themselves at a port of entry to seek asylum or other related protection are not subject to civil penalties under this rule. 3.",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
-        "forms": [
-          {
-            "entityId": "form:i-213",
-            "basis": "stated",
-            "evidence": "…encounter provides the only fact necessary to impose these penalties. Additionally, when USBP agents apprehend an alien entering unlawfully, the agents prepare a Form I-213, Record of Deportable/Inadmissible Alien, which documents the apprehension and is sufficient to demonstrate liability for…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "visaCategories": [],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -4800,20 +4534,16 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Under the IFR, an alien must file a notice of appeal within 15 business days of service of the initial decision and order. 8 CFR 281.1(e)(1).",
-          "effectiveFrom": "2026-10-14"
-        }
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-21024.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/14/2026-21024.txt",
-        "contentHash": "sha256:c63a5ca06350d324b4c750fed3839594861b7c3fa0f5a5932360e2c8db552d45",
-        "characters": 194430,
-        "retrievedAt": "2026-10-14",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -4846,73 +4576,8 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:tps",
-            "basis": "stated",
-            "evidence": "Section 244(a)(1)(B) of the INA, 8 U.S.C. 1254a(a)(1)(B), which states that the Secretary shall authorize employment and provide evidence of employment authorization for aliens who have been granted Temporary Protected Status;",
-            "method": "derived_high_confidence",
-            "confidence": 0.9
-          },
-          {
-            "entityId": "visa:refugee",
-            "basis": "stated",
-            "evidence": "DHS recognizes that aliens who are granted asylum or refugee status are authorized employment incident to their asylum or refugee status.",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "visa:asylum",
-            "basis": "stated",
-            "evidence": "Preap, 586 U.S. 392, 397 n.2 (2019). --------------------------------------------------------------------------- Section 208(d)(2) of the INA, 8 U.S.C. 1158(d)(2), which provides the Secretary with authority to grant employment authorization, in his or her discretion, to applicants for asylum if 180 days have passed…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
-        "forms": [
-          {
-            "entityId": "form:i-9",
-            "basis": "stated",
-            "evidence": "…--------------------------------------------------------------------------- USCIS updated the web page on the USCIS website with the appropriate information.\\21\\ USCIS also updated I-9 Central on the USCIS website and the Handbook for Employers, M-274, to provide employers and employees with…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-94",
-            "basis": "stated",
-            "evidence": "…--------------------------------------------------------------------------- \\15\\ In this case, the new status expiration date is the date stated on the alien's Form I-94, Arrival Departure document. \\16\\ An L-2 can still have other evidence of documentation of employment authorization, such as a…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-485",
-            "basis": "stated",
-            "evidence": "…and correct. --------------------------------------------------------------------------- For example, an alien with a pending adjustment of status application (Form I-485) has an EAD that expires on May 30, 2026. The alien's adjustment of status application has not been adjudicated and continues…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-765",
-            "basis": "stated",
-            "evidence": "…--------------------------------------------------------------------------- \\9\\ See 87 FR 26614, 26617-26 (May 4, 2022) (identifying USCIS' precarious fiscal status, the COVID-19 public health emergency, and dramatic increases in Form I-765 filings); see also 89 FR 24628, 24634-40 (Apr. 8, 2024)…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-766",
-            "basis": "stated",
-            "evidence": "…reaffirms and finalizes changes made by the IFR to DHS regulations to end the practice of automatically extending the validity of employment authorization documents (Forms I-766 or EADs) for aliens who have timely filed an application to renew their EAD in certain employment authorization…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-797c",
-            "basis": "stated",
-            "evidence": "…(``facially expired'') is considered unexpired under this rule for up to 540 days from the expiration date on the front of the EAD when combined with a Notice of Action (Form I-797C) indicating timely filing (that is, the receipt notice for the Form I-765 issued by USCIS has a receipt date that is…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "visaCategories": [],
+        "forms": [],
         "processes": [
           {
             "entityId": "process:employment-authorization",
@@ -4932,20 +4597,16 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "exhaustive",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Rather, the INA makes clear that aliens, to lawfully work in the United States, must be so authorized by law or a grant of employment authorization by the Secretary.",
-          "effectiveFrom": "2026-10-14"
-        }
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-20955.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/14/2026-20955.txt",
-        "contentHash": "sha256:95079e9355c044b8e4b29c131268081245c9525d44125944ba104205d1261b9e",
-        "characters": 193164,
-        "retrievedAt": "2026-10-14",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -4985,22 +4646,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-129",
-            "basis": "stated",
-            "evidence": "…instructs USCIS officers to give deference to a prior determination of a petitioner's, applicant's, or beneficiary's eligibility when adjudicating a request filed on Form I-129, Petition for a Nonimmigrant Worker, involving the same parties and the same underlying facts.\\1\\ This requirement most…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-539",
-            "basis": "stated",
-            "evidence": "…L-1, O-1, O-2, P-1, P-2, P-3, P-1S, P-2S, P-3S, Q-1, R-1, or TN nonimmigrant workers. For dependents of such workers, extension of stay requests may be filed on Form I-539, Application to Extend/Change Nonimmigrant Status. ---------------------------------------------------------------------------…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -5013,11 +4659,6 @@
         "universities": [],
         "states": [],
         "completeness": "unspecified",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Section 214(c)(1) of the INA, 8 U.S.C. 1184(c)(1), which, inter alia, authorizes the Secretary to prescribe how an importing employer may petition for nonimmigrant workers, as well as the form of the petition and the information that an importing employer must provide in the petition;",
-          "effectiveFrom": null
-        },
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
@@ -5027,9 +4668,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-20941.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/14/2026-20941.txt",
-        "contentHash": "sha256:11bdc8ab22e8688a036e1ed0584ecb4a4a9c863b8b4ad41322d87d0e82a4f36d",
-        "characters": 108393,
-        "retrievedAt": "2026-10-14",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -5254,13 +4895,6 @@
             "confidence": 0.9
           },
           {
-            "entityId": "visa:h-1b",
-            "basis": "stated",
-            "evidence": "…intended for F-1 nonimmigrant students to automatically extend status and/or employment authorization if they are selected beneficiaries of an H-1B cap petition that has been timely filed and is pending USCIS adjudication.\\35\\ The cap-gap occurs because an employer may not file, and USCIS may not accept, a…",
-            "method": "derived_high_confidence",
-            "confidence": 0.9
-          },
-          {
             "entityId": "visa:f-1",
             "basis": "stated",
             "evidence": "…fees for Optional Practical Training (OPT) to combat fraud, strengthen the integrity of the immigration system, and protect U.S. workers. The following fees would apply for each F-1 nonimmigrant student to engage in OPT through a Student and Exchange Visitor Program-certified institution: $70,000 for initial OPT;…",
@@ -5268,29 +4902,7 @@
             "confidence": 0.9
           }
         ],
-        "forms": [
-          {
-            "entityId": "form:i-765",
-            "basis": "stated",
-            "evidence": "…assume the added responsibility of maintaining the student's SEVIS record for the entire period of authorized OPT.\\47\\ The F-1 nonimmigrant student will then file a Form I-765, Application for Employment Authorization, with USCIS, which will adjudicate the application on the basis of the DSO's…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-20",
-            "basis": "stated",
-            "evidence": "…secure a training opportunity before the DSO can recommend OPT.\\46\\ Upon issuing the OPT recommendation, the DSO provides the F-1 nonimmigrant student with a signed Form I-20, and the educational institution must assume the added responsibility of maintaining the student's SEVIS record for the…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-983",
-            "basis": "stated",
-            "evidence": "…additional requirements for the educational institutions, F-1 nonimmigrant students, and their employers, for participating in STEM OPT.\\52\\ A student must submit the Form I-983, Training Plan for STEM OPT Students or successor form, which includes the employer's attestation of adherence to the…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -5302,12 +4914,7 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "exhaustive",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Participating schools must be certified by U.S.",
-          "effectiveFrom": null
-        }
+        "completeness": "partial"
       },
       "reviewStatus": "auto",
       "limitations": [
@@ -5316,9 +4923,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-20660.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/08/2026-20660.txt",
-        "contentHash": "sha256:7b4341b2ec018846bdc0547a00ed46a1bc8c6f64c8b366beb5efa07882b0c6cf",
-        "characters": 188120,
-        "retrievedAt": "2026-10-08",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -5434,9 +5041,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-20550.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/07/2026-20550.txt",
-        "contentHash": "sha256:41ce1c33b56cfeba797db6a0a625410f7c610f5ea988b3c9b80d787c3140fbda",
-        "characters": 2220,
-        "retrievedAt": "2026-10-07",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -5529,15 +5136,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-90",
-            "basis": "stated",
-            "evidence": "…sponsoring the collection: I-90; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or households. Form I-90 is used by USCIS to determine eligibility to replace a Lawful Permanent Resident Card. (5) An estimate of the total…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -5561,9 +5160,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-20422.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/06/2026-20422.txt",
-        "contentHash": "sha256:39afd3dfdc04afe11bbf0398d159d87ba136aff64b4458f56defa10fe4b467e0",
-        "characters": 6075,
-        "retrievedAt": "2026-10-06",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -5627,9 +5226,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-20367.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/05/2026-20367.txt",
-        "contentHash": "sha256:019568804f97d4e8cdd5c95a1a0bc0e7b411ef3dc6f86a67b4cd21ffdfbb9b38",
-        "characters": 4079,
-        "retrievedAt": "2026-10-03",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -5788,9 +5387,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-20233.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/02/2026-20233.txt",
-        "contentHash": "sha256:8671dde2a51aa8ebfc7ef0026316cd515204dc79ffac2773e44c46f6888e632c",
-        "characters": 7575,
-        "retrievedAt": "2026-10-02",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -5955,43 +5554,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-94",
-            "basis": "stated",
-            "evidence": "…258.41 250 N/A $0........................ 250 Fee. I-131 Immigration Parole Fee........... 1,020 3.36 34.32 1,054.32 1,050 N/A $30....................... 1,050 I-94 Immigration Fee................... 24 3.36 0.81 24.81 N/A 24 $0........................ 24…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-131",
-            "basis": "stated",
-            "evidence": "…3.36 17.16 527.16 520 N/A $10....................... 520 I-360 Special Immigrant Juvenile (SIJ) 250 3.36 8.41 258.41 250 N/A $0........................ 250 Fee. I-131 Immigration Parole Fee........... 1,020 3.36 34.32 1,054.32 1,050 N/A $30....................... 1,050 I-94 Immigration…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-589",
-            "basis": "stated",
-            "evidence": "…dollar fee -------------------------------------------------------------------------------------------------------------------------------------------------------- I-589 Asylum Fee (Initial fee for $100 3.36% $3.36 $103.36 $100 N/A $0........................ $100 aliens filing an application for…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-765",
-            "basis": "stated",
-            "evidence": "…$0........................ $100 aliens filing an application for asylum). I-589 Annual Pending Asylum Application 102 3.36 3.43 105.43 N/A 105 $3........................ 105 Fee. I-765 Initial Asylum Applicant 560 3.36 18.84 578.84 570 N/A $10....................... 570 Employment Authorization…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-821",
-            "basis": "stated",
-            "evidence": "…289.42 280 N/A $0........................ 280 Valid for 1 year. I-765 Re-parole EAD.................... 280 3.36 9.42 289.42 280 N/A $0........................ 280 I-821 TPS Fee.......................... 510 3.36 17.16 527.16 520 N/A $10....................... 520 I-360 Special Immigrant Juvenile…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -6010,9 +5573,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-20187.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/01/2026-20187.txt",
-        "contentHash": "sha256:9a549921268d34cd00144fc2b6b983d2a9caf24cdf915d8896b801a72bc525be",
-        "characters": 11889,
-        "retrievedAt": "2026-10-01",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -6076,9 +5639,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-20186.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/01/2026-20186.txt",
-        "contentHash": "sha256:c3220b6839de9f48959ef27049b67aab1531658676c5c12cc42598fc08399530",
-        "characters": 10281,
-        "retrievedAt": "2026-10-01",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -6116,25 +5679,8 @@
         }
       ],
       "impact": {
-        "countries": [
-          {
-            "entityId": "country:china",
-            "basis": "stated",
-            "evidence": "Electronic Visa Update System (EVUS) EVUS is an online system currently used by nationals of the People's Republic of China (PRC) holding a 10-year B-1, B-2, or B-1/B-2 (visitor) visa to provide required information to DHS prior to travel to the United States.",
-            "method": "derived_weak",
-            "relation": "nationals_of",
-            "confidence": 0.5
-          }
-        ],
-        "visaCategories": [
-          {
-            "entityId": "visa:b-1-b-2",
-            "basis": "stated",
-            "evidence": "Electronic Visa Update System (EVUS) EVUS is an online system currently used by nationals of the People's Republic of China (PRC) holding a 10-year B-1, B-2, or B-1/B-2 (visitor) visa to provide required information to DHS prior to travel to the United States.",
-            "method": "derived_high_confidence",
-            "confidence": 0.9
-          }
-        ],
+        "countries": [],
+        "visaCategories": [],
         "forms": [
           {
             "entityId": "form:i-94",
@@ -6160,20 +5706,16 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Electronic System for Travel Authorization (ESTA) ESTA is the online system through which aliens intending to enter the United States under the Visa Waiver Program (VWP) must obtain an electronic travel authorization in advance of travel to the United States.\\7\\ Each alien intending to travel by air, sea, or land to the United States under the VWP must receive a travel authorization via ESTA…",
-          "effectiveFrom": null
-        }
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-20185.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/01/2026-20185.txt",
-        "contentHash": "sha256:ae919298b68150443c7b8ff6b22b910f74770ce047ff1b85dfb9d34704aa54f7",
-        "characters": 19388,
-        "retrievedAt": "2026-10-01",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -6227,71 +5769,7 @@
             "confidence": 1
           }
         ],
-        "forms": [
-          {
-            "entityId": "form:i-956",
-            "basis": "stated",
-            "evidence": "…estimated cost of regional center terminations and reaffirmations is also updated, and, in response to public comments, those costs are now allocated only to initial Form I-956, Application for Regional Center Designation, and Form I-956F, Application for Approval of an Investment in a Commercial…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-956f",
-            "basis": "stated",
-            "evidence": "…is also updated, and, in response to public comments, those costs are now allocated only to initial Form I-956, Application for Regional Center Designation, and Form I-956F, Application for Approval of an Investment in a Commercial Enterprise, rather than to Form I-956 amendments. 4. Change to…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:g-1055",
-            "basis": "stated",
-            "evidence": "…fees include the cost of regional center terminations and reaffirmations, as explained later in this preamble. All adjusted fees are incorporated into the revised Form G-1055, Fee Schedule, included in the rulemaking docket.…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-527",
-            "basis": "stated",
-            "evidence": "…percent discount rates, in order, the ten-year (FY 2026 through FY 2035) figures will be $6.88 million and $5.66 million. Impacts associated with filing the new Form I-527, as well as a few expected Form I-829 filings from dependents separate from the principal filers, are categorized as costs, as…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-829",
-            "basis": "stated",
-            "evidence": "…ten-year (FY 2026 through FY 2035) figures will be $6.88 million and $5.66 million. Impacts associated with filing the new Form I-527, as well as a few expected Form I-829 filings from dependents separate from the principal filers, are categorized as costs, as are changes in forms' time burdens.…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-956g",
-            "basis": "stated",
-            "evidence": "…rates used in the proposed and final rules. --------------------------------------------------------------------------- \\20\\ See 90 FR 48516, 48525 (e.g. ``For Forms I-956G, Regional Center Annual Statement; I-956H, Bona Fides of Persons Involved with Regional Center Program; and I-956K,…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-924",
-            "basis": "stated",
-            "evidence": "…maintaining EB-5 program integrity. USCIS incurs costs to conduct these terminations and historically has funded those costs through EB-5 request fees (formerly a Form I-924, and more recently Forms I-956 and I-956F). In the proposed rule, USCIS estimated regional center termination costs…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-526",
-            "basis": "stated",
-            "evidence": "…information technology systems which process, adjudicate, and archive applications and petitions. Id. In the proposed rule, DHS included a $95 EB-5 technology fee for Forms I-526 and I-526E. See 90 FR 48516, 48530. The proposed fee was 1 percent of the fee before including the EB-5 technology fee,…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-526e",
-            "basis": "stated",
-            "evidence": "…the preamble include the $75 when it applies. In the proposed rule, DHS did not clarify when the EB-5 technology fee did not apply but listed a reduced fee for Form I-526E amendments in the preamble. See 90 FR 48516, 48517; see also proposed 8 CFR 106.2(d)(2). In this final rule, DHS clarifies…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -6303,20 +5781,15 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Any application, petition, or request postmarked on or after this date must be accompanied by the fees established by this final rule.",
-          "effectiveFrom": "2026-11-30"
-        }
+        "completeness": "partial"
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-20016.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/30/2026-20016.txt",
-        "contentHash": "sha256:837c624ef4a8d718df06d6d5364fada87bc18c0ede696673b5435bd29a4ddf05",
-        "characters": 193150,
-        "retrievedAt": "2026-09-30",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -6530,36 +6003,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-485",
-            "basis": "stated",
-            "evidence": "…(Aug. 21, 2026). In order to provide further clarity, this notice details the FY 2027 OBBBA inflation adjustments for the following DHS forms when filed with EOIR: Form I-485, Application to Register Permanent Residence or Adjust Status; Form I-589, Application for Asylum and for Withholding of…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-589",
-            "basis": "stated",
-            "evidence": "…FY 2027 OBBBA inflation adjustments for the following DHS forms when filed with EOIR: Form I-485, Application to Register Permanent Residence or Adjust Status; Form I-589, Application for Asylum and for Withholding of Removal; Form I-601, Application for Waiver of Grounds of Inadmissibility; and…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-821",
-            "basis": "stated",
-            "evidence": "…Residence or Adjust Status; Form I-589, Application for Asylum and for Withholding of Removal; Form I-601, Application for Waiver of Grounds of Inadmissibility; and Form I-821, Application for Temporary Protected Status. Importantly, this notice does not change any fees for these DHS forms…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-601",
-            "basis": "stated",
-            "evidence": "…when filed with EOIR: Form I-485, Application to Register Permanent Residence or Adjust Status; Form I-589, Application for Asylum and for Withholding of Removal; Form I-601, Application for Waiver of Grounds of Inadmissibility; and Form I-821, Application for Temporary Protected Status.…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -6583,9 +6027,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-19841.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/29/2026-19841.txt",
-        "contentHash": "sha256:2b98686dfa26276fff670872f2ebed4b3cdab9a967a1533bd8a8efc3f547141f",
-        "characters": 6883,
-        "retrievedAt": "2026-09-29",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -6736,29 +6180,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-352",
-            "basis": "stated",
-            "evidence": "…of Title 8 of the Code of Federal Regulations (CFR) provides for the posting of surety or cash bonds. All bonds posted in immigration cases shall be executed on Form I-352, Immigration Bond, and secured with some form of collateral by an Obligor. In the case of a cash bond, the Obligor will…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-312",
-            "basis": "stated",
-            "evidence": "…accept on their behalf the return of the collateral security deposited to secure the surety bond upon cancellation of the bond or performance of the Obligor. The Form I-312, Designation of Attorney in Fact, is the instrument used by the Obligor to officially designate their Attorney in Fact. Upon…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-312a",
-            "basis": "stated",
-            "evidence": "…fiduciary duties to the Obligor under the Form I-352 bond contract, and exercises due diligence in ensuring that remittances are made to the proper person, ICE uses Form I-312A as the document by which the Obligor could expressly indicate that a previously valid Form I-312 Attorney in Fact…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -6782,9 +6204,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-19853.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/29/2026-19853.txt",
-        "contentHash": "sha256:14f3fe2e7b55a055993d8093d7bc5c2678de4e84353713347e463dcb7a1825fb",
-        "characters": 6495,
-        "retrievedAt": "2026-09-29",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -7010,9 +6432,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-19756.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/28/2026-19756.txt",
-        "contentHash": "sha256:8a34119b3df051c2982b2c3c0d2809dcaf8df0bb73b256f5e223856ad7e4d8b8",
-        "characters": 6125,
-        "retrievedAt": "2026-09-26",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -7163,7 +6585,15 @@
         "A presidential document directs the executive branch. How and when it reaches individual cases depends on the agency guidance that implements it, which is published separately.",
         "The Federal Register published no abstract for this document; read the original.",
         "Signed 2026-09-25 and published 2026-10-02. It may have taken effect on signing."
-      ]
+      ],
+      "sourceDocument": {
+        "file": "federal_register_2026-20318.txt",
+        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/02/2026-20318.txt",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
+        "adapter": "executive-actions@2"
+      }
     },
     {
       "id": "uscis_newsroom:fb3fa1fb-5a6e-4bdf-bcb6-d14c6bcdff3d",
@@ -7547,9 +6977,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-19264.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/21/2026-19264.txt",
-        "contentHash": "sha256:c1f46b10f5ee5602886a584a1b10269ddf420a66f60f2c3de6051ee7f70fff20",
-        "characters": 9173,
-        "retrievedAt": "2026-09-21",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -7605,9 +7035,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-19253.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/21/2026-19253.txt",
-        "contentHash": "sha256:7ce3f6b2d64af0a196c3103520f950ab2a20b41274589d52a7d2dac9c05fa6c4",
-        "characters": 16135,
-        "retrievedAt": "2026-09-21",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -7667,7 +7097,15 @@
         "A presidential document directs the executive branch. How and when it reaches individual cases depends on the agency guidance that implements it, which is published separately.",
         "The Federal Register published no abstract for this document; read the original.",
         "Signed 2026-09-18 and published 2026-09-23. It may have taken effect on signing."
-      ]
+      ],
+      "sourceDocument": {
+        "file": "federal_register_2026-19555.txt",
+        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/23/2026-19555.txt",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
+        "adapter": "executive-actions@2"
+      }
     },
     {
       "id": "federal_register:2026-19554",
@@ -7712,7 +7150,15 @@
         "A presidential document directs the executive branch. How and when it reaches individual cases depends on the agency guidance that implements it, which is published separately.",
         "The Federal Register published no abstract for this document; read the original.",
         "Signed 2026-09-18 and published 2026-09-23. It may have taken effect on signing."
-      ]
+      ],
+      "sourceDocument": {
+        "file": "federal_register_2026-19554.txt",
+        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/23/2026-19554.txt",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
+        "adapter": "executive-actions@2"
+      }
     },
     {
       "id": "white_house_actions:enhancing-program-integrity-and-integrity-and-interagency-coordination-in-the-administration-of-the-h-1b-nonimmigrant-visa-program",
@@ -7849,29 +7295,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-864",
-            "basis": "stated",
-            "evidence": "…the sponsor does not repay the cost of those benefits to the agency that provided them. The Department of State uses the Department of Homeland's Security's (DHS) Form I-864, Affidavit of Support Under Section 213A of the Act--or Form I-864EZ, Affidavit of Support of Support Under Section 213A of…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-864w",
-            "basis": "stated",
-            "evidence": "…213A of the Act, if the applicant qualifies to use it--to determine whether the sponsor meets the minimum income requirements. The Department previously used DHS Form I-864W, Request for Exemption for Intending Immigrant's Affidavit of Support, to determine whether an applicant was eligible for an…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:ds-864e",
-            "basis": "stated",
-            "evidence": "…applicant was eligible for an exemption from filing these forms. However, OIRA approved discontinuation of Form I-864W on October 17, 2024. The Department developed Form DS-864E to facilitate the Department's continued ability to assess sponsor information in accordance with INA 213A (8 U.S.C.…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -7890,9 +7314,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-19142.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/18/2026-19142.txt",
-        "contentHash": "sha256:a586db85f55e3e437eb50953100735ced51108d180df8a3e4fd4ebfe60cf21f1",
-        "characters": 5835,
-        "retrievedAt": "2026-09-18",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -7932,15 +7356,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-526",
-            "basis": "stated",
-            "evidence": "…Register at 91 FR 58144, requesting public comments in connection with the Immigrant Petition by Standalone Investor, Immigrant Petition by Regional Center Investor (Form I-526) in accordance with the Paperwork Reduction Act of 1995. The type of collection was inadvertently indicated as a Revision…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -7967,9 +7383,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-19136.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/18/2026-19136.txt",
-        "contentHash": "sha256:2924d71f5fe7022dfc737569e0cbf5c7c59b8a3db80522c430e93e7faf1196a0",
-        "characters": 2132,
-        "retrievedAt": "2026-09-18",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -8009,15 +7425,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-360",
-            "basis": "stated",
-            "evidence": "…Information Collection in the Federal Register at 91 FR 58164, requesting public comments in connection with Petition for Amerasian, Widow(er), or Special Immigrant (Form I-360) in accordance with the Paperwork Reduction Act of 1995. The type of collection was inadvertently indicated as a Revision…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -8044,9 +7452,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-19135.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/18/2026-19135.txt",
-        "contentHash": "sha256:02ced8214e1dca290031cecb2b4cfe606befca05629c3a966bc9f978ed1bc83b",
-        "characters": 1953,
-        "retrievedAt": "2026-09-18",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -8221,9 +7629,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-19026.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/17/2026-19026.txt",
-        "contentHash": "sha256:70c182d759cb5420db2a263599282ddbb25ba1becc801f7fc95fa0c80ae044e8",
-        "characters": 7687,
-        "retrievedAt": "2026-09-17",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -8287,9 +7695,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-19025.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/17/2026-19025.txt",
-        "contentHash": "sha256:abe00f93f47f8c03a7c33ecf9d6b3609c3fa5dee134d0e7fb1896b43d5bf322c",
-        "characters": 6580,
-        "retrievedAt": "2026-09-17",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -8336,7 +7744,15 @@
         "A presidential document directs the executive branch. How and when it reaches individual cases depends on the agency guidance that implements it, which is published separately.",
         "The Federal Register published no abstract for this document; read the original.",
         "Signed 2026-09-16 and published 2026-09-21. It may have taken effect on signing."
-      ]
+      ],
+      "sourceDocument": {
+        "file": "federal_register_2026-19333.txt",
+        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/21/2026-19333.txt",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
+        "adapter": "executive-actions@2"
+      }
     },
     {
       "id": "federal_register:2026-18958",
@@ -8390,9 +7806,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18958.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/16/2026-18958.txt",
-        "contentHash": "sha256:7905d15873ef7139a6222b1ed0e56532a9fcfba02c8563c1965c51400da4276f",
-        "characters": 1567,
-        "retrievedAt": "2026-09-16",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -8513,9 +7929,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18736.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18736.txt",
-        "contentHash": "sha256:418e61c8dd16b3dd6988778f6117ce6ad6df6a61c1b56b5786d2776acc43edde",
-        "characters": 6592,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -8555,15 +7971,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:n-600",
-            "basis": "stated",
-            "evidence": "…component of the DHS sponsoring the collection: N-600; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Form N-600 collects information from applicants who are requesting a Certificate of Citizenship because they acquired United States…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -8587,9 +7995,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18724.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18724.txt",
-        "contentHash": "sha256:71ab032fc84e80fef2f24480354af505dff1f2bfd0647f792f53765f6662d129",
-        "characters": 7193,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -8629,43 +8037,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-956",
-            "basis": "stated",
-            "evidence": "…I-956G; I-956H; I-956K; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or households. The Form I-956 is used to request U.S. Citizenship and Immigration Services (USCIS) designation as a regional center under Immigration and…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-956f",
-            "basis": "stated",
-            "evidence": "…under Immigration and Nationality Act (INA) section 203(b)(5)(E), or to request an amendment to an approved regional center designated under INA 203(b)(5)(E). The Form I-956F is used by a designated regional center to request approval of each particular investment offering through an associated…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-956g",
-            "basis": "stated",
-            "evidence": "…Form I-956F is used by a designated regional center to request approval of each particular investment offering through an associated new commercial enterprise. The Form I-956G is used by regional centers to provide required information, certifications, and evidence to support their continued…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-956h",
-            "basis": "stated",
-            "evidence": "…Form I-956G for each Federal fiscal year (October 1 through September 30) on or before December 29 of the calendar year in which the Federal fiscal year ended. The Form I-956H must be completed by each person involved with a regional center, new commercial enterprise, or affiliated job-creating…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-956k",
-            "basis": "stated",
-            "evidence": "…Designation, or other forms where persons are required to attest to their eligibility to be involved with the EB-5 entity and compliance with INA section 203(b)(5)(H). The Form I-956K must be completed by each person acting as a direct or third-party promoter (including migration agents) of a…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -8683,20 +8055,15 @@
         "universities": [],
         "states": [],
         "completeness": "unspecified",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Each approved regional center must file Form I-956G for each Federal fiscal year (October 1 through September 30) on or before December 29 of the calendar year in which the Federal fiscal year ended.",
-          "effectiveFrom": null
-        },
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-18722.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18722.txt",
-        "contentHash": "sha256:0af32932435cb08d8806631e0f83bdddae281cb2a28495afacdaf77d7a65ff28",
-        "characters": 8801,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -8736,15 +8103,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-929",
-            "basis": "stated",
-            "evidence": "…immigrant visas, the U-1 nonimmigrant who has been granted adjustment of status must file an immigrant petition on behalf of the qualifying family member using Form I-929. Form I-929 is necessary for USCIS to make a determination that the eligibility requirements and conditions are met regarding…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -8762,20 +8121,15 @@
         "universities": [],
         "states": [],
         "completeness": "unspecified",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Before such family members may apply for adjustment of status or seek immigrant visas, the U-1 nonimmigrant who has been granted adjustment of status must file an immigrant petition on behalf of the qualifying family member using Form I-929.",
-          "effectiveFrom": null
-        },
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-18721.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18721.txt",
-        "contentHash": "sha256:20d32dce9b7a6b973ee47f12dbbdfb9d9391775424dfdffa6eb9d772b2e10092",
-        "characters": 6281,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -8815,15 +8169,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-881",
-            "basis": "stated",
-            "evidence": "…USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or households. The data collected on the Form I-881 is used by Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) asylum officers, EOIR…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -8847,9 +8193,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18720.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18720.txt",
-        "contentHash": "sha256:564ee1bd6a23e55e8059f19be97de49ea03d01a2f1d1b3778755403a9bf21752",
-        "characters": 6553,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -8889,15 +8235,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:n-470",
-            "basis": "stated",
-            "evidence": "…USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or households. The information collected on Form N-470 will be used to determine whether an alien who intends to be absent from the United States for a period of one year or more…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -8921,9 +8259,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18717.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18717.txt",
-        "contentHash": "sha256:f29c51cdf10a242f4304a80f51b27f11dda957614a69e54de8d394c2921bc99a",
-        "characters": 5882,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -8963,15 +8301,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:n-400",
-            "basis": "stated",
-            "evidence": "…Form/Collection: Application for Naturalization. [[Page 58155]] (3) Agency form number, if any, and the applicable component of the DHS sponsoring the collection: N-400; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -8995,9 +8325,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18716.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18716.txt",
-        "contentHash": "sha256:72e828dc4b05c6b8b6303676b7f98da54d0c73c54a91dca7b2cd201245d17159",
-        "characters": 6483,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -9037,22 +8367,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:n-400",
-            "basis": "stated",
-            "evidence": "…Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or households. Form N- 336 is used by an individual whose Form N-400, Application for Naturalization was denied, to request a hearing before an immigration officer on the denial of the…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:n-336",
-            "basis": "stated",
-            "evidence": "…Application for Naturalization was denied, to request a hearing before an immigration officer on the denial of the N-400. USCIS uses the information submitted on Form N-336 to locate the requestor's file and schedule a hearing in the correct jurisdiction. It allows USCIS to determine if there is…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9076,9 +8391,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18714.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18714.txt",
-        "contentHash": "sha256:9ae6c316143a0bc4c06d6bc0ab31a27599879e041384a88488ac629f1c2036a1",
-        "characters": 6504,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -9142,9 +8457,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18713.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18713.txt",
-        "contentHash": "sha256:c57e178d72dee7022bdd779d192507352a475ca68b1bb09e0f58bd2d8b0eae9f",
-        "characters": 5982,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -9221,9 +8536,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18712.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18712.txt",
-        "contentHash": "sha256:fcec8783fe6cdd41e280ea6a5b79845666484df539ca2919fa6e17fd541171b9",
-        "characters": 7566,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -9277,15 +8592,7 @@
             "confidence": 1
           }
         ],
-        "forms": [
-          {
-            "entityId": "form:i-821",
-            "basis": "stated",
-            "evidence": "…Form/Collection: Application for Temporary Protected Status. (3) Agency form number, if any, and the applicable component of the DHS sponsoring the collection: I-821; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9308,9 +8615,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18711.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18711.txt",
-        "contentHash": "sha256:fea3a9f2ffb11efb3eb3199dd1ef1c3b9f9d0a5b1aca07a907767f89ed51a0ea",
-        "characters": 6165,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -9374,9 +8681,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18710.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18710.txt",
-        "contentHash": "sha256:bc6cb6a33032e26487c508ad9b4a92b0b0ff71d79c5405334f821f648fc74231",
-        "characters": 5946,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -9416,22 +8723,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-765",
-            "basis": "stated",
-            "evidence": "…for Employment Authorization for Abused Nonimmigrant Spouse. (3) Agency form number, if any, and the applicable component of the DHS sponsoring the collection: I-765; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-765v",
-            "basis": "stated",
-            "evidence": "…collection: I-765; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or households. USCIS uses Form I-765V, Application for Employment Authorization for Abused Nonimmigrant Spouse, to collect the information needed determine if…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [
           {
             "entityId": "process:employment-authorization",
@@ -9457,20 +8749,15 @@
         "universities": [],
         "states": [],
         "completeness": "unspecified",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Noncitizens are required to possess an EAD as evidence of work authorization.",
-          "effectiveFrom": null
-        },
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-18709.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18709.txt",
-        "contentHash": "sha256:c63943baa1d7f55f24070420b64fa2364797d8828d42ae56da3353460bb22106",
-        "characters": 6950,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -9510,15 +8797,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-698",
-            "basis": "stated",
-            "evidence": "…I-698; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: [Individuals and Households. The data collected on Form I-698 is used by USCIS to determine the eligibility to adjust an applicant's residence status. (5) An estimate of the total…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9542,9 +8821,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18708.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18708.txt",
-        "contentHash": "sha256:b52f095f79b980872ed91611d8d85eaab0238f09ba9ffd15e4fe38c32cd0211c",
-        "characters": 5962,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -9584,15 +8863,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-602",
-            "basis": "stated",
-            "evidence": "…I-602; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or households. The data collected on Form I-602, Application by Refugee for Waiver of Inadmissibility Grounds, will be used by USCIS to determine eligibility for waivers,…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9616,9 +8887,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18705.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18705.txt",
-        "contentHash": "sha256:61847ac134ae16431d88119ae955870a065985c70f79eabdde68fd22b87cd0f4",
-        "characters": 5898,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -9658,15 +8929,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-690",
-            "basis": "stated",
-            "evidence": "…households. Applicants for lawful permanent residence under INA 210 or 245A who are inadmissible under certain grounds of inadmissibility at INA 212(a) would use Form I-690 to seek a waiver of inadmissibility. USCIS uses the information provided through Form I-690 to adjudicate waiver requests…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9690,9 +8953,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18703.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18703.txt",
-        "contentHash": "sha256:3985605822fa76db8c5f7ef252abe23fae61d03772293be9f299f877a56d72c5",
-        "characters": 6514,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -9732,15 +8995,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-601a",
-            "basis": "stated",
-            "evidence": "…inadmissibility on a case-by- case basis. The information collected from an applicant on an Application for Provisional Unlawful Presence Waiver of Inadmissibility, Form I-601A, is necessary for U.S. Citizenship and Immigration Services (USCIS) to determine not only whether the applicant meets the…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9764,9 +9019,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18693.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18693.txt",
-        "contentHash": "sha256:95cf967a6b869679794d03077d083e8ab451bf673cfc6b7c15ba8dd5adec6da6",
-        "characters": 6767,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -9805,24 +9060,8 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:tps",
-            "basis": "stated",
-            "evidence": "Furthermore, this information collection is used by individuals who are seeking for Temporary Protected Status (TPS).",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
-        "forms": [
-          {
-            "entityId": "form:i-601",
-            "basis": "stated",
-            "evidence": "…number of respondents and the amount of time estimated for an average respondent to respond: The estimated total number of respondents for the information collection Form I-601 is 15,700 and the estimated hour burden per response is 1.47 hours. (6) An estimate of the total public burden (in hours)…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "visaCategories": [],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9839,15 +9078,16 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial"
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-18692.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18692.txt",
-        "contentHash": "sha256:9740385bb61f295ad5978663f43f98dd062011d6efb655b9db3c35204d341b84",
-        "characters": 6000,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -9911,9 +9151,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18690.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18690.txt",
-        "contentHash": "sha256:585525a1b58d439ba390c9dbdc65aa23bb68d9a77c85a0219315f372fd190855",
-        "characters": 6564,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -9953,15 +9193,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-566",
-            "basis": "stated",
-            "evidence": "…uses data collected on this form in the adjudication of change or adjustment of status applications from aliens in A, G, or NATO classifications. USCIS also uses Form I-566 to notify DOS of the results of these adjudications. The information provided on this form continues to ensure effective…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [
           {
             "entityId": "process:employment-authorization",
@@ -9993,9 +9225,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18689.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18689.txt",
-        "contentHash": "sha256:b29cd13c592ec59b28fb360a42ff63e84aa675839cf9e4fceaf99f704619f7d9",
-        "characters": 7125,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -10035,15 +9267,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-539",
-            "basis": "stated",
-            "evidence": "…Form/Collection: Application To Extend/Change Nonimmigrant Status. (3) Agency form number, if any, and the applicable component of the DHS sponsoring the collection: I-539; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -10067,9 +9291,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18688.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18688.txt",
-        "contentHash": "sha256:33fa8614f2aec60d67531e8592db593b3b8a9c98b60378f46d9d72538f60e186",
-        "characters": 6400,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -10109,22 +9333,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-526",
-            "basis": "stated",
-            "evidence": "…collection: I-526; I-526E; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or households. The form I-526 is used by a standalone investor to petition USCIS for status as an immigrant to the United States under section 203(b)(5)…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-526e",
-            "basis": "stated",
-            "evidence": "…investor to petition USCIS for status as an immigrant to the United States under section 203(b)(5) of the Immigration and Nationality Act (INA), as amended. The form I-526E is used by an investor pooling their investment with one or more qualified immigrants participating in the Regional Center…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -10148,9 +9357,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18687.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18687.txt",
-        "contentHash": "sha256:9389213a02c2bb0d722404a24daf1f2a81c73d8114b3251eb95ca4dcdc08d5c9",
-        "characters": 6719,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -10190,15 +9399,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-360",
-            "basis": "stated",
-            "evidence": "…Form/Collection: Petition for Amerasian, Widow(er), or Special Immigrant. (3) Agency form number, if any, and the applicable component of the DHS sponsoring the collection: Form I-360; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Form…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -10222,9 +9423,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18686.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18686.txt",
-        "contentHash": "sha256:ff27ad80e1d5759c8196c97a5d8dd180c6b2a81270b6b4df5157dacab6e5914c",
-        "characters": 7383,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -10264,22 +9465,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-290b",
-            "basis": "stated",
-            "evidence": "…collection: I-290B; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief [[Page 58141]] abstract: Primary: Individuals or households. Form I-290B standardizes requests for appeals and motions and ensures that the basic information required to adjudicate appeals…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-17",
-            "basis": "stated",
-            "evidence": "…whether the applicant or petitioner is eligible for the requested immigration benefit. Form I-290B can also be filed with ICE by schools appealing decisions on Form I-17 filings for certification to ICE's Student and Exchange Visitor Program (SEVP). (5) An estimate of the total number of…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -10303,9 +9489,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18685.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18685.txt",
-        "contentHash": "sha256:33b435c5ee7fa91c68974fbd2dc41ecc6b03bec4421f085b7fb631b38354e1f3",
-        "characters": 6360,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -10345,15 +9531,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-212",
-            "basis": "stated",
-            "evidence": "…United States. The information collection required on an Application for Permission to Reapply for Admission into the United States After Deportation or Removal, Form I-212, is necessary for U.S. Citizenship and Immigration Services (USCIS) to determine whether the applicant is eligible to file…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -10377,9 +9555,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18684.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18684.txt",
-        "contentHash": "sha256:1595466dcbf203140fdea7f21e377e04d6ae873d822107981b5df6186e5df04a",
-        "characters": 7198,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -10419,15 +9597,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-192",
-            "basis": "stated",
-            "evidence": "…petitioners for U nonimmigrant status. CBP has developed an electronic filing system, called Electronic Secured Adjudication Forms Environment (e-SAFE), through which Form I-192 can be submitted when filed with CBP. (5) An estimate of the total number of respondents and the amount of time…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -10451,9 +9621,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18683.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18683.txt",
-        "contentHash": "sha256:0eb3a267f831c522677ac377b23fcee13e1bd9604ffa43965e10fbbbacc85f41",
-        "characters": 6506,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -10493,36 +9663,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-765",
-            "basis": "stated",
-            "evidence": "…verify the status of permanent or conditional residents and holders of advance parole documents (Form I-512/Form I- 512L/Form I-512T, Advance Parole Document, or Form I-765, Employment Authorization Document with travel endorsement) and determine whether the applicant is eligible for the requested…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-131a",
-            "basis": "stated",
-            "evidence": "…collection: I-131A; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: USCIS uses the information provided on Form I-131A to verify the status of permanent or conditional residents and holders of advance parole documents (Form I-512/Form I-…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-512",
-            "basis": "stated",
-            "evidence": "…Primary: USCIS uses the information provided on Form I-131A to verify the status of permanent or conditional residents and holders of advance parole documents (Form I-512/Form I- 512L/Form I-512T, Advance Parole Document, or Form I-765, Employment Authorization Document with travel endorsement)…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-512t",
-            "basis": "stated",
-            "evidence": "…information provided on Form I-131A to verify the status of permanent or conditional residents and holders of advance parole documents (Form I-512/Form I- 512L/Form I-512T, Advance Parole Document, or Form I-765, Employment Authorization Document with travel endorsement) and determine whether the…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -10546,9 +9687,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18681.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18681.txt",
-        "contentHash": "sha256:9e022b6b6f7616bcbf9cb415e7390999a7a81b5d94852179af4466ed68735bf4",
-        "characters": 6134,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -10612,9 +9753,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18680.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18680.txt",
-        "contentHash": "sha256:33ecccf743ac89d9155d086d09a16d80dff4b1ec9f03b9e2b2e00bf943f8be72",
-        "characters": 6527,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -10654,15 +9795,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-129f",
-            "basis": "stated",
-            "evidence": "…collection: I-129F; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief [[Page 58164]] abstract: Primary: Individuals or households. Form I-129F must be filed with U.S. Citizenship and Immigration Services (USCIS) by a citizen of the United States to petition…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -10680,20 +9813,15 @@
         "universities": [],
         "states": [],
         "completeness": "unspecified",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Form I-129F must be filed with U.S.",
-          "effectiveFrom": null
-        },
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "sourceDocument": {
         "file": "federal_register_2026-18679.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18679.txt",
-        "contentHash": "sha256:2369b3bb677c80fd0ca85183275dc4661e46f535ae9ba6abe3b999f6c1f174ca",
-        "characters": 6036,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -10757,9 +9885,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18675.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18675.txt",
-        "contentHash": "sha256:dc0a58c29cc7fcc37235064ffc14f5febdab7fec7cddd466f1cb9e62359bf51d",
-        "characters": 6389,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -10823,9 +9951,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18674.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18674.txt",
-        "contentHash": "sha256:e9b3f23b3d9ffe92b7acf6e3fb4b40c467d4e57f7682cac067b322e28447c4cb",
-        "characters": 5965,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -10896,9 +10024,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18673.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18673.txt",
-        "contentHash": "sha256:20edaa24cba8f38af185a06ecd3808bfc5773653b4a8d5ce3cd9df55cdd9418f",
-        "characters": 6007,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -10938,15 +10066,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-140",
-            "basis": "stated",
-            "evidence": "…of the Form/Collection: Immigrant Petition for Alien Workers. (3) Agency form number, if any, and the applicable component of the DHS sponsoring the collection: I-140; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Business or other…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -10970,9 +10090,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18672.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18672.txt",
-        "contentHash": "sha256:36108871af18ed71e4e819ca396fb182546a3f484eee208400f878730f3fca71",
-        "characters": 5987,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },
@@ -11036,9 +10156,9 @@
       "sourceDocument": {
         "file": "federal_register_2026-18671.txt",
         "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18671.txt",
-        "contentHash": "sha256:1ecd603f450aa5044bd895f0b928abbd2c962e06974f74d35f38d1c6106da086",
-        "characters": 7119,
-        "retrievedAt": "2026-09-12",
+        "contentHash": "sha256:bb5a969f379eefc84bbba9124ecd71d626079787a792f94fd58e2a233025cc19",
+        "characters": 1893,
+        "retrievedAt": "2026-12-11",
         "adapter": "federal-register@2"
       }
     },

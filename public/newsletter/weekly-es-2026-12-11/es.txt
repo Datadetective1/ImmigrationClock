@@ -28,6 +28,9 @@ Tiempo de lectura estimado: 3 minutos
 
 OTRAS NOVEDADES OFICIALES DE LA SEMANA
 
+  - Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program
+    Norma final | DHS | 7 de diciembre de 2026
+    Leer el documento oficial: https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program
   - Board of Immigration Appeals precedent: 30 I&N Dec. 267 (BIA 2026)
     Decisión judicial | Immigration courts (EOIR) | 4 de diciembre de 2026
     A quién se refiere: Personas con casos ante el tribunal de inmigración
@@ -41,9 +44,6 @@ OTRAS NOVEDADES OFICIALES DE LA SEMANA
   - Secure Travel and Identity Document Replacement
     Actualización de política | USCIS | 9 de diciembre de 2026
     Leer el documento oficial: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-SecureDocs.pdf
-  - Executive Order: Establishing the National Compact to Defeat Violent Crime
-    Acción ejecutiva | The White House | 10 de diciembre de 2026
-    Leer el documento oficial: https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/
 
 ¿ESPERA EL BOLETÍN DE VISAS?
 Suscríbase a alertas gratuitas por correo con las dos fechas de su categoría y país.
@@ -82,6 +82,7 @@ Cada actualización enlaza directamente con la fuente gubernamental original. Re
 Los títulos y resúmenes se citan exactamente como los publicó el gobierno de EE. UU., en inglés. No traducimos el texto oficial, porque una cita traducida deja de ser una cita.
 
 Leer este número en línea: https://immigrationclock.com/newsletter/weekly-es-2026-12-11/es.html
+Contacto: contact@immigrationclock.com
 Cancelar suscripción: {{{RESEND_UNSUBSCRIBE_URL}}}
 
 ImmigrationClock informa sobre datos públicos del gobierno de EE. UU. No es un bufete de abogados y no ofrece asesoramiento legal.
