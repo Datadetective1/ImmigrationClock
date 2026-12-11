@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T01:12:31.069Z",
-  "startedAt": "2026-12-10T01:12:29.617Z",
-  "finishedAt": "2026-12-10T01:12:31.069Z",
+  "generatedAt": "2026-12-11T04:00:27.723Z",
+  "startedAt": "2026-12-11T04:00:25.567Z",
+  "finishedAt": "2026-12-11T04:00:27.723Z",
   "ok": true,
   "errors": [],
   "note": "generatedAt is when this pipeline last ran. It is NOT a claim that the underlying datasets are real-time.",
@@ -10,7 +10,7 @@
     "value": 4,
     "period": "November 2026",
     "sourceUpdatedAt": "2026-11-01",
-    "fetchedAt": "2026-12-10T01:12:29.812Z",
+    "fetchedAt": "2026-12-11T04:00:25.881Z",
     "sourceName": "U.S. Bureau of Labor Statistics",
     "sourceUrl": "https://www.bls.gov/cps/",
     "note": "Seasonally adjusted national unemployment rate (LNS14000000)."
@@ -28,10 +28,10 @@
       "2026": 382490
     },
     "datasetUrl": "https://www.cbp.gov/sites/default/files/2026-11/nationwide-encounters-fy24-fy27-oct-aor.csv",
-    "fetchedAt": "2026-12-10T01:12:30.038Z",
+    "fetchedAt": "2026-12-11T04:00:26.286Z",
     "sourceName": "CBP Nationwide Encounters",
     "sourceUrl": "https://www.cbp.gov/newsroom/stats/nationwide-encounters",
-    "sourceUpdatedAt": "2026-12-10",
+    "sourceUpdatedAt": "2026-12-11",
     "note": "Nationwide encounters summed from CBP's published CSV. FY2027 is year-to-date through October 2026."
   },
   "warn": {
@@ -39,80 +39,50 @@
     "stale": false,
     "state": "TX",
     "ytdYear": 2026,
-    "ytdTotal": 12234,
-    "ytdCount": 69,
+    "ytdTotal": 18446,
+    "ytdCount": 123,
     "prevYear": 2025,
     "prevTotal": 26606,
     "prevCount": 287,
     "recent": [
       {
-        "noticeDate": "2026-06-23",
-        "employer": "JPMorgan Chase & Co.",
+        "noticeDate": "2026-12-08",
+        "employer": "Summit BHC Egypt, LLC-Great Oaks Recovery Center",
+        "city": "Egypt",
+        "employees": 53
+      },
+      {
+        "noticeDate": "2026-12-04",
+        "employer": "ExpressPoint Technology Services, Inc.",
+        "city": "El Paso",
+        "employees": 27
+      },
+      {
+        "noticeDate": "2026-11-23",
+        "employer": "CPC Special Logistics West, LLC",
+        "city": "Waxahachie",
+        "employees": 153
+      },
+      {
+        "noticeDate": "2026-11-23",
+        "employer": "CPC Special Logistics South, LLC",
+        "city": "Waxahachie",
+        "employees": 17
+      },
+      {
+        "noticeDate": "2026-11-23",
+        "employer": "Interface Security Systems",
         "city": "Plano",
-        "employees": 244
+        "employees": 49
       },
       {
-        "noticeDate": "2026-06-16",
-        "employer": "KUEHNE + NAGEL (KN) 2026",
-        "city": "Lewisville",
-        "employees": 90
-      },
-      {
-        "noticeDate": "2026-06-12",
-        "employer": "Fortrex (John Soules Foods, Inc.)",
-        "city": "Tyler",
-        "employees": 85
-      },
-      {
-        "noticeDate": "2026-06-12",
-        "employer": "First Student (DeSoto I.S.D.)",
-        "city": "De Soto",
-        "employees": 74
-      },
-      {
-        "noticeDate": "2026-06-12",
-        "employer": "SAKS GLOBAL (Neiman Marcus)",
-        "city": "Dallas",
-        "employees": 67
-      },
-      {
-        "noticeDate": "2026-06-09",
-        "employer": "Remington Lodging and Hospitality, LLC (Hilton Houston NASA Clear Lake)",
-        "city": "Houston",
-        "employees": 65
+        "noticeDate": "2026-11-19",
+        "employer": "KVP Energy Services",
+        "city": "Andrews",
+        "employees": 47
       }
     ],
     "monthly": [
-      {
-        "month": "2025-04",
-        "total": 1732,
-        "count": 19
-      },
-      {
-        "month": "2025-05",
-        "total": 1939,
-        "count": 45
-      },
-      {
-        "month": "2025-06",
-        "total": 2175,
-        "count": 19
-      },
-      {
-        "month": "2025-07",
-        "total": 3722,
-        "count": 48
-      },
-      {
-        "month": "2025-08",
-        "total": 594,
-        "count": 17
-      },
-      {
-        "month": "2025-09",
-        "total": 2068,
-        "count": 17
-      },
       {
         "month": "2025-10",
         "total": 2161,
@@ -157,14 +127,44 @@
         "month": "2026-06",
         "total": 1160,
         "count": 9
+      },
+      {
+        "month": "2026-07",
+        "total": 1121,
+        "count": 13
+      },
+      {
+        "month": "2026-08",
+        "total": 1036,
+        "count": 10
+      },
+      {
+        "month": "2026-09",
+        "total": 2448,
+        "count": 11
+      },
+      {
+        "month": "2026-10",
+        "total": 234,
+        "count": 7
+      },
+      {
+        "month": "2026-11",
+        "total": 1293,
+        "count": 11
+      },
+      {
+        "month": "2026-12",
+        "total": 80,
+        "count": 2
       }
     ],
-    "fetchedAt": "2026-12-10T01:12:30.836Z",
+    "fetchedAt": "2026-12-11T04:00:27.405Z",
     "sourceName": "Texas WARN Notices (Texas Workforce Commission)",
     "sourceUrl": "https://data.texas.gov/d/8w53-c4f6",
     "datasetUrl": "https://data.texas.gov/resource/8w53-c4f6.json",
-    "sourceUpdatedAt": "2026-12-10",
-    "note": "Texas WARN layoff notices via data.texas.gov. 2026 YTD: 12234 employees across 69 notices. Texas only — not national."
+    "sourceUpdatedAt": "2026-12-11",
+    "note": "Texas WARN layoff notices via data.texas.gov. 2026 YTD: 18446 employees across 123 notices. Texas only — not national."
   },
   "eoir": {
     "ok": true,
@@ -238,7 +238,7 @@
       }
     ],
     "datasetUrl": "https://www.justice.gov/eoir/media/1344791/dl?inline",
-    "fetchedAt": "2026-12-10T01:12:31.069Z",
+    "fetchedAt": "2026-12-11T04:00:27.723Z",
     "sourceName": "EOIR Adjudication Statistics",
     "sourceUrl": "https://www.justice.gov/eoir/workload-and-adjudication-statistics",
     "sourceUpdatedAt": "2026-10-28",
@@ -252,7 +252,7 @@
       "feed": "BLS Public Data API",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T01:12:29.812Z",
+      "lastFetchedAt": "2026-12-11T04:00:25.881Z",
       "lastError": null
     },
     {
@@ -262,7 +262,7 @@
       "feed": "CBP Nationwide Encounters (CSV)",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T01:12:30.038Z",
+      "lastFetchedAt": "2026-12-11T04:00:26.286Z",
       "lastError": null
     },
     {
@@ -312,7 +312,7 @@
       "feed": "Texas via data.texas.gov (Socrata), TX only; other states curated",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T01:12:30.836Z",
+      "lastFetchedAt": "2026-12-11T04:00:27.405Z",
       "lastError": null
     },
     {
@@ -322,7 +322,7 @@
       "feed": "EOIR adjudication statistics (PDF table)",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T01:12:31.069Z",
+      "lastFetchedAt": "2026-12-11T04:00:27.723Z",
       "lastError": null
     }
   ]
