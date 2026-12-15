@@ -1,124 +1,607 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T00:34:10.752Z",
+  "updatedAt": "2026-12-15T15:17:18.367Z",
   "items": [
     {
-      "id": "event:federal_register:2026-24768::breaking_change",
-      "subjectId": "event:federal_register:2026-24768",
-      "contentType": "breaking_change",
-      "tier": "news",
-      "status": "ready",
-      "headline": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
-      "suggestedHeadline": "DHS moves ESTA validity notices to DHS VWP site, effective Dec. 7, 2026",
-      "sourceName": "Federal Register",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
-      "eventId": "federal_register:2026-24768",
-      "category": "development",
-      "topicKey": "source:federal_register",
-      "priority": 76582.99444444444,
-      "readerValue": 74,
-      "factsHash": "1e0ad60302723006",
-      "whyItMatters": [
-        "The document states an effective date of December 7, 2026, which has passed. A later rule, court order or withdrawal can change whether it still applies."
-      ],
-      "suggestedPost": {
-        "x": "DHS just finalised how it posts Visa Waiver travel authorization changes. Effective Dec. 7, 2026.\n\nESTA validity notices will move to the DHS VWP site, not the Federal Register or the CBP ESTA page.\n\nSource: Federal Register.\nhttps://immigrationclock.com/what-changed/update-to-notification-of-travel-authorization-validity-period-changes-wx73de?utm_source=x&utm_medium=social&utm_campaign=breaking_change&utm_content=change%3Awx73de",
-        "linkedin": "",
-        "structure": "direct"
-      },
-      "shareUrl": "https://immigrationclock.com/what-changed/update-to-notification-of-travel-authorization-validity-period-changes-wx73de",
-      "ogImage": "/og/change/update-to-notification-of-travel-authorization-validity-period-changes-wx73de.png",
-      "freshness": {
-        "publishedAt": "2026-12-07",
-        "discoveredAt": "2026-12-08",
-        "expiresAt": "2026-12-11"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-12-09T00:33:28.014Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-12-09T00:33:28.014Z",
-          "status": "verified",
-          "reason": "reader value 74/100 clears the floor; share page https://immigrationclock.com/what-changed/update-to-notification-of-travel-authorization-validity-period-changes-wx73de"
-        },
-        {
-          "at": "2026-12-09T00:33:28.014Z",
-          "status": "ready",
-          "reason": "copy generated and validated"
-        }
-      ]
-    },
-    {
-      "id": "event:federal_register:2026-24768::what_changed",
-      "subjectId": "event:federal_register:2026-24768",
+      "id": "event:federal_register:2026-25224::what_changed",
+      "subjectId": "event:federal_register:2026-25224",
       "contentType": "what_changed",
-      "tier": "news",
+      "tier": "follow_up",
       "status": "verified",
-      "headline": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
+      "headline": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
       "suggestedHeadline": null,
       "sourceName": "Federal Register",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
-      "eventId": "federal_register:2026-24768",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+      "eventId": "federal_register:2026-25224",
+      "category": "actionable",
+      "topicKey": "country:el-salvador",
+      "priority": 55040.97777777778,
+      "readerValue": 56,
+      "factsHash": "1dffbbc8475d834f",
+      "whyItMatters": [
+        "This is an agency announcement. It records what the agency said; the legal instrument, and the detail of how it applies, are published separately.",
+        "The record is linked to El Salvador, Guatemala, Colombia, Honduras. Whether it reaches any particular person depends on facts this account does not have.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/termination-of-family-reunification-parole-processes-for-colombians-mf7e54",
+      "ogImage": "/og/change/termination-of-family-reunification-parole-processes-for-colombians-mf7e54.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2026-12-25"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 56/100 clears the floor; share page https://immigrationclock.com/what-changed/termination-of-family-reunification-parole-processes-for-colombians-mf7e54"
+        }
+      ]
+    },
+    {
+      "id": "event:federal_register:2026-25224::why_it_matters",
+      "subjectId": "event:federal_register:2026-25224",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
+      "suggestedHeadline": null,
+      "sourceName": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+      "eventId": "federal_register:2026-25224",
+      "category": "actionable",
+      "topicKey": "country:el-salvador",
+      "priority": 55040.97777777778,
+      "readerValue": 56,
+      "factsHash": "e7dacff3fb301644",
+      "whyItMatters": [
+        "This is an agency announcement. It records what the agency said; the legal instrument, and the detail of how it applies, are published separately.",
+        "The record is linked to El Salvador, Guatemala, Colombia, Honduras. Whether it reaches any particular person depends on facts this account does not have.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/termination-of-family-reunification-parole-processes-for-colombians-mf7e54",
+      "ogImage": "/og/change/termination-of-family-reunification-parole-processes-for-colombians-mf7e54.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2027-01-05"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 56/100 clears the floor; share page https://immigrationclock.com/what-changed/termination-of-family-reunification-parole-processes-for-colombians-mf7e54"
+        }
+      ]
+    },
+    {
+      "id": "event:uscis_newsroom:deba385f-a4a0-4f24-b2bb-703b62380f06::what_changed",
+      "subjectId": "event:uscis_newsroom:deba385f-a4a0-4f24-b2bb-703b62380f06",
+      "contentType": "what_changed",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "DHS Terminates Chain Migration Loopholes Prone to Fraud and Abuse, Threats to National Security",
+      "suggestedHeadline": null,
+      "sourceName": "USCIS newsroom",
+      "sourceUrl": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-threats-to-national-security",
+      "eventId": "uscis_newsroom:deba385f-a4a0-4f24-b2bb-703b62380f06",
+      "category": "actionable",
+      "topicKey": "country:el-salvador",
+      "priority": 55040.97222222222,
+      "readerValue": 56,
+      "factsHash": "c78d29d320870916",
+      "whyItMatters": [
+        "This is an agency announcement. It records what the agency said; the legal instrument, and the detail of how it applies, are published separately.",
+        "The record is linked to El Salvador, Guatemala, Colombia, Honduras. Whether it reaches any particular person depends on facts this account does not have.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-58iesk",
+      "ogImage": "/og/change/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-58iesk.png",
+      "freshness": {
+        "publishedAt": "2026-12-10",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2026-12-25"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 56/100 clears the floor; share page https://immigrationclock.com/what-changed/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-58iesk"
+        }
+      ]
+    },
+    {
+      "id": "event:uscis_newsroom:deba385f-a4a0-4f24-b2bb-703b62380f06::why_it_matters",
+      "subjectId": "event:uscis_newsroom:deba385f-a4a0-4f24-b2bb-703b62380f06",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "DHS Terminates Chain Migration Loopholes Prone to Fraud and Abuse, Threats to National Security",
+      "suggestedHeadline": null,
+      "sourceName": "USCIS newsroom",
+      "sourceUrl": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-threats-to-national-security",
+      "eventId": "uscis_newsroom:deba385f-a4a0-4f24-b2bb-703b62380f06",
+      "category": "actionable",
+      "topicKey": "country:el-salvador",
+      "priority": 55040.97222222222,
+      "readerValue": 56,
+      "factsHash": "fa2e8c735df4ac4f",
+      "whyItMatters": [
+        "This is an agency announcement. It records what the agency said; the legal instrument, and the detail of how it applies, are published separately.",
+        "The record is linked to El Salvador, Guatemala, Colombia, Honduras. Whether it reaches any particular person depends on facts this account does not have.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-58iesk",
+      "ogImage": "/og/change/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-58iesk.png",
+      "freshness": {
+        "publishedAt": "2026-12-10",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2027-01-05"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 56/100 clears the floor; share page https://immigrationclock.com/what-changed/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-58iesk"
+        }
+      ]
+    },
+    {
+      "id": "event:federal_register:2026-25257::what_changed",
+      "subjectId": "event:federal_register:2026-25257",
+      "contentType": "what_changed",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+      "suggestedHeadline": null,
+      "sourceName": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+      "eventId": "federal_register:2026-25257",
+      "category": "actionable",
+      "topicKey": "visa:h-2b",
+      "priority": 54632.97777777778,
+      "readerValue": 48,
+      "factsHash": "3b24a62c7c785bce",
+      "whyItMatters": [
+        "The document states an effective date of December 10, 2026, which has passed. A later rule, court order or withdrawal can change whether it still applies.",
+        "The record is linked to H-2B temporary non-agricultural. Whether it reaches any particular person depends on facts this account does not have."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-n931q2",
+      "ogImage": "/og/change/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-n931q2.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2026-12-25"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 48/100 clears the floor; share page https://immigrationclock.com/what-changed/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-n931q2"
+        }
+      ]
+    },
+    {
+      "id": "event:federal_register:2026-25257::why_it_matters",
+      "subjectId": "event:federal_register:2026-25257",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+      "suggestedHeadline": null,
+      "sourceName": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+      "eventId": "federal_register:2026-25257",
+      "category": "actionable",
+      "topicKey": "visa:h-2b",
+      "priority": 54632.97777777778,
+      "readerValue": 48,
+      "factsHash": "314f4a19c2a02f74",
+      "whyItMatters": [
+        "The document states an effective date of December 10, 2026, which has passed. A later rule, court order or withdrawal can change whether it still applies.",
+        "The record is linked to H-2B temporary non-agricultural. Whether it reaches any particular person depends on facts this account does not have."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-n931q2",
+      "ogImage": "/og/change/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-n931q2.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2027-01-05"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 48/100 clears the floor; share page https://immigrationclock.com/what-changed/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-n931q2"
+        }
+      ]
+    },
+    {
+      "id": "event:uscis_policy_manual:20261209-changeofaddress::why_it_matters",
+      "subjectId": "event:uscis_policy_manual:20261209-changeofaddress",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "Policy alert: Change of Address Requirements for Aliens in the United States",
+      "suggestedHeadline": null,
+      "sourceName": "USCIS Policy Manual",
+      "sourceUrl": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-ChangeOfAddress.pdf",
+      "eventId": "uscis_policy_manual:20261209-changeofaddress",
+      "category": "actionable",
+      "topicKey": "source:uscis_policy_manual",
+      "priority": 53928.96666666667,
+      "readerValue": 34,
+      "factsHash": "8adf9caa2bf7f088",
+      "whyItMatters": [
+        "Policy Manual guidance instructs USCIS officers on how to adjudicate. It is not a regulation, it did not go through notice and comment, and it can be revised or withdrawn without rulemaking.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/policy-alert-change-of-address-requirements-for-aliens-in-the-united-dzdo3q",
+      "ogImage": "/og/change/policy-alert-change-of-address-requirements-for-aliens-in-the-united-dzdo3q.png",
+      "freshness": {
+        "publishedAt": "2026-12-09",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2027-01-05"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 34/100 clears the floor; share page https://immigrationclock.com/what-changed/policy-alert-change-of-address-requirements-for-aliens-in-the-united-dzdo3q"
+        }
+      ]
+    },
+    {
+      "id": "event:eoir_precedents:30-in-dec-305::what_changed",
+      "subjectId": "event:eoir_precedents:30-in-dec-305",
+      "contentType": "what_changed",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "Attorney General precedent: 30 I&N Dec. 305 (A.G. 2026)",
+      "suggestedHeadline": null,
+      "sourceName": "Immigration appeals precedent decisions (BIA and Attorney General)",
+      "sourceUrl": "https://www.justice.gov/eoir/media/1477176/dl?inline",
+      "eventId": "eoir_precedents:30-in-dec-305",
       "category": "explainer",
-      "topicKey": "source:federal_register",
-      "priority": 26582.994444444445,
+      "topicKey": "source:eoir_precedents",
+      "priority": 25768.977777777778,
       "readerValue": 74,
-      "factsHash": "63ee46bd03428458",
+      "factsHash": "9e450d0ce00c7d36",
       "whyItMatters": [
-        "The document states an effective date of December 7, 2026, which has passed. A later rule, court order or withdrawal can change whether it still applies."
+        "A court decision binds according to the court that issued it, and it can be appealed. What it changes in practice depends on the order itself, which this record does not summarise.",
+        "ImmigrationClock is watching the docket for a stay or an appeal, and the agency's own notice of how it will comply."
       ],
       "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed/update-to-notification-of-travel-authorization-validity-period-changes-wx73de",
-      "ogImage": "/og/change/update-to-notification-of-travel-authorization-validity-period-changes-wx73de.png",
+      "shareUrl": "https://immigrationclock.com/what-changed/attorney-general-precedent-30-i-n-dec-305-a-g-2026-ocby7v",
+      "ogImage": "/og/change/attorney-general-precedent-30-i-n-dec-305-a-g-2026-ocby7v.png",
       "freshness": {
-        "publishedAt": "2026-12-07",
-        "discoveredAt": "2026-12-08",
-        "expiresAt": "2026-12-18"
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2026-12-25"
       },
       "scheduledFor": null,
       "publishedAt": null,
       "externalUrl": null,
       "history": [
         {
-          "at": "2026-12-09T00:33:28.014Z",
+          "at": "2026-12-15T15:17:18.367Z",
           "status": "candidate",
           "reason": "produced by the selector from verified data"
         },
         {
-          "at": "2026-12-09T00:33:28.014Z",
+          "at": "2026-12-15T15:17:18.367Z",
           "status": "verified",
-          "reason": "reader value 74/100 clears the floor; share page https://immigrationclock.com/what-changed/update-to-notification-of-travel-authorization-validity-period-changes-wx73de"
+          "reason": "reader value 74/100 clears the floor; share page https://immigrationclock.com/what-changed/attorney-general-precedent-30-i-n-dec-305-a-g-2026-ocby7v"
         }
       ]
     },
     {
-      "id": "explainer:h1b-cap-and-registration::explainer",
-      "subjectId": "explainer:h1b-cap-and-registration",
+      "id": "event:eoir_precedents:30-in-dec-305::why_it_matters",
+      "subjectId": "event:eoir_precedents:30-in-dec-305",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "Attorney General precedent: 30 I&N Dec. 305 (A.G. 2026)",
+      "suggestedHeadline": null,
+      "sourceName": "Immigration appeals precedent decisions (BIA and Attorney General)",
+      "sourceUrl": "https://www.justice.gov/eoir/media/1477176/dl?inline",
+      "eventId": "eoir_precedents:30-in-dec-305",
+      "category": "explainer",
+      "topicKey": "source:eoir_precedents",
+      "priority": 25768.977777777778,
+      "readerValue": 74,
+      "factsHash": "a12f813dd5c645bb",
+      "whyItMatters": [
+        "A court decision binds according to the court that issued it, and it can be appealed. What it changes in practice depends on the order itself, which this record does not summarise.",
+        "ImmigrationClock is watching the docket for a stay or an appeal, and the agency's own notice of how it will comply."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/attorney-general-precedent-30-i-n-dec-305-a-g-2026-ocby7v",
+      "ogImage": "/og/change/attorney-general-precedent-30-i-n-dec-305-a-g-2026-ocby7v.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2027-01-05"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 74/100 clears the floor; share page https://immigrationclock.com/what-changed/attorney-general-precedent-30-i-n-dec-305-a-g-2026-ocby7v"
+        }
+      ]
+    },
+    {
+      "id": "event:federal_register:2026-25225::what_changed",
+      "subjectId": "event:federal_register:2026-25225",
+      "contentType": "what_changed",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "suggestedHeadline": null,
+      "sourceName": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "eventId": "federal_register:2026-25225",
+      "category": "explainer",
+      "topicKey": "visa:h-1b",
+      "priority": 25032.977777777778,
+      "readerValue": 60,
+      "factsHash": "0b740c2f6d6babdd",
+      "whyItMatters": [
+        "The rule is final but does not apply until February 9, 2027, 56 days from today. Until then the rules in force today stay in force.",
+        "The record is linked to H-1B specialty occupation, EB-2 second preference, EB-3 third preference. Whether it reaches any particular person depends on facts this account does not have.",
+        "ImmigrationClock is watching the February 9, 2027 effective date."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/improving-wage-protections-for-the-temporary-and-permanent-employment-mp6zu3",
+      "ogImage": "/og/change/improving-wage-protections-for-the-temporary-and-permanent-employment-mp6zu3.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2026-12-25"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/what-changed/improving-wage-protections-for-the-temporary-and-permanent-employment-mp6zu3"
+        }
+      ]
+    },
+    {
+      "id": "event:federal_register:2026-25225::why_it_matters",
+      "subjectId": "event:federal_register:2026-25225",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "suggestedHeadline": null,
+      "sourceName": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "eventId": "federal_register:2026-25225",
+      "category": "explainer",
+      "topicKey": "visa:h-1b",
+      "priority": 25032.977777777778,
+      "readerValue": 60,
+      "factsHash": "803c503f31f5b51f",
+      "whyItMatters": [
+        "The rule is final but does not apply until February 9, 2027, 56 days from today. Until then the rules in force today stay in force.",
+        "The record is linked to H-1B specialty occupation, EB-2 second preference, EB-3 third preference. Whether it reaches any particular person depends on facts this account does not have.",
+        "ImmigrationClock is watching the February 9, 2027 effective date."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/improving-wage-protections-for-the-temporary-and-permanent-employment-mp6zu3",
+      "ogImage": "/og/change/improving-wage-protections-for-the-temporary-and-permanent-employment-mp6zu3.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2027-01-05"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/what-changed/improving-wage-protections-for-the-temporary-and-permanent-employment-mp6zu3"
+        }
+      ]
+    },
+    {
+      "id": "event:white_house_actions:presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry::what_changed",
+      "subjectId": "event:white_house_actions:presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
+      "contentType": "what_changed",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "Presidential Memorandum: Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
+      "suggestedHeadline": null,
+      "sourceName": "White House presidential actions",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+      "eventId": "white_house_actions:presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
+      "category": "explainer",
+      "topicKey": "source:white_house_actions",
+      "priority": 23552.977777777778,
+      "readerValue": 30,
+      "factsHash": "4f40f028d429b8b5",
+      "whyItMatters": [
+        "An executive action directs federal agencies. What it means in practice arrives separately, in the agency guidance and rulemaking that implement it.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/presidential-memorandum-presidential-permit-authorizing-the-general-ra870h",
+      "ogImage": "/og/change/presidential-memorandum-presidential-permit-authorizing-the-general-ra870h.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2026-12-25"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 30/100 clears the floor; share page https://immigrationclock.com/what-changed/presidential-memorandum-presidential-permit-authorizing-the-general-ra870h"
+        }
+      ]
+    },
+    {
+      "id": "event:white_house_actions:presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry::why_it_matters",
+      "subjectId": "event:white_house_actions:presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "Presidential Memorandum: Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
+      "suggestedHeadline": null,
+      "sourceName": "White House presidential actions",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+      "eventId": "white_house_actions:presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
+      "category": "explainer",
+      "topicKey": "source:white_house_actions",
+      "priority": 23552.977777777778,
+      "readerValue": 30,
+      "factsHash": "b953e934ae1c8dfd",
+      "whyItMatters": [
+        "An executive action directs federal agencies. What it means in practice arrives separately, in the agency guidance and rulemaking that implement it.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/presidential-memorandum-presidential-permit-authorizing-the-general-ra870h",
+      "ogImage": "/og/change/presidential-memorandum-presidential-permit-authorizing-the-general-ra870h.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2027-01-05"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 30/100 clears the floor; share page https://immigrationclock.com/what-changed/presidential-memorandum-presidential-permit-authorizing-the-general-ra870h"
+        }
+      ]
+    },
+    {
+      "id": "explainer:effective-date-vs-publication-date::explainer",
+      "subjectId": "explainer:effective-date-vs-publication-date",
       "contentType": "explainer",
       "tier": "evergreen",
       "status": "verified",
-      "headline": "How the H-1B cap works",
+      "headline": "An effective date is not a publication date",
       "suggestedHeadline": null,
-      "sourceName": "USCIS — H-1B cap season; USCIS — FY 2027 H-1B cap initial registration period opens on March 4",
-      "sourceUrl": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-cap-season",
+      "sourceName": "5 U.S.C. § 553(d) — when a rule may take effect; Federal Register — Public Inspection; National Archives — Public Inspection of Federal Register documents",
+      "sourceUrl": "https://www.govinfo.gov/link/uscode/5/553?type=usc&year=mostrecent&link-type=html",
       "eventId": null,
       "category": "explainer",
-      "topicKey": "explainer:work-visas",
-      "priority": 20014,
+      "topicKey": "explainer:rulemaking",
+      "priority": 22011,
       "readerValue": 60,
-      "factsHash": "2155126758739879",
+      "factsHash": "2cd0a8bc078a3682",
       "whyItMatters": [
-        "The cap is the reason \"H-1B season\" exists. A reader who knows which petitions are capped, and when the window opens, can tell a real deadline from a headline."
+        "The gap between publication and effect is the part a reader can still plan around. A post that says a rule \"took effect\" on the day it was published can be wrong by a month or more."
       ],
       "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/explained/h1b-cap-and-registration",
-      "ogImage": "/og/explainer/h1b-cap-and-registration.png",
+      "shareUrl": "https://immigrationclock.com/explained/effective-date-vs-publication-date",
+      "ogImage": "/og/explainer/effective-date-vs-publication-date.png",
       "freshness": {
         "publishedAt": null,
         "discoveredAt": "2026-09-03",
@@ -136,93 +619,7 @@
         {
           "at": "2026-09-03T14:24:04.543Z",
           "status": "verified",
-          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/explained/h1b-cap-and-registration"
-        }
-      ]
-    },
-    {
-      "id": "explainer:visa-bulletin-priority-dates::explainer",
-      "subjectId": "explainer:visa-bulletin-priority-dates",
-      "contentType": "explainer",
-      "tier": "evergreen",
-      "status": "verified",
-      "headline": "How to read the Visa Bulletin",
-      "suggestedHeadline": null,
-      "sourceName": "U.S. Department of State — Visa Bulletin; USCIS — Visa Availability and Priority Dates",
-      "sourceUrl": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html",
-      "eventId": null,
-      "category": "explainer",
-      "topicKey": "explainer:green-cards",
-      "priority": 20012,
-      "readerValue": 60,
-      "factsHash": "a6606cb551a6ca9a",
-      "whyItMatters": [
-        "For anyone waiting in a preference category, the Visa Bulletin is the calendar that decides when they can move forward, and it is written in a format few explain. Knowing which chart, which category and which country to read is the whole skill."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/explained/visa-bulletin-priority-dates",
-      "ogImage": "/og/explainer/visa-bulletin-priority-dates.png",
-      "freshness": {
-        "publishedAt": null,
-        "discoveredAt": "2026-09-03",
-        "expiresAt": "2027-09-03"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "verified",
-          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/explained/visa-bulletin-priority-dates"
-        }
-      ]
-    },
-    {
-      "id": "explainer:border-encounters-are-events::explainer",
-      "subjectId": "explainer:border-encounters-are-events",
-      "contentType": "explainer",
-      "tier": "evergreen",
-      "status": "verified",
-      "headline": "A border encounter is an event, not a person",
-      "suggestedHeadline": null,
-      "sourceName": "CBP — Nationwide Encounters; CBP — Enforcement Statistics",
-      "sourceUrl": "https://www.cbp.gov/newsroom/stats/nationwide-encounters",
-      "eventId": null,
-      "category": "explainer",
-      "topicKey": "explainer:enforcement-data",
-      "priority": 20010,
-      "readerValue": 60,
-      "factsHash": "d6d04dbcbd05227b",
-      "whyItMatters": [
-        "Encounters are among the most quoted immigration numbers and among the most misread. \"Two million encounters\" is not two million people, and it is not two million people who stayed."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/explained/border-encounters-are-events",
-      "ogImage": "/og/explainer/border-encounters-are-events.png",
-      "freshness": {
-        "publishedAt": null,
-        "discoveredAt": "2026-09-03",
-        "expiresAt": "2027-09-03"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "verified",
-          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/explained/border-encounters-are-events"
+          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/explained/effective-date-vs-publication-date"
         }
       ]
     },
@@ -239,7 +636,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:citizenship",
-      "priority": 20007,
+      "priority": 20014,
       "readerValue": 60,
       "factsHash": "403b424e8e089a09",
       "whyItMatters": [
@@ -282,7 +679,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:how-we-work",
-      "priority": 20006,
+      "priority": 20013,
       "readerValue": 60,
       "factsHash": "cea4874987d83c4f",
       "whyItMatters": [
@@ -313,49 +710,6 @@
       ]
     },
     {
-      "id": "explainer:effective-date-vs-publication-date::explainer",
-      "subjectId": "explainer:effective-date-vs-publication-date",
-      "contentType": "explainer",
-      "tier": "evergreen",
-      "status": "verified",
-      "headline": "An effective date is not a publication date",
-      "suggestedHeadline": null,
-      "sourceName": "5 U.S.C. § 553(d) — when a rule may take effect; Federal Register — Public Inspection; National Archives — Public Inspection of Federal Register documents",
-      "sourceUrl": "https://www.govinfo.gov/link/uscode/5/553?type=usc&year=mostrecent&link-type=html",
-      "eventId": null,
-      "category": "explainer",
-      "topicKey": "explainer:rulemaking",
-      "priority": 20004,
-      "readerValue": 60,
-      "factsHash": "2cd0a8bc078a3682",
-      "whyItMatters": [
-        "The gap between publication and effect is the part a reader can still plan around. A post that says a rule \"took effect\" on the day it was published can be wrong by a month or more."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/explained/effective-date-vs-publication-date",
-      "ogImage": "/og/explainer/effective-date-vs-publication-date.png",
-      "freshness": {
-        "publishedAt": null,
-        "discoveredAt": "2026-09-03",
-        "expiresAt": "2027-09-03"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "verified",
-          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/explained/effective-date-vs-publication-date"
-        }
-      ]
-    },
-    {
       "id": "explainer:uscis-filing-deadline-weekend-holiday::explainer",
       "subjectId": "explainer:uscis-filing-deadline-weekend-holiday",
       "contentType": "explainer",
@@ -368,7 +722,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:agency-process",
-      "priority": 20001,
+      "priority": 20008,
       "readerValue": 60,
       "factsHash": "0b3555e011ff02f3",
       "whyItMatters": [
@@ -399,6 +753,176 @@
       ]
     },
     {
+      "id": "explainer:h1b-cap-and-registration::explainer",
+      "subjectId": "explainer:h1b-cap-and-registration",
+      "contentType": "explainer",
+      "tier": "evergreen",
+      "status": "verified",
+      "headline": "How the H-1B cap works",
+      "suggestedHeadline": null,
+      "sourceName": "USCIS — H-1B cap season; USCIS — FY 2027 H-1B cap initial registration period opens on March 4",
+      "sourceUrl": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-cap-season",
+      "eventId": null,
+      "category": "explainer",
+      "topicKey": "explainer:work-visas",
+      "priority": 20006,
+      "readerValue": 60,
+      "factsHash": "2155126758739879",
+      "whyItMatters": [
+        "The cap is the reason \"H-1B season\" exists. A reader who knows which petitions are capped, and when the window opens, can tell a real deadline from a headline."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/explained/h1b-cap-and-registration",
+      "ogImage": "/og/explainer/h1b-cap-and-registration.png",
+      "freshness": {
+        "publishedAt": null,
+        "discoveredAt": "2026-09-03",
+        "expiresAt": "2027-09-03"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "verified",
+          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/explained/h1b-cap-and-registration"
+        }
+      ]
+    },
+    {
+      "id": "explainer:visa-bulletin-priority-dates::explainer",
+      "subjectId": "explainer:visa-bulletin-priority-dates",
+      "contentType": "explainer",
+      "tier": "evergreen",
+      "status": "verified",
+      "headline": "How to read the Visa Bulletin",
+      "suggestedHeadline": null,
+      "sourceName": "U.S. Department of State — Visa Bulletin; USCIS — Visa Availability and Priority Dates",
+      "sourceUrl": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html",
+      "eventId": null,
+      "category": "explainer",
+      "topicKey": "explainer:green-cards",
+      "priority": 20004,
+      "readerValue": 60,
+      "factsHash": "a6606cb551a6ca9a",
+      "whyItMatters": [
+        "For anyone waiting in a preference category, the Visa Bulletin is the calendar that decides when they can move forward, and it is written in a format few explain. Knowing which chart, which category and which country to read is the whole skill."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/explained/visa-bulletin-priority-dates",
+      "ogImage": "/og/explainer/visa-bulletin-priority-dates.png",
+      "freshness": {
+        "publishedAt": null,
+        "discoveredAt": "2026-09-03",
+        "expiresAt": "2027-09-03"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "verified",
+          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/explained/visa-bulletin-priority-dates"
+        }
+      ]
+    },
+    {
+      "id": "explainer:border-encounters-are-events::explainer",
+      "subjectId": "explainer:border-encounters-are-events",
+      "contentType": "explainer",
+      "tier": "evergreen",
+      "status": "verified",
+      "headline": "A border encounter is an event, not a person",
+      "suggestedHeadline": null,
+      "sourceName": "CBP — Nationwide Encounters; CBP — Enforcement Statistics",
+      "sourceUrl": "https://www.cbp.gov/newsroom/stats/nationwide-encounters",
+      "eventId": null,
+      "category": "explainer",
+      "topicKey": "explainer:enforcement-data",
+      "priority": 20002,
+      "readerValue": 60,
+      "factsHash": "d6d04dbcbd05227b",
+      "whyItMatters": [
+        "Encounters are among the most quoted immigration numbers and among the most misread. \"Two million encounters\" is not two million people, and it is not two million people who stayed."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/explained/border-encounters-are-events",
+      "ogImage": "/og/explainer/border-encounters-are-events.png",
+      "freshness": {
+        "publishedAt": null,
+        "discoveredAt": "2026-09-03",
+        "expiresAt": "2027-09-03"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "verified",
+          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/explained/border-encounters-are-events"
+        }
+      ]
+    },
+    {
+      "id": "discovery:following::data_discovery",
+      "subjectId": "discovery:following",
+      "contentType": "data_discovery",
+      "tier": "evergreen",
+      "status": "verified",
+      "headline": "Follow a country, a visa or a topic",
+      "suggestedHeadline": null,
+      "sourceName": "ImmigrationClock",
+      "sourceUrl": null,
+      "eventId": null,
+      "category": "discovery",
+      "topicKey": "topic:following",
+      "priority": 15008,
+      "readerValue": 50,
+      "factsHash": "edf94cc1c7228c10",
+      "whyItMatters": [],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/following",
+      "ogImage": "/og/page/following.png",
+      "freshness": {
+        "publishedAt": null,
+        "discoveredAt": "2026-09-03",
+        "expiresAt": "2027-09-03"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "verified",
+          "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/following"
+        }
+      ]
+    },
+    {
       "id": "discovery:change-archive-search::data_discovery",
       "subjectId": "discovery:change-archive-search",
       "contentType": "data_discovery",
@@ -411,9 +935,9 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:policy-changes",
-      "priority": 15008,
+      "priority": 15007,
       "readerValue": 50,
-      "factsHash": "cdd9c93e0822d436",
+      "factsHash": "03d1039ff6763097",
       "whyItMatters": [],
       "suggestedPost": null,
       "shareUrl": "https://immigrationclock.com/what-changed",
@@ -452,7 +976,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:layoffs",
-      "priority": 15006,
+      "priority": 15005,
       "readerValue": 50,
       "factsHash": "32a3ee86ffdbde5e",
       "whyItMatters": [],
@@ -493,7 +1017,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:newsletter",
-      "priority": 15005,
+      "priority": 15004,
       "readerValue": 50,
       "factsHash": "e6303436550c85c1",
       "whyItMatters": [],
@@ -534,7 +1058,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:explained",
-      "priority": 15004,
+      "priority": 15003,
       "readerValue": 50,
       "factsHash": "c08156681740f7f7",
       "whyItMatters": [],
@@ -575,7 +1099,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "visa:h-1b",
-      "priority": 15003,
+      "priority": 15002,
       "readerValue": 50,
       "factsHash": "5c1283c010a04733",
       "whyItMatters": [],
@@ -616,7 +1140,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:deadlines",
-      "priority": 15002,
+      "priority": 15001,
       "readerValue": 50,
       "factsHash": "083c2db3a9bb6e57",
       "whyItMatters": [],
@@ -641,47 +1165,6 @@
           "at": "2026-09-03T14:24:04.543Z",
           "status": "verified",
           "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/key-dates"
-        }
-      ]
-    },
-    {
-      "id": "discovery:following::data_discovery",
-      "subjectId": "discovery:following",
-      "contentType": "data_discovery",
-      "tier": "evergreen",
-      "status": "verified",
-      "headline": "Follow a country, a visa or a topic",
-      "suggestedHeadline": null,
-      "sourceName": "ImmigrationClock",
-      "sourceUrl": null,
-      "eventId": null,
-      "category": "discovery",
-      "topicKey": "topic:following",
-      "priority": 15001,
-      "readerValue": 50,
-      "factsHash": "edf94cc1c7228c10",
-      "whyItMatters": [],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/following",
-      "ogImage": "/og/page/following.png",
-      "freshness": {
-        "publishedAt": null,
-        "discoveredAt": "2026-09-03",
-        "expiresAt": "2027-09-03"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "verified",
-          "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/following"
         }
       ]
     },
@@ -4291,6 +4774,63 @@
       ]
     },
     {
+      "id": "event:federal_register:2026-24768::breaking_change",
+      "subjectId": "event:federal_register:2026-24768",
+      "contentType": "breaking_change",
+      "tier": "news",
+      "status": "rejected",
+      "headline": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
+      "suggestedHeadline": "DHS moves ESTA validity notices to DHS VWP site, effective Dec. 7, 2026",
+      "sourceName": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
+      "eventId": "federal_register:2026-24768",
+      "category": "development",
+      "topicKey": "source:federal_register",
+      "priority": 76582.99444444444,
+      "readerValue": 74,
+      "factsHash": "1e0ad60302723006",
+      "whyItMatters": [
+        "The document states an effective date of December 7, 2026, which has passed. A later rule, court order or withdrawal can change whether it still applies."
+      ],
+      "suggestedPost": {
+        "x": "DHS just finalised how it posts Visa Waiver travel authorization changes. Effective Dec. 7, 2026.\n\nESTA validity notices will move to the DHS VWP site, not the Federal Register or the CBP ESTA page.\n\nSource: Federal Register.\nhttps://immigrationclock.com/what-changed/update-to-notification-of-travel-authorization-validity-period-changes-wx73de?utm_source=x&utm_medium=social&utm_campaign=breaking_change&utm_content=change%3Awx73de",
+        "linkedin": "",
+        "structure": "direct"
+      },
+      "shareUrl": "https://immigrationclock.com/what-changed/update-to-notification-of-travel-authorization-validity-period-changes-wx73de",
+      "ogImage": "/og/change/update-to-notification-of-travel-authorization-validity-period-changes-wx73de.png",
+      "freshness": {
+        "publishedAt": "2026-12-07",
+        "discoveredAt": "2026-12-08",
+        "expiresAt": "2026-12-11"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-09T00:33:28.014Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-09T00:33:28.014Z",
+          "status": "verified",
+          "reason": "reader value 74/100 clears the floor; share page https://immigrationclock.com/what-changed/update-to-notification-of-travel-authorization-validity-period-changes-wx73de"
+        },
+        {
+          "at": "2026-12-09T00:33:28.014Z",
+          "status": "ready",
+          "reason": "copy generated and validated"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "rejected",
+          "reason": "expired: no longer a candidate on 2026-12-15"
+        }
+      ]
+    },
+    {
       "id": "event:uscis_newsroom:e3b09185-2103-43e8-89ec-743586eabf7f::breaking_change",
       "subjectId": "event:uscis_newsroom:e3b09185-2103-43e8-89ec-743586eabf7f",
       "contentType": "breaking_change",
@@ -5642,6 +6182,828 @@
       ]
     },
     {
+      "id": "signal:h1b-largest-sponsors::data_signal",
+      "subjectId": "signal:h1b-largest-sponsors",
+      "contentType": "data_signal",
+      "tier": "evergreen",
+      "status": "rejected",
+      "headline": "The employers with the most H-1B approvals in the latest USCIS export",
+      "suggestedHeadline": null,
+      "sourceName": "USCIS H-1B Employer Data Hub",
+      "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+      "eventId": null,
+      "category": "data_insight",
+      "topicKey": "visa:h-1b",
+      "priority": 30011,
+      "readerValue": 65,
+      "factsHash": "11d78ec76986427b",
+      "whyItMatters": [],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/insights/h1b-largest-sponsors",
+      "ogImage": "/og/signal/h1b-largest-sponsors.png",
+      "freshness": {
+        "publishedAt": null,
+        "discoveredAt": "2026-09-03",
+        "expiresAt": "2026-10-18"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "verified",
+          "reason": "reader value 65/100 clears the floor; share page https://immigrationclock.com/insights/h1b-largest-sponsors"
+        },
+        {
+          "at": "2026-10-20T18:21:49.446Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-21T18:24:06.723Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-21T18:24:06.723Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-22T18:18:43.003Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-22T18:18:43.003Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-23T18:06:12.162Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-23T18:06:12.162Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-24T17:13:19.070Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-24T17:13:19.070Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-25T17:25:02.519Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-25T17:25:02.519Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-27T19:14:28.491Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-27T19:14:28.491Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-28T00:15:27.171Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-28T00:15:27.171Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-28T19:20:44.161Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-28T19:20:44.161Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-30T18:59:48.816Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-30T18:59:48.816Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-31T18:12:32.445Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-31T18:12:32.445Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-01T18:45:49.769Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-01T18:45:49.769Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-06T20:15:27.188Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-06T20:15:27.188Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-07T00:38:29.841Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-07T00:38:29.841Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-07T18:29:31.708Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-07T18:29:31.708Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-08T18:40:43.376Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-08T18:40:43.376Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-11T21:04:50.029Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-11T21:04:50.029Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-12T02:07:33.355Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-12T02:07:33.355Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-12T21:19:36.867Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-12T21:19:36.867Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-13T01:41:26.577Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-13T01:41:26.577Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-13T20:46:44.752Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-13T20:46:44.752Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-14T01:18:29.826Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-14T01:18:29.826Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-14T18:58:10.147Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-14T18:58:10.147Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-15T19:34:11.757Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-15T19:34:11.757Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-18T21:43:28.462Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-18T21:43:28.462Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-19T02:17:12.503Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-19T02:17:12.503Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-19T21:59:15.515Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-19T21:59:15.515Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-20T02:01:37.977Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-20T02:01:37.977Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-21T20:23:27.130Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-21T20:23:27.130Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-24T01:29:40.248Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-24T01:29:40.248Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-24T23:24:28.031Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-24T23:24:28.031Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-02T16:35:55.120Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-02T16:35:55.120Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-03T16:19:42.434Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-03T16:19:42.434Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-05T21:44:18.019Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-05T21:44:18.019Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-06T02:04:29.774Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-06T02:04:29.774Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-09T00:33:28.014Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-09T00:33:28.014Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        }
+      ]
+    },
+    {
+      "id": "signal:h1b-approval-rate::data_signal",
+      "subjectId": "signal:h1b-approval-rate",
+      "contentType": "data_signal",
+      "tier": "evergreen",
+      "status": "rejected",
+      "headline": "How often H-1B petitions were approved in the latest USCIS export",
+      "suggestedHeadline": null,
+      "sourceName": "USCIS H-1B Employer Data Hub",
+      "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
+      "eventId": null,
+      "category": "data_insight",
+      "topicKey": "visa:h-1b",
+      "priority": 30009,
+      "readerValue": 65,
+      "factsHash": "18b61ebf2981afed",
+      "whyItMatters": [],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/insights/h1b-approval-rate",
+      "ogImage": "/og/signal/h1b-approval-rate.png",
+      "freshness": {
+        "publishedAt": null,
+        "discoveredAt": "2026-09-03",
+        "expiresAt": "2026-10-18"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "verified",
+          "reason": "reader value 65/100 clears the floor; share page https://immigrationclock.com/insights/h1b-approval-rate"
+        },
+        {
+          "at": "2026-09-20T16:45:57.736Z",
+          "status": "scheduled",
+          "reason": "morning is news-only; evergreen waits for the afternoon"
+        },
+        {
+          "at": "2026-09-21T18:37:50.557Z",
+          "status": "verified",
+          "reason": "deferred window passed"
+        },
+        {
+          "at": "2026-10-20T18:21:49.446Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-21T18:24:06.723Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-21T18:24:06.723Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-22T18:18:43.003Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-22T18:18:43.003Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-23T18:06:12.162Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-23T18:06:12.162Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-24T17:13:19.070Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-24T17:13:19.070Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-25T17:25:02.519Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-25T17:25:02.519Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-27T19:14:28.491Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-27T19:14:28.491Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-28T00:15:27.171Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-28T00:15:27.171Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-28T19:20:44.161Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-28T19:20:44.161Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-30T18:59:48.816Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-30T18:59:48.816Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-10-31T18:12:32.445Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-10-31T18:12:32.445Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-01T18:45:49.769Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-01T18:45:49.769Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-06T20:15:27.188Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-06T20:15:27.188Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-07T00:38:29.841Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-07T00:38:29.841Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-07T18:29:31.708Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-07T18:29:31.708Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-08T18:40:43.376Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-08T18:40:43.376Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-11T21:04:50.029Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-11T21:04:50.029Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-12T02:07:33.355Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-12T02:07:33.355Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-12T21:19:36.867Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-12T21:19:36.867Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-13T01:41:26.577Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-13T01:41:26.577Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-13T20:46:44.752Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-13T20:46:44.752Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-14T01:18:29.826Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-14T01:18:29.826Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-14T18:58:10.147Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-14T18:58:10.147Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-15T19:34:11.757Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-15T19:34:11.757Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-18T21:43:28.462Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-18T21:43:28.462Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-19T02:17:12.503Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-19T02:17:12.503Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-19T21:59:15.515Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-19T21:59:15.515Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-20T02:01:37.977Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-20T02:01:37.977Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-21T20:23:27.130Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-21T20:23:27.130Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-24T01:29:40.248Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-24T01:29:40.248Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-11-24T23:24:28.031Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-11-24T23:24:28.031Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-02T16:35:55.120Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-02T16:35:55.120Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-03T16:19:42.434Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-03T16:19:42.434Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-05T21:44:18.019Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-05T21:44:18.019Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-06T02:04:29.774Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-06T02:04:29.774Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-09T00:33:28.014Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-09T00:33:28.014Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        }
+      ]
+    },
+    {
       "id": "signal:warn-by-state::data_signal",
       "subjectId": "signal:warn-by-state",
       "contentType": "data_signal",
@@ -5654,9 +7016,9 @@
       "eventId": null,
       "category": "data_insight",
       "topicKey": "topic:layoffs",
-      "priority": 30011,
+      "priority": 30007,
       "readerValue": 65,
-      "factsHash": "d8181ab705d3259b",
+      "factsHash": "26bec2411139ef90",
       "whyItMatters": [],
       "suggestedPost": {
         "x": "2,358 WARN notices from Texas — the most of any state in our feed.\n\nSource: State WARN Act notices (state open-data portals), Jan 12, 2004 to Sep 9, 2026. States publish over different periods; counts reflect reporting as well as layoffs.\n\nhttps://immigrationclock.com/insights/warn-by-state?utm_source=x&utm_medium=social&utm_campaign=data_signal&utm_content=signal%3Awarn-by-state",
@@ -6068,808 +7430,64 @@
           "at": "2026-12-09T00:33:28.014Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
-        }
-      ]
-    },
-    {
-      "id": "signal:h1b-largest-sponsors::data_signal",
-      "subjectId": "signal:h1b-largest-sponsors",
-      "contentType": "data_signal",
-      "tier": "evergreen",
-      "status": "rejected",
-      "headline": "The employers with the most H-1B approvals in the latest USCIS export",
-      "suggestedHeadline": null,
-      "sourceName": "USCIS H-1B Employer Data Hub",
-      "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
-      "eventId": null,
-      "category": "data_insight",
-      "topicKey": "visa:h-1b",
-      "priority": 30004,
-      "readerValue": 65,
-      "factsHash": "11d78ec76986427b",
-      "whyItMatters": [],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/insights/h1b-largest-sponsors",
-      "ogImage": "/og/signal/h1b-largest-sponsors.png",
-      "freshness": {
-        "publishedAt": null,
-        "discoveredAt": "2026-09-03",
-        "expiresAt": "2026-10-18"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
         },
         {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "verified",
-          "reason": "reader value 65/100 clears the floor; share page https://immigrationclock.com/insights/h1b-largest-sponsors"
-        },
-        {
-          "at": "2026-10-20T18:21:49.446Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-21T18:24:06.723Z",
+          "at": "2026-12-15T15:17:18.367Z",
           "status": "verified",
           "reason": "re-entered the candidates"
         },
         {
-          "at": "2026-10-21T18:24:06.723Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-22T18:18:43.003Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-22T18:18:43.003Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-23T18:06:12.162Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-23T18:06:12.162Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-24T17:13:19.070Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-24T17:13:19.070Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-25T17:25:02.519Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-25T17:25:02.519Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-27T19:14:28.491Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-27T19:14:28.491Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-28T00:15:27.171Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-28T00:15:27.171Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-28T19:20:44.161Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-28T19:20:44.161Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-30T18:59:48.816Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-30T18:59:48.816Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-31T18:12:32.445Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-31T18:12:32.445Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-01T18:45:49.769Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-01T18:45:49.769Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-06T20:15:27.188Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-06T20:15:27.188Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-07T00:38:29.841Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-07T00:38:29.841Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-07T18:29:31.708Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-07T18:29:31.708Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-08T18:40:43.376Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-08T18:40:43.376Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-11T21:04:50.029Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-11T21:04:50.029Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-12T02:07:33.355Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-12T02:07:33.355Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-12T21:19:36.867Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-12T21:19:36.867Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-13T01:41:26.577Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-13T01:41:26.577Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-13T20:46:44.752Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-13T20:46:44.752Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-14T01:18:29.826Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-14T01:18:29.826Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-14T18:58:10.147Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-14T18:58:10.147Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-15T19:34:11.757Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-15T19:34:11.757Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-18T21:43:28.462Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-18T21:43:28.462Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-19T02:17:12.503Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-19T02:17:12.503Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-19T21:59:15.515Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-19T21:59:15.515Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-20T02:01:37.977Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-20T02:01:37.977Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-21T20:23:27.130Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-21T20:23:27.130Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-24T01:29:40.248Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-24T01:29:40.248Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-24T23:24:28.031Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-24T23:24:28.031Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-12-02T16:35:55.120Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-12-02T16:35:55.120Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-12-03T16:19:42.434Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-12-03T16:19:42.434Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-12-05T21:44:18.019Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-12-05T21:44:18.019Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-12-06T02:04:29.774Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-12-06T02:04:29.774Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-12-09T00:33:28.014Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-12-09T00:33:28.014Z",
+          "at": "2026-12-15T15:17:18.367Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
         }
       ]
     },
     {
-      "id": "signal:h1b-approval-rate::data_signal",
-      "subjectId": "signal:h1b-approval-rate",
-      "contentType": "data_signal",
-      "tier": "evergreen",
+      "id": "event:federal_register:2026-24768::what_changed",
+      "subjectId": "event:federal_register:2026-24768",
+      "contentType": "what_changed",
+      "tier": "news",
       "status": "rejected",
-      "headline": "How often H-1B petitions were approved in the latest USCIS export",
+      "headline": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
       "suggestedHeadline": null,
-      "sourceName": "USCIS H-1B Employer Data Hub",
-      "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub",
-      "eventId": null,
-      "category": "data_insight",
-      "topicKey": "visa:h-1b",
-      "priority": 30002,
-      "readerValue": 65,
-      "factsHash": "18b61ebf2981afed",
-      "whyItMatters": [],
+      "sourceName": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
+      "eventId": "federal_register:2026-24768",
+      "category": "explainer",
+      "topicKey": "source:federal_register",
+      "priority": 26582.994444444445,
+      "readerValue": 74,
+      "factsHash": "63ee46bd03428458",
+      "whyItMatters": [
+        "The document states an effective date of December 7, 2026, which has passed. A later rule, court order or withdrawal can change whether it still applies."
+      ],
       "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/insights/h1b-approval-rate",
-      "ogImage": "/og/signal/h1b-approval-rate.png",
+      "shareUrl": "https://immigrationclock.com/what-changed/update-to-notification-of-travel-authorization-validity-period-changes-wx73de",
+      "ogImage": "/og/change/update-to-notification-of-travel-authorization-validity-period-changes-wx73de.png",
       "freshness": {
-        "publishedAt": null,
-        "discoveredAt": "2026-09-03",
-        "expiresAt": "2026-10-18"
+        "publishedAt": "2026-12-07",
+        "discoveredAt": "2026-12-08",
+        "expiresAt": "2026-12-18"
       },
       "scheduledFor": null,
       "publishedAt": null,
       "externalUrl": null,
       "history": [
         {
-          "at": "2026-09-03T14:24:04.543Z",
+          "at": "2026-12-09T00:33:28.014Z",
           "status": "candidate",
           "reason": "produced by the selector from verified data"
         },
         {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "verified",
-          "reason": "reader value 65/100 clears the floor; share page https://immigrationclock.com/insights/h1b-approval-rate"
-        },
-        {
-          "at": "2026-09-20T16:45:57.736Z",
-          "status": "scheduled",
-          "reason": "morning is news-only; evergreen waits for the afternoon"
-        },
-        {
-          "at": "2026-09-21T18:37:50.557Z",
-          "status": "verified",
-          "reason": "deferred window passed"
-        },
-        {
-          "at": "2026-10-20T18:21:49.446Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-21T18:24:06.723Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-21T18:24:06.723Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-22T18:18:43.003Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-22T18:18:43.003Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-23T18:06:12.162Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-23T18:06:12.162Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-24T17:13:19.070Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-24T17:13:19.070Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-25T17:25:02.519Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-25T17:25:02.519Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-27T19:14:28.491Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-27T19:14:28.491Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-28T00:15:27.171Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-28T00:15:27.171Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-28T19:20:44.161Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-28T19:20:44.161Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-30T18:59:48.816Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-30T18:59:48.816Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-10-31T18:12:32.445Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-10-31T18:12:32.445Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-01T18:45:49.769Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-01T18:45:49.769Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-06T20:15:27.188Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-06T20:15:27.188Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-07T00:38:29.841Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-07T00:38:29.841Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-07T18:29:31.708Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-07T18:29:31.708Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-08T18:40:43.376Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-08T18:40:43.376Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-11T21:04:50.029Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-11T21:04:50.029Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-12T02:07:33.355Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-12T02:07:33.355Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-12T21:19:36.867Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-12T21:19:36.867Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-13T01:41:26.577Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-13T01:41:26.577Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-13T20:46:44.752Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-13T20:46:44.752Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-14T01:18:29.826Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-14T01:18:29.826Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-14T18:58:10.147Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-14T18:58:10.147Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-15T19:34:11.757Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-15T19:34:11.757Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-18T21:43:28.462Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-18T21:43:28.462Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-19T02:17:12.503Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-19T02:17:12.503Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-19T21:59:15.515Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-19T21:59:15.515Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-20T02:01:37.977Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-20T02:01:37.977Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-21T20:23:27.130Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-21T20:23:27.130Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-24T01:29:40.248Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-24T01:29:40.248Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-11-24T23:24:28.031Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-11-24T23:24:28.031Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-12-02T16:35:55.120Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-12-02T16:35:55.120Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-12-03T16:19:42.434Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-12-03T16:19:42.434Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-12-05T21:44:18.019Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-12-05T21:44:18.019Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
-          "at": "2026-12-06T02:04:29.774Z",
-          "status": "verified",
-          "reason": "re-entered the candidates"
-        },
-        {
-          "at": "2026-12-06T02:04:29.774Z",
-          "status": "rejected",
-          "reason": "expired on 2026-10-18"
-        },
-        {
           "at": "2026-12-09T00:33:28.014Z",
           "status": "verified",
-          "reason": "re-entered the candidates"
+          "reason": "reader value 74/100 clears the floor; share page https://immigrationclock.com/what-changed/update-to-notification-of-travel-authorization-validity-period-changes-wx73de"
         },
         {
-          "at": "2026-12-09T00:33:28.014Z",
+          "at": "2026-12-15T15:17:18.367Z",
           "status": "rejected",
-          "reason": "expired on 2026-10-18"
+          "reason": "expired: no longer a candidate on 2026-12-15"
         }
       ]
     },
