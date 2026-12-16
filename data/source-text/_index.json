@@ -5644,6 +5644,24 @@
       "retrievedAt": "2026-12-13",
       "adapter": "federal-register@2"
     },
+    "federal_register:2026-25482": {
+      "id": "federal_register:2026-25482",
+      "file": "federal_register_2026-25482.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/15/2026-25482.txt",
+      "contentHash": "sha256:e15ffe7280b6f5f197ae2c83c53f4b38971b94abf36bcb9facc1641c955f73df",
+      "characters": 168387,
+      "retrievedAt": "2026-12-16",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-25507": {
+      "id": "federal_register:2026-25507",
+      "file": "federal_register_2026-25507.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/15/2026-25507.txt",
+      "contentHash": "sha256:624997383c5e8d42a970887abe8b8b73ddb671eaa026e619b7b1aaf02cb212f2",
+      "characters": 6013,
+      "retrievedAt": "2026-12-16",
+      "adapter": "federal-register@2"
+    },
     "federal_register:C1-2026-09289": {
       "id": "federal_register:C1-2026-09289",
       "file": "federal_register_C1-2026-09289.txt",
