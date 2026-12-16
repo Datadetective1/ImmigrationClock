@@ -15,14 +15,14 @@ LOS TEMAS QUE SEGUIMOS
 
 «Sin cambios» significa que nuestras fuentes no registraron nada sobre ese tema esta semana. Describe nuestro archivo, no el mundo entero: confirme siempre en la fuente oficial antes de actuar.
 
-Esta semana hubo 21 actualizaciones oficiales de inmigración. A continuación figuran las 5 más importantes; el resto están en el archivo.
+Esta semana hubo 24 actualizaciones oficiales de inmigración. A continuación figuran las 5 más importantes; el resto están en el archivo.
 
 LA SEMANA DE UN VISTAZO
 
-  - 8 Decisiones judiciales
+  - 9 Decisiones judiciales
+  - 6 Actualizaciones de política de USCIS
   - 5 Documentos del Federal Register
-  - 5 Actualizaciones de política de USCIS
-  - 3 Órdenes ejecutivas y proclamaciones
+  - 4 Órdenes ejecutivas y proclamaciones
 
 Tiempo de lectura estimado: 6 minutos
 
@@ -44,13 +44,14 @@ OTRAS NOVEDADES OFICIALES DE LA SEMANA
   - Amending the Premium Processing Timeframe
     Norma propuesta | DHS | 15 de diciembre de 2026 | Propuesta: no está en vigor
     Leer el documento oficial: https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe
+  - Board of Immigration Appeals precedent: 30 I&N Dec. 350 (BIA 2026)
+    Decisión judicial | Immigration courts (EOIR) | 16 de diciembre de 2026
+    A quién se refiere: Personas con casos ante el tribunal de inmigración
+    Leer el documento oficial: https://www.justice.gov/eoir/media/1477926/dl?inline
   - Attorney General precedent: 30 I&N Dec. 324 (A.G. 2026)
     Decisión judicial | Immigration courts (EOIR) | 12 de diciembre de 2026
     A quién se refiere: Personas con casos ante el tribunal de inmigración
     Leer el documento oficial: https://www.justice.gov/eoir/media/1477186/dl?inline
-  - Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans
-    Anuncio | DHS | 11 de diciembre de 2026
-    Leer el documento oficial: https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans
 
 ¿ESPERA EL BOLETÍN DE VISAS?
 Suscríbase a alertas gratuitas por correo con las dos fechas de su categoría y país.
@@ -72,11 +73,11 @@ Fechas publicadas por la propia agencia. Pueden cambiar; el enlace es la autorid
 
 EN CIFRAS
 
-  Decisiones judiciales: 8
+  Decisiones judiciales: 9
+  Actualizaciones de política de USCIS: 6
   Documentos del Federal Register: 5
-  Actualizaciones de política de USCIS: 5
-  Órdenes ejecutivas y proclamaciones: 3
-  Cambios registrados en total: 21
+  Órdenes ejecutivas y proclamaciones: 4
+  Cambios registrados en total: 24
 
 SIGA EXPLORANDO IMMIGRATIONCLOCK
 

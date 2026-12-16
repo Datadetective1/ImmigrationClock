@@ -1,41 +1,50 @@
 {
-  "generatedAt": "2026-12-16T04:55:36.406Z",
+  "generatedAt": "2026-12-16T20:07:50.389Z",
   "since": "2026-09-17",
   "adapters": [
     {
       "key": "federal-register",
       "name": "Federal Register",
       "status": "ready",
-      "lastRunAt": "2026-12-16T04:55:32.226Z",
+      "lastRunAt": "2026-12-16T20:07:49.481Z",
       "ok": true,
-      "eventCount": 58,
-      "newCount": 2,
-      "latestPublishedAt": "2026-12-15",
+      "eventCount": 61,
+      "newCount": 3,
+      "latestPublishedAt": "2026-12-16",
       "warnings": [
-        "628 of 686 document(s) from tracked agencies were not immigration-related"
+        "634 of 695 document(s) from tracked agencies were not immigration-related",
+        "could not fetch full text for 2026-19136; impact from abstract only",
+        "could not fetch full text for 2026-19135; impact from abstract only",
+        "could not fetch full text for 2026-19026; impact from abstract only",
+        "could not fetch full text for 2026-19025; impact from abstract only"
       ]
     },
     {
       "key": "executive-actions",
       "name": "Executive Orders & Presidential Proclamations",
       "status": "ready",
-      "lastRunAt": "2026-12-16T04:55:35.294Z",
+      "lastRunAt": "2026-12-16T20:07:49.573Z",
       "ok": true,
-      "eventCount": 4,
-      "newCount": 0,
-      "latestPublishedAt": "2026-09-25",
+      "eventCount": 5,
+      "newCount": 1,
+      "latestPublishedAt": "2026-12-16",
       "warnings": [
-        "53 of 57 presidential document(s) were not immigration-related"
+        "54 of 59 presidential document(s) were not immigration-related",
+        "could not fetch full text for 2026-25681",
+        "could not fetch full text for 2026-19555",
+        "could not fetch full text for 2026-19333",
+        "could not fetch full text for 2026-19554",
+        "could not fetch full text for 2026-20318"
       ]
     },
     {
       "key": "white-house-actions",
       "name": "White House presidential actions",
       "status": "ready",
-      "lastRunAt": "2026-12-16T04:55:35.488Z",
+      "lastRunAt": "2026-12-16T20:07:49.677Z",
       "ok": true,
       "eventCount": 3,
-      "newCount": 1,
+      "newCount": 0,
       "latestPublishedAt": "2026-12-15",
       "warnings": [
         "7 nomination or appointment post(s) skipped",
@@ -47,13 +56,13 @@
       "key": "uscis-newsroom",
       "name": "USCIS newsroom & policy alerts",
       "status": "ready",
-      "lastRunAt": "2026-12-16T04:55:35.679Z",
+      "lastRunAt": "2026-12-16T20:07:49.856Z",
       "ok": true,
-      "eventCount": 14,
-      "newCount": 0,
-      "latestPublishedAt": "2026-12-10",
+      "eventCount": 15,
+      "newCount": 1,
+      "latestPublishedAt": "2026-12-16",
       "warnings": [
-        "28 individual criminal-case press release(s) excluded by editorial policy (see adapter header)",
+        "29 individual criminal-case press release(s) excluded by editorial policy (see adapter header)",
         "1 item(s) were not policy-relevant"
       ]
     },
@@ -61,7 +70,7 @@
       "key": "uscis-policy-manual",
       "name": "USCIS Policy Manual",
       "status": "ready",
-      "lastRunAt": "2026-12-16T04:55:35.784Z",
+      "lastRunAt": "2026-12-16T20:07:49.926Z",
       "ok": true,
       "eventCount": 10,
       "newCount": 0,
@@ -72,7 +81,7 @@
       "key": "federal-courts",
       "name": "Federal court decisions",
       "status": "ready",
-      "lastRunAt": "2026-12-16T04:55:35.784Z",
+      "lastRunAt": "2026-12-16T20:07:49.926Z",
       "ok": true,
       "eventCount": 0,
       "newCount": 0,
@@ -85,18 +94,18 @@
       "key": "eoir-precedents",
       "name": "Immigration appeals precedent decisions",
       "status": "ready",
-      "lastRunAt": "2026-12-16T04:55:36.024Z",
+      "lastRunAt": "2026-12-16T20:07:50.160Z",
       "ok": true,
       "eventCount": 1,
       "newCount": 1,
-      "latestPublishedAt": "2026-12-15",
+      "latestPublishedAt": "2026-12-16",
       "warnings": []
     },
     {
       "key": "congress",
       "name": "Congress: bills and public laws",
       "status": "ready",
-      "lastRunAt": "2026-12-16T04:55:36.025Z",
+      "lastRunAt": "2026-12-16T20:07:50.160Z",
       "ok": true,
       "eventCount": 0,
       "newCount": 0,
@@ -109,7 +118,7 @@
       "key": "cbp-encounters",
       "name": "CBP nationwide encounters",
       "status": "live",
-      "lastRunAt": "2026-12-16T04:55:36.051Z",
+      "lastRunAt": "2026-12-16T20:07:50.190Z",
       "ok": true,
       "eventCount": 1,
       "newCount": 0,
@@ -122,7 +131,7 @@
       "key": "eoir-caseload",
       "name": "Immigration court caseload (EOIR)",
       "status": "live",
-      "lastRunAt": "2026-12-16T04:55:36.053Z",
+      "lastRunAt": "2026-12-16T20:07:50.193Z",
       "ok": true,
       "eventCount": 1,
       "newCount": 0,
@@ -133,7 +142,7 @@
       "key": "dol-oflc",
       "name": "DOL Office of Foreign Labor Certification",
       "status": "ready",
-      "lastRunAt": "2026-12-16T04:55:36.385Z",
+      "lastRunAt": "2026-12-16T20:07:50.367Z",
       "ok": true,
       "eventCount": 0,
       "newCount": 0,
@@ -142,18 +151,18 @@
     }
   ],
   "counts": {
-    "total": 741,
+    "total": 747,
     "bySeverity": {
-      "routine": 320,
-      "major": 224,
-      "notable": 197
+      "major": 226,
+      "notable": 198,
+      "routine": 323
     },
     "byClassification": {
+      "announcement": 436,
+      "court_decision": 67,
+      "executive_action": 37,
       "data_release": 13,
-      "executive_action": 36,
-      "court_decision": 66,
       "proposed_rule": 28,
-      "announcement": 432,
       "final_rule": 69,
       "updated_information": 81,
       "correction": 4,
@@ -161,12 +170,423 @@
     }
   },
   "addedIds": [
-    "white_house_actions:the-trump-route-for-international-peace-and-prosperity-accords-declaration",
-    "eoir_precedents:30-in-dec-332",
-    "federal_register:2026-25482",
-    "federal_register:2026-25507"
+    "uscis_newsroom:7c986bc0-16cc-42b3-a5d3-0f740d923b4a",
+    "eoir_precedents:30-in-dec-350",
+    "federal_register:2026-25681",
+    "federal_register:2026-25582",
+    "federal_register:2026-25542",
+    "federal_register:2026-25540"
   ],
   "events": [
+    {
+      "id": "uscis_newsroom:7c986bc0-16cc-42b3-a5d3-0f740d923b4a",
+      "sourceKey": "uscis_newsroom",
+      "issuingAgencyId": "agency:uscis",
+      "classification": "announcement",
+      "severity": "major",
+      "title": "DHS Terminates Temporary Protected Status for Sudan",
+      "summary": "The Department of Homeland Security has posted a Federal Register notice announcing the termination of the designation of Temporary Protected Status (TPS) for Sudan, effective Feb. 16, 2027, 60 days after publication of the Federal Register notice.",
+      "publishedAt": "2026-12-16",
+      "effectiveAt": null,
+      "lastVerifiedAt": "2026-12-16",
+      "sourceUrl": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan",
+      "entities": [
+        {
+          "entityId": "agency:uscis",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "topic:policy-changes",
+          "relation": "categorized_as",
+          "basis": "matched",
+          "confidence": 0.7
+        },
+        {
+          "entityId": "agency:dhs",
+          "relation": "mentions",
+          "basis": "matched",
+          "confidence": 0.95
+        },
+        {
+          "entityId": "visa:tps",
+          "relation": "mentions",
+          "basis": "matched",
+          "confidence": 0.95
+        },
+        {
+          "entityId": "country:sudan",
+          "relation": "mentions",
+          "basis": "matched",
+          "confidence": 0.6
+        }
+      ],
+      "impact": {
+        "countries": [
+          {
+            "entityId": "country:sudan",
+            "basis": "stated",
+            "evidence": "DHS Terminates Temporary Protected Status for Sudan",
+            "method": "explicit_source",
+            "relation": "title_subject",
+            "confidence": 1
+          }
+        ],
+        "visaCategories": [
+          {
+            "entityId": "visa:tps",
+            "basis": "stated",
+            "evidence": "DHS Terminates Temporary Protected Status for Sudan",
+            "method": "explicit_source",
+            "confidence": 1
+          }
+        ],
+        "forms": [],
+        "processes": [],
+        "agencies": [
+          {
+            "entityId": "agency:uscis",
+            "basis": "derived",
+            "confidence": 0.99
+          }
+        ],
+        "employers": [],
+        "universities": [],
+        "states": [],
+        "completeness": "partial"
+      },
+      "reviewStatus": "auto",
+      "limitations": [
+        "A USCIS announcement describes the agency's own action. Legal effect, and the detail of how it applies, usually arrives separately in the Federal Register or the USCIS Policy Manual."
+      ]
+    },
+    {
+      "id": "eoir_precedents:30-in-dec-350",
+      "sourceKey": "eoir_precedents",
+      "issuingAgencyId": "agency:eoir",
+      "classification": "court_decision",
+      "severity": "major",
+      "title": "Board of Immigration Appeals precedent: 30 I&N Dec. 350 (BIA 2026)",
+      "summary": "The Immigration Judge erred in determining that the respondent met her burden of proving that she is not a flight risk and that her presence at future immigration hearings can be ensured through the payment of a $2,500 bond where the record evidence demonstrates the respondent committed visa fraud, provided inconsistent evidence regarding where and with whom she will live upon release, and has speculative prospects for relief from removal.",
+      "publishedAt": "2026-12-16",
+      "effectiveAt": null,
+      "lastVerifiedAt": "2026-12-16",
+      "sourceUrl": "https://www.justice.gov/eoir/media/1477926/dl?inline",
+      "sourceDataUrl": "https://www.justice.gov/eoir/volume-30",
+      "entities": [
+        {
+          "entityId": "agency:eoir",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "topic:policy-changes",
+          "relation": "categorized_as",
+          "basis": "matched",
+          "confidence": 0.8
+        }
+      ],
+      "impact": {
+        "countries": [],
+        "visaCategories": [],
+        "forms": [],
+        "processes": [],
+        "agencies": [
+          {
+            "entityId": "agency:eoir",
+            "basis": "derived",
+            "confidence": 0.99
+          }
+        ],
+        "employers": [],
+        "universities": [],
+        "states": [],
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
+      },
+      "provenance": "reported",
+      "reviewStatus": "auto",
+      "limitations": [
+        "A precedent decision binds immigration judges and DHS nationwide unless a federal court of appeals has ruled otherwise in its own circuit, or it is later modified or overruled.",
+        "The summary is the decision's headnote, written by the issuing body. The full reasoning is in the decision itself.",
+        "Dated by when EOIR posted the decision file. The decision states the date it was decided, which is usually the same day."
+      ]
+    },
+    {
+      "id": "federal_register:2026-25681",
+      "sourceKey": "federal_register",
+      "classification": "executive_action",
+      "severity": "notable",
+      "title": "Memorandum: Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry",
+      "summary": "No abstract was published with this document.",
+      "publishedAt": "2026-12-16",
+      "effectiveAt": null,
+      "lastVerifiedAt": "2026-12-16",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas",
+      "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25681?publication_date=2026-12-16",
+      "entities": [
+        {
+          "entityId": "executive_action:presidential-document-2026-25681",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "topic:policy-changes",
+          "relation": "categorized_as",
+          "basis": "matched",
+          "confidence": 0.8
+        }
+      ],
+      "impact": {
+        "countries": [],
+        "visaCategories": [],
+        "forms": [],
+        "processes": [],
+        "agencies": [],
+        "employers": [],
+        "universities": [],
+        "states": [],
+        "completeness": "unspecified",
+        "undetermined": "This document does not state in structured terms who is affected. Read the original for scope."
+      },
+      "reviewStatus": "auto",
+      "limitations": [
+        "A presidential document directs the executive branch. How and when it reaches individual cases depends on the agency guidance that implements it, which is published separately.",
+        "The Federal Register published no abstract for this document; read the original."
+      ]
+    },
+    {
+      "id": "federal_register:2026-25582",
+      "sourceKey": "federal_register",
+      "issuingAgencyId": "agency:dhs",
+      "classification": "announcement",
+      "severity": "routine",
+      "title": "Agency Information Collection Activities; Revision of a Currently Approved Collection: Petition for Alien Relative",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "publishedAt": "2026-12-16",
+      "effectiveAt": null,
+      "lastVerifiedAt": "2026-12-16",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25582/agency-information-collection-activities-revision-of-a-currently-approved-collection-petition-for",
+      "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25582?publication_date=2026-12-16",
+      "entities": [
+        {
+          "entityId": "agency:dhs",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "agency:uscis",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "topic:policy-changes",
+          "relation": "categorized_as",
+          "basis": "matched",
+          "confidence": 0.6
+        }
+      ],
+      "impact": {
+        "countries": [],
+        "visaCategories": [],
+        "forms": [
+          {
+            "entityId": "form:i-130",
+            "basis": "stated",
+            "evidence": "…Form/Collection: Petition for Alien Relative. [[Page 83036]] (3) Agency form number, if any, and the applicable component of the DHS sponsoring the collection: I-130; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or…",
+            "method": "derived_weak",
+            "confidence": 0.5
+          },
+          {
+            "entityId": "form:i-130a",
+            "basis": "stated",
+            "evidence": "…or lawful permanent residents of the United States to petition on behalf of certain alien relatives (beneficiaries) who wish to immigrate to the United States. Form I-130A is for the beneficiary of Form I-130 to certify certain information contained on Form I-130. (5) An estimate of the total…",
+            "method": "derived_weak",
+            "confidence": 0.5
+          }
+        ],
+        "processes": [],
+        "agencies": [
+          {
+            "entityId": "agency:dhs",
+            "basis": "derived",
+            "confidence": 0.99
+          },
+          {
+            "entityId": "agency:uscis",
+            "basis": "derived",
+            "confidence": 0.99
+          }
+        ],
+        "employers": [],
+        "universities": [],
+        "states": [],
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
+      },
+      "reviewStatus": "auto",
+      "sourceDocument": {
+        "file": "federal_register_2026-25582.txt",
+        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/16/2026-25582.txt",
+        "contentHash": "sha256:6fb421751064be45cbbc95ad98610806f58563ad5a598f69eeecfb1d7fb28de9",
+        "characters": 6865,
+        "retrievedAt": "2026-12-16",
+        "adapter": "federal-register@2"
+      }
+    },
+    {
+      "id": "federal_register:2026-25542",
+      "sourceKey": "federal_register",
+      "issuingAgencyId": "agency:dhs",
+      "classification": "announcement",
+      "severity": "routine",
+      "title": "Agency Information Collection Activities; Revision of a Currently Approved Collection: Request for Cancellation of Public Charge Bond",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed revision of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e. the time, effort, and resources used by the respondents to respond), the estimated cost to the respondent, and the actual information collection instruments.",
+      "publishedAt": "2026-12-16",
+      "effectiveAt": null,
+      "lastVerifiedAt": "2026-12-16",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25542/agency-information-collection-activities-revision-of-a-currently-approved-collection-request-for",
+      "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25542?publication_date=2026-12-16",
+      "entities": [
+        {
+          "entityId": "agency:dhs",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "agency:uscis",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "topic:policy-changes",
+          "relation": "categorized_as",
+          "basis": "matched",
+          "confidence": 0.6
+        }
+      ],
+      "impact": {
+        "countries": [],
+        "visaCategories": [],
+        "forms": [
+          {
+            "entityId": "form:i-356",
+            "basis": "stated",
+            "evidence": "…asked or required to respond, as well as a brief abstract: Primary: Individuals or households; Business or other for-profit; Not-for-profit institutions. USCIS uses Form I-356 to determine if the bond should be cancelled. A public charge bond will be cancelled when the alien dies, departs…",
+            "method": "derived_weak",
+            "confidence": 0.5
+          }
+        ],
+        "processes": [],
+        "agencies": [
+          {
+            "entityId": "agency:dhs",
+            "basis": "derived",
+            "confidence": 0.99
+          },
+          {
+            "entityId": "agency:uscis",
+            "basis": "derived",
+            "confidence": 0.99
+          }
+        ],
+        "employers": [],
+        "universities": [],
+        "states": [],
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
+      },
+      "reviewStatus": "auto",
+      "sourceDocument": {
+        "file": "federal_register_2026-25542.txt",
+        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/16/2026-25542.txt",
+        "contentHash": "sha256:84974ba89feaeec19abc9905910d226889a43db93eabcf033a4197f71abaddc5",
+        "characters": 6785,
+        "retrievedAt": "2026-12-16",
+        "adapter": "federal-register@2"
+      }
+    },
+    {
+      "id": "federal_register:2026-25540",
+      "sourceKey": "federal_register",
+      "issuingAgencyId": "agency:dhs",
+      "classification": "announcement",
+      "severity": "routine",
+      "title": "Agency Information Collection Activities; Revision of a Currently Approved Collection: Immigration Public Charge Bond",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed revision of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e., the time, effort, and resources used by the respondents to respond), the estimated cost to the respondent, and the actual information collection instruments.",
+      "publishedAt": "2026-12-16",
+      "effectiveAt": null,
+      "lastVerifiedAt": "2026-12-16",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25540/agency-information-collection-activities-revision-of-a-currently-approved-collection-immigration",
+      "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25540?publication_date=2026-12-16",
+      "entities": [
+        {
+          "entityId": "agency:dhs",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "agency:uscis",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "topic:policy-changes",
+          "relation": "categorized_as",
+          "basis": "matched",
+          "confidence": 0.6
+        }
+      ],
+      "impact": {
+        "countries": [],
+        "visaCategories": [],
+        "forms": [
+          {
+            "entityId": "form:i-945",
+            "basis": "stated",
+            "evidence": "…collection: I-945; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individual or households. USCIS uses Form I-945 to ensure that the conditions of the bond are fully articulated and met when USCIS accepts the public charge bond posting.…",
+            "method": "derived_weak",
+            "confidence": 0.5
+          }
+        ],
+        "processes": [],
+        "agencies": [
+          {
+            "entityId": "agency:dhs",
+            "basis": "derived",
+            "confidence": 0.99
+          },
+          {
+            "entityId": "agency:uscis",
+            "basis": "derived",
+            "confidence": 0.99
+          }
+        ],
+        "employers": [],
+        "universities": [],
+        "states": [],
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
+      },
+      "reviewStatus": "auto",
+      "sourceDocument": {
+        "file": "federal_register_2026-25540.txt",
+        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/16/2026-25540.txt",
+        "contentHash": "sha256:c5da80f1cbf0fd6f5cdc4549b88dcd2b99432d2e8c8959f72bea419d3c4df20d",
+        "characters": 6105,
+        "retrievedAt": "2026-12-16",
+        "adapter": "federal-register@2"
+      }
+    },
     {
       "id": "cbp_encounters:fy2027-nov",
       "sourceKey": "cbp_encounters",
@@ -8605,15 +9025,7 @@
         "A presidential document directs the executive branch. How and when it reaches individual cases depends on the agency guidance that implements it, which is published separately.",
         "The Federal Register published no abstract for this document; read the original.",
         "Signed 2026-09-25 and published 2026-10-02. It may have taken effect on signing."
-      ],
-      "sourceDocument": {
-        "file": "federal_register_2026-20318.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/02/2026-20318.txt",
-        "contentHash": "sha256:b976029d81eb6c274db0db969fce150998d10399789f86f45eb7ddeb584bbe3c",
-        "characters": 3766,
-        "retrievedAt": "2026-12-12",
-        "adapter": "executive-actions@2"
-      }
+      ]
     },
     {
       "id": "uscis_newsroom:fb3fa1fb-5a6e-4bdf-bcb6-d14c6bcdff3d",
@@ -9117,15 +9529,7 @@
         "A presidential document directs the executive branch. How and when it reaches individual cases depends on the agency guidance that implements it, which is published separately.",
         "The Federal Register published no abstract for this document; read the original.",
         "Signed 2026-09-18 and published 2026-09-23. It may have taken effect on signing."
-      ],
-      "sourceDocument": {
-        "file": "federal_register_2026-19555.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/23/2026-19555.txt",
-        "contentHash": "sha256:39bab5968d582ebe8d2cc7455ef7e02d78c3b9d3b75d4c8a1f024a0cfec0bc5c",
-        "characters": 8379,
-        "retrievedAt": "2026-12-12",
-        "adapter": "executive-actions@2"
-      }
+      ]
     },
     {
       "id": "federal_register:2026-19554",
@@ -9155,37 +9559,22 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:h-1b",
-            "basis": "stated",
-            "evidence": "…a company, or all aliens working in an industry, if the Secretary of Homeland Security determines, in the Secretary's discretion, that the hiring of such aliens to be employed as H-1B specialty occupation workers is in the national interest and does not…",
-            "method": "derived_high_confidence",
-            "confidence": 0.9
-          }
-        ],
+        "visaCategories": [],
         "forms": [],
         "processes": [],
         "agencies": [],
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial"
+        "completeness": "unspecified",
+        "undetermined": "This document does not state in structured terms who is affected. Read the original for scope."
       },
       "reviewStatus": "auto",
       "limitations": [
         "A presidential document directs the executive branch. How and when it reaches individual cases depends on the agency guidance that implements it, which is published separately.",
         "The Federal Register published no abstract for this document; read the original.",
         "Signed 2026-09-18 and published 2026-09-23. It may have taken effect on signing."
-      ],
-      "sourceDocument": {
-        "file": "federal_register_2026-19554.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/23/2026-19554.txt",
-        "contentHash": "sha256:d2fefc6ee3f91d8e7339c7f0bb31189c8987d488b08f080817aead94f8cb8b4d",
-        "characters": 13465,
-        "retrievedAt": "2026-12-12",
-        "adapter": "executive-actions@2"
-      }
+      ]
     },
     {
       "id": "white_house_actions:enhancing-program-integrity-and-integrity-and-interagency-coordination-in-the-administration-of-the-h-1b-nonimmigrant-visa-program",
@@ -9405,15 +9794,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-526",
-            "basis": "stated",
-            "evidence": "…Register at 91 FR 58144, requesting public comments in connection with the Immigrant Petition by Standalone Investor, Immigrant Petition by Regional Center Investor (Form I-526) in accordance with the Paperwork Reduction Act of 1995. The type of collection was inadvertently indicated as a Revision…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9436,15 +9817,7 @@
       "reviewStatus": "auto",
       "limitations": [
         "The Federal Register published no abstract for this document; read the original."
-      ],
-      "sourceDocument": {
-        "file": "federal_register_2026-19136.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/18/2026-19136.txt",
-        "contentHash": "sha256:2924d71f5fe7022dfc737569e0cbf5c7c59b8a3db80522c430e93e7faf1196a0",
-        "characters": 2132,
-        "retrievedAt": "2026-12-12",
-        "adapter": "federal-register@2"
-      }
+      ]
     },
     {
       "id": "federal_register:2026-19135",
@@ -9482,15 +9855,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-360",
-            "basis": "stated",
-            "evidence": "…Information Collection in the Federal Register at 91 FR 58164, requesting public comments in connection with Petition for Amerasian, Widow(er), or Special Immigrant (Form I-360) in accordance with the Paperwork Reduction Act of 1995. The type of collection was inadvertently indicated as a Revision…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9513,15 +9878,7 @@
       "reviewStatus": "auto",
       "limitations": [
         "The Federal Register published no abstract for this document; read the original."
-      ],
-      "sourceDocument": {
-        "file": "federal_register_2026-19135.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/18/2026-19135.txt",
-        "contentHash": "sha256:02ced8214e1dca290031cecb2b4cfe606befca05629c3a966bc9f978ed1bc83b",
-        "characters": 1953,
-        "retrievedAt": "2026-12-12",
-        "adapter": "federal-register@2"
-      }
+      ]
     },
     {
       "id": "uscis_policy_manual:2026-09-18-implementation-of-public-charge-ground-of-inadmissibility",
@@ -9690,15 +10047,7 @@
         "completeness": "unspecified",
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-19026.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/17/2026-19026.txt",
-        "contentHash": "sha256:70c182d759cb5420db2a263599282ddbb25ba1becc801f7fc95fa0c80ae044e8",
-        "characters": 7687,
-        "retrievedAt": "2026-12-12",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "federal_register:2026-19025",
@@ -9756,15 +10105,7 @@
         "completeness": "unspecified",
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-19025.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/17/2026-19025.txt",
-        "contentHash": "sha256:abe00f93f47f8c03a7c33ecf9d6b3609c3fa5dee134d0e7fb1896b43d5bf322c",
-        "characters": 6580,
-        "retrievedAt": "2026-12-12",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "federal_register:2026-19333",
@@ -9809,15 +10150,7 @@
         "A presidential document directs the executive branch. How and when it reaches individual cases depends on the agency guidance that implements it, which is published separately.",
         "The Federal Register published no abstract for this document; read the original.",
         "Signed 2026-09-16 and published 2026-09-21. It may have taken effect on signing."
-      ],
-      "sourceDocument": {
-        "file": "federal_register_2026-19333.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/09/21/2026-19333.txt",
-        "contentHash": "sha256:df63dc0df304854ce11781f2a4fb7ff346c5a2b55a815a710cb1b6b80e8a4e44",
-        "characters": 6810,
-        "retrievedAt": "2026-12-12",
-        "adapter": "executive-actions@2"
-      }
+      ]
     },
     {
       "id": "federal_register:2026-18958",

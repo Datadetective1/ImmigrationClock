@@ -15,14 +15,14 @@ IMMIGRATIONCLOCK | IMMIGRATION PULSE
 
 «لا تغيير» يعني أن مصادرنا لم تسجّل شيئاً بشأن هذا الموضوع هذا الأسبوع. هذا وصف لأرشيفنا وليس للعالم كله، فتحقّق دائماً من المصدر الرسمي قبل اتخاذ أي إجراء.
 
-شهد هذا الأسبوع 21 من التحديثات الرسمية المتعلقة بالهجرة. وفيما يلي 5 من أهمها؛ وبقيتها في الأرشيف.
+شهد هذا الأسبوع 24 من التحديثات الرسمية المتعلقة بالهجرة. وفيما يلي 5 من أهمها؛ وبقيتها في الأرشيف.
 
 الأسبوع في لمحة
 
-  - 8 قرارات المحاكم
+  - 9 قرارات المحاكم
+  - 6 تحديثات سياسة USCIS
   - 5 وثائق السجل الفيدرالي
-  - 5 تحديثات سياسة USCIS
-  - 3 الأوامر التنفيذية والإعلانات الرئاسية
+  - 4 الأوامر التنفيذية والإعلانات الرئاسية
 
 وقت القراءة التقريبي: 6 دقائق
 
@@ -44,13 +44,14 @@ H-1B والبطاقة الخضراء ونشرة التأشيرات
   - Amending the Premium Processing Timeframe
     قاعدة مقترحة | DHS | 15 ديسمبر 2026 | مقترح: غير ساري المفعول
     اقرأ الوثيقة الرسمية: https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe
+  - Board of Immigration Appeals precedent: 30 I&N Dec. 350 (BIA 2026)
+    قرار قضائي | Immigration courts (EOIR) | 16 ديسمبر 2026
+    من يعنيه الأمر: أصحاب القضايا أمام محاكم الهجرة
+    اقرأ الوثيقة الرسمية: https://www.justice.gov/eoir/media/1477926/dl?inline
   - Attorney General precedent: 30 I&N Dec. 324 (A.G. 2026)
     قرار قضائي | Immigration courts (EOIR) | 12 ديسمبر 2026
     من يعنيه الأمر: أصحاب القضايا أمام محاكم الهجرة
     اقرأ الوثيقة الرسمية: https://www.justice.gov/eoir/media/1477186/dl?inline
-  - Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans
-    إعلان | DHS | 11 ديسمبر 2026
-    اقرأ الوثيقة الرسمية: https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans
 
 تنتظر نشرة التأشيرات (VISA BULLETIN)؟
 اشترك في تنبيهات مجانية بالبريد الإلكتروني بالتاريخين الخاصين بفئتك وبلدك.
@@ -72,11 +73,11 @@ H-1B والبطاقة الخضراء ونشرة التأشيرات
 
 بالأرقام
 
-  قرارات المحاكم: 8
+  قرارات المحاكم: 9
+  تحديثات سياسة USCIS: 6
   وثائق السجل الفيدرالي: 5
-  تحديثات سياسة USCIS: 5
-  الأوامر التنفيذية والإعلانات الرئاسية: 3
-  إجمالي التغييرات المسجلة: 21
+  الأوامر التنفيذية والإعلانات الرئاسية: 4
+  إجمالي التغييرات المسجلة: 24
 
 تابع استكشاف IMMIGRATIONCLOCK
 

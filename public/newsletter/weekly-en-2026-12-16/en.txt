@@ -15,14 +15,14 @@ THE TOPICS WE TRACK
 
 “No change” means our sources recorded nothing on that topic this week. That describes our archive, not the whole world, so check the official source before acting.
 
-This week brought 21 official immigration updates. The 5 most consequential are below; the rest are in the archive.
+This week brought 24 official immigration updates. The 5 most consequential are below; the rest are in the archive.
 
 THIS WEEK AT A GLANCE
 
-  - 8 Court decisions
+  - 9 Court decisions
+  - 6 USCIS policy updates
   - 5 Federal Register documents
-  - 5 USCIS policy updates
-  - 3 Executive orders & proclamations
+  - 4 Executive orders & proclamations
 
 Estimated reading time: 6 minutes
 
@@ -44,13 +44,14 @@ OTHER OFFICIAL UPDATES THIS WEEK
   - Amending the Premium Processing Timeframe
     Proposed rule | DHS | 15 December 2026 | Proposed: not in force
     Read the official document: https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe
+  - Board of Immigration Appeals precedent: 30 I&N Dec. 350 (BIA 2026)
+    Court decision | Immigration courts (EOIR) | 16 December 2026
+    Who it's about: People with cases in immigration court
+    Read the official document: https://www.justice.gov/eoir/media/1477926/dl?inline
   - Attorney General precedent: 30 I&N Dec. 324 (A.G. 2026)
     Court decision | Immigration courts (EOIR) | 12 December 2026
     Who it's about: People with cases in immigration court
     Read the official document: https://www.justice.gov/eoir/media/1477186/dl?inline
-  - Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans
-    Announcement | DHS | 11 December 2026
-    Read the official document: https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans
 
 WAITING ON THE VISA BULLETIN?
 Sign up for free email alerts with the two dates for your category and country.
@@ -72,11 +73,11 @@ Dates published by the agency itself. They can move; the source link is the auth
 
 BY THE NUMBERS
 
-  Court decisions: 8
+  Court decisions: 9
+  USCIS policy updates: 6
   Federal Register documents: 5
-  USCIS policy updates: 5
-  Executive orders & proclamations: 3
-  Total changes recorded: 21
+  Executive orders & proclamations: 4
+  Total changes recorded: 24
 
 MORE ON IMMIGRATIONCLOCK
 
