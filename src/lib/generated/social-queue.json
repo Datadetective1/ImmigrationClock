@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T18:50:53.906Z",
+  "updatedAt": "2026-12-17T22:41:00.746Z",
   "items": [
     {
       "id": "event:eoir_precedents:30-in-dec-350::breaking_change",
@@ -6751,6 +6751,16 @@
           "at": "2026-12-17T18:50:53.906Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-17T22:41:00.746Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-17T22:41:00.746Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -7221,6 +7231,16 @@
           "at": "2026-12-17T18:50:53.906Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-17T22:41:00.746Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-17T22:41:00.746Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -7655,6 +7675,16 @@
         },
         {
           "at": "2026-12-17T18:50:53.906Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-17T22:41:00.746Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-17T22:41:00.746Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
         }
