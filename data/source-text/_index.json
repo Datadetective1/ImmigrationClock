@@ -5689,6 +5689,15 @@
       "retrievedAt": "2026-12-16",
       "adapter": "federal-register@2"
     },
+    "federal_register:2026-25681": {
+      "id": "federal_register:2026-25681",
+      "file": "federal_register_2026-25681.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/16/2026-25681.txt",
+      "contentHash": "sha256:c283ec999b126d53bca268e7a2ee4a82e85e7b9d1891f85e8f24a0d3e5b12162",
+      "characters": 7953,
+      "retrievedAt": "2026-12-18",
+      "adapter": "executive-actions@2"
+    },
     "federal_register:2026-25758": {
       "id": "federal_register:2026-25758",
       "file": "federal_register_2026-25758.txt",
