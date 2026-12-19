@@ -1,181 +1,49 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T18:39:51.985Z",
+  "updatedAt": "2026-12-19T18:08:06.601Z",
   "items": [
     {
-      "id": "event:eoir_precedents:30-in-dec-350::breaking_change",
-      "subjectId": "event:eoir_precedents:30-in-dec-350",
+      "id": "event:eoir_precedents:30-in-dec-353::breaking_change",
+      "subjectId": "event:eoir_precedents:30-in-dec-353",
       "contentType": "breaking_change",
       "tier": "news",
       "status": "verified",
-      "headline": "Board of Immigration Appeals precedent: 30 I&N Dec. 350 (BIA 2026)",
+      "headline": "Board of Immigration Appeals precedent: 30 I&N Dec. 353 (BIA 2026)",
       "suggestedHeadline": null,
       "sourceName": "Immigration appeals precedent decisions (BIA and Attorney General)",
-      "sourceUrl": "https://www.justice.gov/eoir/media/1477926/dl?inline",
-      "eventId": "eoir_precedents:30-in-dec-350",
+      "sourceUrl": "https://www.justice.gov/eoir/media/1478466/dl?inline",
+      "eventId": "eoir_precedents:30-in-dec-353",
       "category": "development",
-      "topicKey": "source:eoir_precedents",
-      "priority": 75528.98888888888,
-      "readerValue": 56,
-      "factsHash": "a11417ca8d453093",
-      "whyItMatters": [
-        "A court decision binds according to the court that issued it, and it can be appealed. What it changes in practice depends on the order itself, which this record does not summarise.",
-        "ImmigrationClock is watching the docket for a stay or an appeal, and the agency's own notice of how it will comply."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1",
-      "ogImage": "/og/change/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1.png",
-      "freshness": {
-        "publishedAt": "2026-12-16",
-        "discoveredAt": "2026-12-16",
-        "expiresAt": "2026-12-19"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-12-16T22:04:12.629Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-12-16T22:04:12.629Z",
-          "status": "verified",
-          "reason": "reader value 56/100 clears the floor; share page https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1"
-        }
-      ]
-    },
-    {
-      "id": "event:federal_register:2026-25224::why_it_matters",
-      "subjectId": "event:federal_register:2026-25224",
-      "contentType": "why_it_matters",
-      "tier": "follow_up",
-      "status": "verified",
-      "headline": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
-      "suggestedHeadline": null,
-      "sourceName": "Federal Register",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
-      "eventId": "federal_register:2026-25224",
-      "category": "actionable",
-      "topicKey": "country:el-salvador",
-      "priority": 55040.96111111111,
-      "readerValue": 56,
-      "factsHash": "e7dacff3fb301644",
-      "whyItMatters": [
-        "This is an agency announcement. It records what the agency said; the legal instrument, and the detail of how it applies, are published separately.",
-        "The record is linked to El Salvador, Guatemala, Colombia, Honduras. Whether it reaches any particular person depends on facts this account does not have.",
-        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed/termination-of-family-reunification-parole-processes-for-colombians-mf7e54",
-      "ogImage": "/og/change/termination-of-family-reunification-parole-processes-for-colombians-mf7e54.png",
-      "freshness": {
-        "publishedAt": "2026-12-11",
-        "discoveredAt": "2026-12-15",
-        "expiresAt": "2027-01-05"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-12-15T15:17:18.367Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-12-15T15:17:18.367Z",
-          "status": "verified",
-          "reason": "reader value 56/100 clears the floor; share page https://immigrationclock.com/what-changed/termination-of-family-reunification-parole-processes-for-colombians-mf7e54"
-        }
-      ]
-    },
-    {
-      "id": "event:federal_register:2026-25257::why_it_matters",
-      "subjectId": "event:federal_register:2026-25257",
-      "contentType": "why_it_matters",
-      "tier": "follow_up",
-      "status": "verified",
-      "headline": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
-      "suggestedHeadline": null,
-      "sourceName": "Federal Register",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
-      "eventId": "federal_register:2026-25257",
-      "category": "actionable",
-      "topicKey": "visa:h-2b",
-      "priority": 54632.96111111111,
+      "topicKey": "visa:daca",
+      "priority": 75278.99444444444,
       "readerValue": 48,
-      "factsHash": "314f4a19c2a02f74",
-      "whyItMatters": [
-        "The document states an effective date of December 10, 2026, which has passed. A later rule, court order or withdrawal can change whether it still applies.",
-        "The record is linked to H-2B temporary non-agricultural. Whether it reaches any particular person depends on facts this account does not have."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-n931q2",
-      "ogImage": "/og/change/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-n931q2.png",
-      "freshness": {
-        "publishedAt": "2026-12-11",
-        "discoveredAt": "2026-12-15",
-        "expiresAt": "2027-01-05"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-12-15T15:17:18.367Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-12-15T15:17:18.367Z",
-          "status": "verified",
-          "reason": "reader value 48/100 clears the floor; share page https://immigrationclock.com/what-changed/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-n931q2"
-        }
-      ]
-    },
-    {
-      "id": "event:eoir_precedents:30-in-dec-305::why_it_matters",
-      "subjectId": "event:eoir_precedents:30-in-dec-305",
-      "contentType": "why_it_matters",
-      "tier": "follow_up",
-      "status": "verified",
-      "headline": "Attorney General precedent: 30 I&N Dec. 305 (A.G. 2026)",
-      "suggestedHeadline": null,
-      "sourceName": "Immigration appeals precedent decisions (BIA and Attorney General)",
-      "sourceUrl": "https://www.justice.gov/eoir/media/1477176/dl?inline",
-      "eventId": "eoir_precedents:30-in-dec-305",
-      "category": "explainer",
-      "topicKey": "source:eoir_precedents",
-      "priority": 25768.96111111111,
-      "readerValue": 74,
-      "factsHash": "a12f813dd5c645bb",
+      "factsHash": "7ba2e9462300e517",
       "whyItMatters": [
         "A court decision binds according to the court that issued it, and it can be appealed. What it changes in practice depends on the order itself, which this record does not summarise.",
+        "The record is linked to Deferred Action for Childhood Arrivals. Whether it reaches any particular person depends on facts this account does not have.",
         "ImmigrationClock is watching the docket for a stay or an appeal, and the agency's own notice of how it will comply."
       ],
       "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed/attorney-general-precedent-30-i-n-dec-305-a-g-2026-ocby7v",
-      "ogImage": "/og/change/attorney-general-precedent-30-i-n-dec-305-a-g-2026-ocby7v.png",
+      "shareUrl": "https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4",
+      "ogImage": "/og/change/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4.png",
       "freshness": {
-        "publishedAt": "2026-12-11",
-        "discoveredAt": "2026-12-15",
-        "expiresAt": "2027-01-05"
+        "publishedAt": "2026-12-18",
+        "discoveredAt": "2026-12-19",
+        "expiresAt": "2026-12-22"
       },
       "scheduledFor": null,
       "publishedAt": null,
       "externalUrl": null,
       "history": [
         {
-          "at": "2026-12-15T15:17:18.367Z",
+          "at": "2026-12-19T18:08:06.601Z",
           "status": "candidate",
           "reason": "produced by the selector from verified data"
         },
         {
-          "at": "2026-12-15T15:17:18.367Z",
+          "at": "2026-12-19T18:08:06.601Z",
           "status": "verified",
-          "reason": "reader value 74/100 clears the floor; share page https://immigrationclock.com/what-changed/attorney-general-precedent-30-i-n-dec-305-a-g-2026-ocby7v"
+          "reason": "reader value 48/100 clears the floor; share page https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4"
         }
       ]
     },
@@ -192,7 +60,7 @@
       "eventId": "uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
       "category": "explainer",
       "topicKey": "source:uscis_newsroom",
-      "priority": 25558.994444444445,
+      "priority": 25408.98888888889,
       "readerValue": 54,
       "factsHash": "4ce21a9fd2f79ffd",
       "whyItMatters": [
@@ -224,135 +92,47 @@
       ]
     },
     {
-      "id": "event:eoir_precedents:30-in-dec-350::what_changed",
-      "subjectId": "event:eoir_precedents:30-in-dec-350",
+      "id": "event:eoir_precedents:30-in-dec-353::what_changed",
+      "subjectId": "event:eoir_precedents:30-in-dec-353",
       "contentType": "what_changed",
       "tier": "news",
       "status": "verified",
-      "headline": "Board of Immigration Appeals precedent: 30 I&N Dec. 350 (BIA 2026)",
+      "headline": "Board of Immigration Appeals precedent: 30 I&N Dec. 353 (BIA 2026)",
       "suggestedHeadline": null,
       "sourceName": "Immigration appeals precedent decisions (BIA and Attorney General)",
-      "sourceUrl": "https://www.justice.gov/eoir/media/1477926/dl?inline",
-      "eventId": "eoir_precedents:30-in-dec-350",
+      "sourceUrl": "https://www.justice.gov/eoir/media/1478466/dl?inline",
+      "eventId": "eoir_precedents:30-in-dec-353",
       "category": "explainer",
-      "topicKey": "source:eoir_precedents",
-      "priority": 25528.98888888889,
-      "readerValue": 56,
-      "factsHash": "3b3fd310ea82c3cd",
+      "topicKey": "visa:daca",
+      "priority": 25278.994444444445,
+      "readerValue": 48,
+      "factsHash": "0259ef7aef2e2de2",
       "whyItMatters": [
         "A court decision binds according to the court that issued it, and it can be appealed. What it changes in practice depends on the order itself, which this record does not summarise.",
+        "The record is linked to Deferred Action for Childhood Arrivals. Whether it reaches any particular person depends on facts this account does not have.",
         "ImmigrationClock is watching the docket for a stay or an appeal, and the agency's own notice of how it will comply."
       ],
       "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1",
-      "ogImage": "/og/change/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1.png",
+      "shareUrl": "https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4",
+      "ogImage": "/og/change/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4.png",
       "freshness": {
-        "publishedAt": "2026-12-16",
-        "discoveredAt": "2026-12-16",
-        "expiresAt": "2026-12-26"
+        "publishedAt": "2026-12-18",
+        "discoveredAt": "2026-12-19",
+        "expiresAt": "2026-12-29"
       },
       "scheduledFor": null,
       "publishedAt": null,
       "externalUrl": null,
       "history": [
         {
-          "at": "2026-12-16T22:04:12.629Z",
+          "at": "2026-12-19T18:08:06.601Z",
           "status": "candidate",
           "reason": "produced by the selector from verified data"
         },
         {
-          "at": "2026-12-16T22:04:12.629Z",
+          "at": "2026-12-19T18:08:06.601Z",
           "status": "verified",
-          "reason": "reader value 56/100 clears the floor; share page https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1"
-        }
-      ]
-    },
-    {
-      "id": "event:federal_register:2026-25225::why_it_matters",
-      "subjectId": "event:federal_register:2026-25225",
-      "contentType": "why_it_matters",
-      "tier": "follow_up",
-      "status": "verified",
-      "headline": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
-      "suggestedHeadline": null,
-      "sourceName": "Federal Register",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
-      "eventId": "federal_register:2026-25225",
-      "category": "explainer",
-      "topicKey": "visa:h-1b",
-      "priority": 25032.96111111111,
-      "readerValue": 60,
-      "factsHash": "ca1e523b3151527e",
-      "whyItMatters": [
-        "The rule is final but does not apply until February 9, 2027, 53 days from today. Until then the rules in force today stay in force.",
-        "The record is linked to H-1B specialty occupation, EB-2 second preference, EB-3 third preference. Whether it reaches any particular person depends on facts this account does not have.",
-        "ImmigrationClock is watching the February 9, 2027 effective date."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed/improving-wage-protections-for-the-temporary-and-permanent-employment-mp6zu3",
-      "ogImage": "/og/change/improving-wage-protections-for-the-temporary-and-permanent-employment-mp6zu3.png",
-      "freshness": {
-        "publishedAt": "2026-12-11",
-        "discoveredAt": "2026-12-15",
-        "expiresAt": "2027-01-05"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-12-15T15:17:18.367Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-12-15T15:17:18.367Z",
-          "status": "verified",
-          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/what-changed/improving-wage-protections-for-the-temporary-and-permanent-employment-mp6zu3"
-        }
-      ]
-    },
-    {
-      "id": "event:eoir_precedents:30-in-dec-350::why_it_matters",
-      "subjectId": "event:eoir_precedents:30-in-dec-350",
-      "contentType": "why_it_matters",
-      "tier": "follow_up",
-      "status": "verified",
-      "headline": "Board of Immigration Appeals precedent: 30 I&N Dec. 350 (BIA 2026)",
-      "suggestedHeadline": null,
-      "sourceName": "Immigration appeals precedent decisions (BIA and Attorney General)",
-      "sourceUrl": "https://www.justice.gov/eoir/media/1477926/dl?inline",
-      "eventId": "eoir_precedents:30-in-dec-350",
-      "category": "explainer",
-      "topicKey": "source:eoir_precedents",
-      "priority": 24828.98888888889,
-      "readerValue": 56,
-      "factsHash": "2641ad29d8021dd0",
-      "whyItMatters": [
-        "A court decision binds according to the court that issued it, and it can be appealed. What it changes in practice depends on the order itself, which this record does not summarise.",
-        "ImmigrationClock is watching the docket for a stay or an appeal, and the agency's own notice of how it will comply."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1",
-      "ogImage": "/og/change/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1.png",
-      "freshness": {
-        "publishedAt": "2026-12-16",
-        "discoveredAt": "2026-12-16",
-        "expiresAt": "2027-01-06"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-12-16T22:04:12.629Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-12-16T22:04:12.629Z",
-          "status": "verified",
-          "reason": "reader value 56/100 clears the floor; share page https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1"
+          "reason": "reader value 48/100 clears the floor; share page https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4"
         }
       ]
     },
@@ -369,7 +149,7 @@
       "eventId": "uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
       "category": "explainer",
       "topicKey": "source:uscis_newsroom",
-      "priority": 24708.994444444445,
+      "priority": 24708.98888888889,
       "readerValue": 54,
       "factsHash": "8ccecb9c3295162e",
       "whyItMatters": [
@@ -413,7 +193,7 @@
       "eventId": "uscis_policy_manual:20261218-unlawfulpresence",
       "category": "explainer",
       "topicKey": "source:uscis_policy_manual",
-      "priority": 24609,
+      "priority": 24458.994444444445,
       "readerValue": 30,
       "factsHash": "f7496457ecb0e263",
       "whyItMatters": [
@@ -445,6 +225,51 @@
       ]
     },
     {
+      "id": "event:eoir_precedents:30-in-dec-353::why_it_matters",
+      "subjectId": "event:eoir_precedents:30-in-dec-353",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "Board of Immigration Appeals precedent: 30 I&N Dec. 353 (BIA 2026)",
+      "suggestedHeadline": null,
+      "sourceName": "Immigration appeals precedent decisions (BIA and Attorney General)",
+      "sourceUrl": "https://www.justice.gov/eoir/media/1478466/dl?inline",
+      "eventId": "eoir_precedents:30-in-dec-353",
+      "category": "explainer",
+      "topicKey": "visa:daca",
+      "priority": 24428.994444444445,
+      "readerValue": 48,
+      "factsHash": "9bccffa4cdbfef18",
+      "whyItMatters": [
+        "A court decision binds according to the court that issued it, and it can be appealed. What it changes in practice depends on the order itself, which this record does not summarise.",
+        "The record is linked to Deferred Action for Childhood Arrivals. Whether it reaches any particular person depends on facts this account does not have.",
+        "ImmigrationClock is watching the docket for a stay or an appeal, and the agency's own notice of how it will comply."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4",
+      "ogImage": "/og/change/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4.png",
+      "freshness": {
+        "publishedAt": "2026-12-18",
+        "discoveredAt": "2026-12-19",
+        "expiresAt": "2027-01-09"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "verified",
+          "reason": "reader value 48/100 clears the floor; share page https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4"
+        }
+      ]
+    },
+    {
       "id": "event:uscis_policy_manual:20261218-unlawfulpresence::why_it_matters",
       "subjectId": "event:uscis_policy_manual:20261218-unlawfulpresence",
       "contentType": "why_it_matters",
@@ -457,7 +282,7 @@
       "eventId": "uscis_policy_manual:20261218-unlawfulpresence",
       "category": "explainer",
       "topicKey": "source:uscis_policy_manual",
-      "priority": 23609,
+      "priority": 23608.994444444445,
       "readerValue": 30,
       "factsHash": "2b4db273a7207cb3",
       "whyItMatters": [
@@ -489,50 +314,6 @@
       ]
     },
     {
-      "id": "event:white_house_actions:presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry::why_it_matters",
-      "subjectId": "event:white_house_actions:presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
-      "contentType": "why_it_matters",
-      "tier": "follow_up",
-      "status": "verified",
-      "headline": "Presidential Memorandum: Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
-      "suggestedHeadline": null,
-      "sourceName": "White House presidential actions",
-      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
-      "eventId": "white_house_actions:presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
-      "category": "explainer",
-      "topicKey": "source:white_house_actions",
-      "priority": 23552.96111111111,
-      "readerValue": 30,
-      "factsHash": "b953e934ae1c8dfd",
-      "whyItMatters": [
-        "An executive action directs federal agencies. What it means in practice arrives separately, in the agency guidance and rulemaking that implement it.",
-        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed/presidential-memorandum-presidential-permit-authorizing-the-general-ra870h",
-      "ogImage": "/og/change/presidential-memorandum-presidential-permit-authorizing-the-general-ra870h.png",
-      "freshness": {
-        "publishedAt": "2026-12-11",
-        "discoveredAt": "2026-12-15",
-        "expiresAt": "2027-01-05"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-12-15T15:17:18.367Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-12-15T15:17:18.367Z",
-          "status": "verified",
-          "reason": "reader value 30/100 clears the floor; share page https://immigrationclock.com/what-changed/presidential-memorandum-presidential-permit-authorizing-the-general-ra870h"
-        }
-      ]
-    },
-    {
       "id": "explainer:effective-date-vs-publication-date::explainer",
       "subjectId": "explainer:effective-date-vs-publication-date",
       "contentType": "explainer",
@@ -545,7 +326,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:rulemaking",
-      "priority": 22014,
+      "priority": 22015,
       "readerValue": 60,
       "factsHash": "2cd0a8bc078a3682",
       "whyItMatters": [
@@ -588,7 +369,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:agency-process",
-      "priority": 20011,
+      "priority": 20012,
       "readerValue": 60,
       "factsHash": "0b3555e011ff02f3",
       "whyItMatters": [
@@ -631,7 +412,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:work-visas",
-      "priority": 20009,
+      "priority": 20010,
       "readerValue": 60,
       "factsHash": "2155126758739879",
       "whyItMatters": [
@@ -674,7 +455,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:green-cards",
-      "priority": 20007,
+      "priority": 20008,
       "readerValue": 60,
       "factsHash": "a6606cb551a6ca9a",
       "whyItMatters": [
@@ -717,7 +498,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:enforcement-data",
-      "priority": 20005,
+      "priority": 20006,
       "readerValue": 60,
       "factsHash": "d6d04dbcbd05227b",
       "whyItMatters": [
@@ -760,7 +541,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:citizenship",
-      "priority": 20002,
+      "priority": 20003,
       "readerValue": 60,
       "factsHash": "403b424e8e089a09",
       "whyItMatters": [
@@ -803,7 +584,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:how-we-work",
-      "priority": 20001,
+      "priority": 20002,
       "readerValue": 60,
       "factsHash": "cea4874987d83c4f",
       "whyItMatters": [
@@ -834,47 +615,6 @@
       ]
     },
     {
-      "id": "discovery:layoffs-vs-h1b::data_discovery",
-      "subjectId": "discovery:layoffs-vs-h1b",
-      "contentType": "data_discovery",
-      "tier": "evergreen",
-      "status": "verified",
-      "headline": "Layoff notices and H-1B sponsorship, side by side",
-      "suggestedHeadline": null,
-      "sourceName": "ImmigrationClock",
-      "sourceUrl": null,
-      "eventId": null,
-      "category": "discovery",
-      "topicKey": "topic:layoffs",
-      "priority": 15008,
-      "readerValue": 50,
-      "factsHash": "32a3ee86ffdbde5e",
-      "whyItMatters": [],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/layoffs-vs-h1b",
-      "ogImage": "/og/page/layoffs-vs-h1b.png",
-      "freshness": {
-        "publishedAt": null,
-        "discoveredAt": "2026-09-03",
-        "expiresAt": "2027-09-03"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "verified",
-          "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/layoffs-vs-h1b"
-        }
-      ]
-    },
-    {
       "id": "discovery:weekly-pulse::data_discovery",
       "subjectId": "discovery:weekly-pulse",
       "contentType": "data_discovery",
@@ -887,7 +627,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:newsletter",
-      "priority": 15007,
+      "priority": 15008,
       "readerValue": 50,
       "factsHash": "e6303436550c85c1",
       "whyItMatters": [],
@@ -928,7 +668,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:explained",
-      "priority": 15006,
+      "priority": 15007,
       "readerValue": 50,
       "factsHash": "c08156681740f7f7",
       "whyItMatters": [],
@@ -969,7 +709,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "visa:h-1b",
-      "priority": 15005,
+      "priority": 15006,
       "readerValue": 50,
       "factsHash": "5c1283c010a04733",
       "whyItMatters": [],
@@ -1010,7 +750,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:deadlines",
-      "priority": 15004,
+      "priority": 15005,
       "readerValue": 50,
       "factsHash": "083c2db3a9bb6e57",
       "whyItMatters": [],
@@ -1051,7 +791,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:following",
-      "priority": 15003,
+      "priority": 15004,
       "readerValue": 50,
       "factsHash": "edf94cc1c7228c10",
       "whyItMatters": [],
@@ -1092,9 +832,9 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:policy-changes",
-      "priority": 15002,
+      "priority": 15003,
       "readerValue": 50,
-      "factsHash": "0c48e0ca61154ad8",
+      "factsHash": "060e904607dc8dbd",
       "whyItMatters": [],
       "suggestedPost": null,
       "shareUrl": "https://immigrationclock.com/what-changed",
@@ -1117,6 +857,47 @@
           "at": "2026-09-03T14:24:04.543Z",
           "status": "verified",
           "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/what-changed"
+        }
+      ]
+    },
+    {
+      "id": "discovery:layoffs-vs-h1b::data_discovery",
+      "subjectId": "discovery:layoffs-vs-h1b",
+      "contentType": "data_discovery",
+      "tier": "evergreen",
+      "status": "verified",
+      "headline": "Layoff notices and H-1B sponsorship, side by side",
+      "suggestedHeadline": null,
+      "sourceName": "ImmigrationClock",
+      "sourceUrl": null,
+      "eventId": null,
+      "category": "discovery",
+      "topicKey": "topic:layoffs",
+      "priority": 15001,
+      "readerValue": 50,
+      "factsHash": "32a3ee86ffdbde5e",
+      "whyItMatters": [],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/layoffs-vs-h1b",
+      "ogImage": "/og/page/layoffs-vs-h1b.png",
+      "freshness": {
+        "publishedAt": null,
+        "discoveredAt": "2026-09-03",
+        "expiresAt": "2027-09-03"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "verified",
+          "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/layoffs-vs-h1b"
         }
       ]
     },
@@ -4299,6 +4080,60 @@
       ]
     },
     {
+      "id": "event:eoir_precedents:30-in-dec-350::breaking_change",
+      "subjectId": "event:eoir_precedents:30-in-dec-350",
+      "contentType": "breaking_change",
+      "tier": "news",
+      "status": "superseded",
+      "headline": "Board of Immigration Appeals precedent: 30 I&N Dec. 350 (BIA 2026)",
+      "suggestedHeadline": null,
+      "sourceName": "Immigration appeals precedent decisions (BIA and Attorney General)",
+      "sourceUrl": "https://www.justice.gov/eoir/media/1477926/dl?inline",
+      "eventId": "eoir_precedents:30-in-dec-350",
+      "category": "development",
+      "topicKey": "source:eoir_precedents",
+      "priority": 75528.98888888888,
+      "readerValue": 56,
+      "factsHash": "a11417ca8d453093",
+      "whyItMatters": [
+        "A court decision binds according to the court that issued it, and it can be appealed. What it changes in practice depends on the order itself, which this record does not summarise.",
+        "ImmigrationClock is watching the docket for a stay or an appeal, and the agency's own notice of how it will comply."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1",
+      "ogImage": "/og/change/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1.png",
+      "freshness": {
+        "publishedAt": "2026-12-16",
+        "discoveredAt": "2026-12-16",
+        "expiresAt": "2026-12-19"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-16T22:04:12.629Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-16T22:04:12.629Z",
+          "status": "verified",
+          "reason": "reader value 56/100 clears the floor; share page https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "rejected",
+          "reason": "expired: no longer a candidate on 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "superseded",
+          "reason": "superseded by eoir_precedents:30-in-dec-353 (2026-12-18)"
+        }
+      ]
+    },
+    {
       "id": "event:eoir_precedents:30-in-dec-249::breaking_change",
       "subjectId": "event:eoir_precedents:30-in-dec-249",
       "contentType": "breaking_change",
@@ -4550,6 +4385,104 @@
           "at": "2026-12-16T22:04:12.629Z",
           "status": "superseded",
           "reason": "superseded by eoir_precedents:30-in-dec-350 (2026-12-16)"
+        }
+      ]
+    },
+    {
+      "id": "event:eoir_precedents:30-in-dec-350::what_changed",
+      "subjectId": "event:eoir_precedents:30-in-dec-350",
+      "contentType": "what_changed",
+      "tier": "news",
+      "status": "superseded",
+      "headline": "Board of Immigration Appeals precedent: 30 I&N Dec. 350 (BIA 2026)",
+      "suggestedHeadline": null,
+      "sourceName": "Immigration appeals precedent decisions (BIA and Attorney General)",
+      "sourceUrl": "https://www.justice.gov/eoir/media/1477926/dl?inline",
+      "eventId": "eoir_precedents:30-in-dec-350",
+      "category": "explainer",
+      "topicKey": "source:eoir_precedents",
+      "priority": 24828.983333333334,
+      "readerValue": 56,
+      "factsHash": "3b3fd310ea82c3cd",
+      "whyItMatters": [
+        "A court decision binds according to the court that issued it, and it can be appealed. What it changes in practice depends on the order itself, which this record does not summarise.",
+        "ImmigrationClock is watching the docket for a stay or an appeal, and the agency's own notice of how it will comply."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1",
+      "ogImage": "/og/change/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1.png",
+      "freshness": {
+        "publishedAt": "2026-12-16",
+        "discoveredAt": "2026-12-16",
+        "expiresAt": "2026-12-26"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-16T22:04:12.629Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-16T22:04:12.629Z",
+          "status": "verified",
+          "reason": "reader value 56/100 clears the floor; share page https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "superseded",
+          "reason": "superseded by eoir_precedents:30-in-dec-353 (2026-12-18)"
+        }
+      ]
+    },
+    {
+      "id": "event:eoir_precedents:30-in-dec-350::why_it_matters",
+      "subjectId": "event:eoir_precedents:30-in-dec-350",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "superseded",
+      "headline": "Board of Immigration Appeals precedent: 30 I&N Dec. 350 (BIA 2026)",
+      "suggestedHeadline": null,
+      "sourceName": "Immigration appeals precedent decisions (BIA and Attorney General)",
+      "sourceUrl": "https://www.justice.gov/eoir/media/1477926/dl?inline",
+      "eventId": "eoir_precedents:30-in-dec-350",
+      "category": "explainer",
+      "topicKey": "source:eoir_precedents",
+      "priority": 24828.983333333334,
+      "readerValue": 56,
+      "factsHash": "2641ad29d8021dd0",
+      "whyItMatters": [
+        "A court decision binds according to the court that issued it, and it can be appealed. What it changes in practice depends on the order itself, which this record does not summarise.",
+        "ImmigrationClock is watching the docket for a stay or an appeal, and the agency's own notice of how it will comply."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1",
+      "ogImage": "/og/change/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1.png",
+      "freshness": {
+        "publishedAt": "2026-12-16",
+        "discoveredAt": "2026-12-16",
+        "expiresAt": "2027-01-06"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-16T22:04:12.629Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-16T22:04:12.629Z",
+          "status": "verified",
+          "reason": "reader value 56/100 clears the floor; share page https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-350-bia-2026-jordi1"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "superseded",
+          "reason": "superseded by eoir_precedents:30-in-dec-353 (2026-12-18)"
         }
       ]
     },
@@ -5845,6 +5778,56 @@
       ]
     },
     {
+      "id": "event:federal_register:2026-25224::why_it_matters",
+      "subjectId": "event:federal_register:2026-25224",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "rejected",
+      "headline": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
+      "suggestedHeadline": null,
+      "sourceName": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+      "eventId": "federal_register:2026-25224",
+      "category": "actionable",
+      "topicKey": "country:el-salvador",
+      "priority": 55040.96111111111,
+      "readerValue": 56,
+      "factsHash": "e7dacff3fb301644",
+      "whyItMatters": [
+        "This is an agency announcement. It records what the agency said; the legal instrument, and the detail of how it applies, are published separately.",
+        "The record is linked to El Salvador, Guatemala, Colombia, Honduras. Whether it reaches any particular person depends on facts this account does not have.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/termination-of-family-reunification-parole-processes-for-colombians-mf7e54",
+      "ogImage": "/og/change/termination-of-family-reunification-parole-processes-for-colombians-mf7e54.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2027-01-05"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 56/100 clears the floor; share page https://immigrationclock.com/what-changed/termination-of-family-reunification-parole-processes-for-colombians-mf7e54"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "rejected",
+          "reason": "expired: no longer a candidate on 2026-12-19"
+        }
+      ]
+    },
+    {
       "id": "event:uscis_newsroom:deba385f-a4a0-4f24-b2bb-703b62380f06::why_it_matters",
       "subjectId": "event:uscis_newsroom:deba385f-a4a0-4f24-b2bb-703b62380f06",
       "contentType": "why_it_matters",
@@ -6040,6 +6023,55 @@
           "at": "2026-12-17T18:50:53.906Z",
           "status": "rejected",
           "reason": "expired: no longer a candidate on 2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "event:federal_register:2026-25257::why_it_matters",
+      "subjectId": "event:federal_register:2026-25257",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "rejected",
+      "headline": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+      "suggestedHeadline": null,
+      "sourceName": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+      "eventId": "federal_register:2026-25257",
+      "category": "actionable",
+      "topicKey": "visa:h-2b",
+      "priority": 54632.96111111111,
+      "readerValue": 48,
+      "factsHash": "314f4a19c2a02f74",
+      "whyItMatters": [
+        "The document states an effective date of December 10, 2026, which has passed. A later rule, court order or withdrawal can change whether it still applies.",
+        "The record is linked to H-2B temporary non-agricultural. Whether it reaches any particular person depends on facts this account does not have."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-n931q2",
+      "ogImage": "/og/change/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-n931q2.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2027-01-05"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 48/100 clears the floor; share page https://immigrationclock.com/what-changed/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-n931q2"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "rejected",
+          "reason": "expired: no longer a candidate on 2026-12-19"
         }
       ]
     },
@@ -6502,7 +6534,7 @@
       "eventId": null,
       "category": "data_insight",
       "topicKey": "topic:layoffs",
-      "priority": 30010,
+      "priority": 30011,
       "readerValue": 65,
       "factsHash": "9c936a107e834075",
       "whyItMatters": [],
@@ -6986,6 +7018,16 @@
           "at": "2026-12-18T18:39:51.985Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -7002,7 +7044,7 @@
       "eventId": null,
       "category": "data_insight",
       "topicKey": "visa:h-1b",
-      "priority": 30003,
+      "priority": 30004,
       "readerValue": 65,
       "factsHash": "11d78ec76986427b",
       "whyItMatters": [],
@@ -7452,6 +7494,16 @@
           "at": "2026-12-18T18:39:51.985Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -7468,7 +7520,7 @@
       "eventId": null,
       "category": "data_insight",
       "topicKey": "visa:h-1b",
-      "priority": 30001,
+      "priority": 30002,
       "readerValue": 65,
       "factsHash": "18b61ebf2981afed",
       "whyItMatters": [],
@@ -7928,6 +7980,16 @@
           "at": "2026-12-18T18:39:51.985Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -8078,6 +8140,55 @@
       ]
     },
     {
+      "id": "event:eoir_precedents:30-in-dec-305::why_it_matters",
+      "subjectId": "event:eoir_precedents:30-in-dec-305",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "rejected",
+      "headline": "Attorney General precedent: 30 I&N Dec. 305 (A.G. 2026)",
+      "suggestedHeadline": null,
+      "sourceName": "Immigration appeals precedent decisions (BIA and Attorney General)",
+      "sourceUrl": "https://www.justice.gov/eoir/media/1477176/dl?inline",
+      "eventId": "eoir_precedents:30-in-dec-305",
+      "category": "explainer",
+      "topicKey": "source:eoir_precedents",
+      "priority": 25768.96111111111,
+      "readerValue": 74,
+      "factsHash": "a12f813dd5c645bb",
+      "whyItMatters": [
+        "A court decision binds according to the court that issued it, and it can be appealed. What it changes in practice depends on the order itself, which this record does not summarise.",
+        "ImmigrationClock is watching the docket for a stay or an appeal, and the agency's own notice of how it will comply."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/attorney-general-precedent-30-i-n-dec-305-a-g-2026-ocby7v",
+      "ogImage": "/og/change/attorney-general-precedent-30-i-n-dec-305-a-g-2026-ocby7v.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2027-01-05"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 74/100 clears the floor; share page https://immigrationclock.com/what-changed/attorney-general-precedent-30-i-n-dec-305-a-g-2026-ocby7v"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "rejected",
+          "reason": "expired: no longer a candidate on 2026-12-19"
+        }
+      ]
+    },
+    {
       "id": "event:federal_register:2026-21024::what_changed",
       "subjectId": "event:federal_register:2026-21024",
       "contentType": "what_changed",
@@ -8172,6 +8283,56 @@
           "at": "2026-12-17T18:50:53.906Z",
           "status": "rejected",
           "reason": "expired: no longer a candidate on 2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "event:federal_register:2026-25225::why_it_matters",
+      "subjectId": "event:federal_register:2026-25225",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "rejected",
+      "headline": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "suggestedHeadline": null,
+      "sourceName": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "eventId": "federal_register:2026-25225",
+      "category": "explainer",
+      "topicKey": "visa:h-1b",
+      "priority": 25032.96111111111,
+      "readerValue": 60,
+      "factsHash": "ca1e523b3151527e",
+      "whyItMatters": [
+        "The rule is final but does not apply until February 9, 2027, 53 days from today. Until then the rules in force today stay in force.",
+        "The record is linked to H-1B specialty occupation, EB-2 second preference, EB-3 third preference. Whether it reaches any particular person depends on facts this account does not have.",
+        "ImmigrationClock is watching the February 9, 2027 effective date."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/improving-wage-protections-for-the-temporary-and-permanent-employment-mp6zu3",
+      "ogImage": "/og/change/improving-wage-protections-for-the-temporary-and-permanent-employment-mp6zu3.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2027-01-05"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/what-changed/improving-wage-protections-for-the-temporary-and-permanent-employment-mp6zu3"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "rejected",
+          "reason": "expired: no longer a candidate on 2026-12-19"
         }
       ]
     },
@@ -8918,6 +9079,55 @@
           "at": "2026-12-17T18:50:53.906Z",
           "status": "rejected",
           "reason": "expired: no longer a candidate on 2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "event:white_house_actions:presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry::why_it_matters",
+      "subjectId": "event:white_house_actions:presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "rejected",
+      "headline": "Presidential Memorandum: Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
+      "suggestedHeadline": null,
+      "sourceName": "White House presidential actions",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+      "eventId": "white_house_actions:presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry",
+      "category": "explainer",
+      "topicKey": "source:white_house_actions",
+      "priority": 23552.96111111111,
+      "readerValue": 30,
+      "factsHash": "b953e934ae1c8dfd",
+      "whyItMatters": [
+        "An executive action directs federal agencies. What it means in practice arrives separately, in the agency guidance and rulemaking that implement it.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/presidential-memorandum-presidential-permit-authorizing-the-general-ra870h",
+      "ogImage": "/og/change/presidential-memorandum-presidential-permit-authorizing-the-general-ra870h.png",
+      "freshness": {
+        "publishedAt": "2026-12-11",
+        "discoveredAt": "2026-12-15",
+        "expiresAt": "2027-01-05"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-15T15:17:18.367Z",
+          "status": "verified",
+          "reason": "reader value 30/100 clears the floor; share page https://immigrationclock.com/what-changed/presidential-memorandum-presidential-permit-authorizing-the-general-ra870h"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "rejected",
+          "reason": "expired: no longer a candidate on 2026-12-19"
         }
       ]
     }
