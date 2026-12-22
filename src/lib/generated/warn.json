@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:22:56.348Z",
+  "generatedAt": "2026-12-22T17:47:27.419Z",
   "coverageNote": "Real WARN notices aggregated from state feeds — structured open-data portals (TX, OR, CA) plus states parsed via biglocalnews/warn-scraper. Not every state has a WARN act or a public feed; this is a growing subset, not a national total.",
   "states": [
     {
