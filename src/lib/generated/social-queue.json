@@ -1,49 +1,183 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T18:10:16.450Z",
+  "updatedAt": "2026-12-23T19:47:52.412Z",
   "items": [
     {
-      "id": "event:eoir_precedents:30-in-dec-353::breaking_change",
-      "subjectId": "event:eoir_precedents:30-in-dec-353",
-      "contentType": "breaking_change",
-      "tier": "news",
+      "id": "event:federal_register:2026-23777::effective_date",
+      "subjectId": "event:federal_register:2026-23777",
+      "contentType": "effective_date",
+      "tier": "follow_up",
       "status": "verified",
-      "headline": "Board of Immigration Appeals precedent: 30 I&N Dec. 353 (BIA 2026)",
+      "headline": "Employee or Independent Contractor Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
       "suggestedHeadline": null,
-      "sourceName": "Immigration appeals precedent decisions (BIA and Attorney General)",
-      "sourceUrl": "https://www.justice.gov/eoir/media/1478466/dl?inline",
-      "eventId": "eoir_precedents:30-in-dec-353",
-      "category": "development",
-      "topicKey": "visa:daca",
-      "priority": 75128.98888888888,
-      "readerValue": 48,
-      "factsHash": "7ba2e9462300e517",
+      "sourceName": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical",
+      "eventId": "federal_register:2026-23777",
+      "category": "actionable",
+      "topicKey": "source:federal_register",
+      "priority": 55732.833333333336,
+      "readerValue": 70,
+      "factsHash": "72d50f6ff9efa04e",
       "whyItMatters": [
-        "A court decision binds according to the court that issued it, and it can be appealed. What it changes in practice depends on the order itself, which this record does not summarise.",
-        "The record is linked to Deferred Action for Childhood Arrivals. Whether it reaches any particular person depends on facts this account does not have.",
-        "ImmigrationClock is watching the docket for a stay or an appeal, and the agency's own notice of how it will comply."
+        "The rule is final but does not apply until January 22, 2027, 30 days from today. Until then the rules in force today stay in force.",
+        "A rescission removes the rule it names from January 22, 2027. It does not by itself change the statute the rule was issued under, or the agency's other authorities.",
+        "ImmigrationClock is watching the January 22, 2027 effective date."
       ],
       "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4",
-      "ogImage": "/og/change/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4.png",
+      "shareUrl": "https://immigrationclock.com/what-changed/employee-or-independent-contractor-status-under-the-fair-labor-gexfm5",
+      "ogImage": "/og/change/employee-or-independent-contractor-status-under-the-fair-labor-gexfm5.png",
       "freshness": {
-        "publishedAt": "2026-12-18",
-        "discoveredAt": "2026-12-19",
-        "expiresAt": "2026-12-22"
+        "publishedAt": "2026-11-23",
+        "discoveredAt": "2026-12-23",
+        "expiresAt": "2027-01-22"
       },
       "scheduledFor": null,
       "publishedAt": null,
       "externalUrl": null,
       "history": [
         {
-          "at": "2026-12-19T18:08:06.601Z",
+          "at": "2026-12-23T19:47:52.412Z",
           "status": "candidate",
           "reason": "produced by the selector from verified data"
         },
         {
-          "at": "2026-12-19T18:08:06.601Z",
+          "at": "2026-12-23T19:47:52.412Z",
           "status": "verified",
-          "reason": "reader value 48/100 clears the floor; share page https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4"
+          "reason": "reader value 70/100 clears the floor; share page https://immigrationclock.com/what-changed/employee-or-independent-contractor-status-under-the-fair-labor-gexfm5"
+        }
+      ]
+    },
+    {
+      "id": "event:uscis_newsroom:645d5891-6b60-450f-ad65-ff741f20df86::what_changed",
+      "subjectId": "event:uscis_newsroom:645d5891-6b60-450f-ad65-ff741f20df86",
+      "contentType": "what_changed",
+      "tier": "news",
+      "status": "verified",
+      "headline": "HSI, USCIS, Interagency Partners Conduct STEM OPT Compliance Operation in National Capital Region",
+      "suggestedHeadline": null,
+      "sourceName": "USCIS newsroom",
+      "sourceUrl": "https://www.uscis.gov/newsroom/news-releases/hsi-uscis-interagency-partners-conduct-stem-opt-compliance-operation-in-national-capital-region",
+      "eventId": "uscis_newsroom:645d5891-6b60-450f-ad65-ff741f20df86",
+      "category": "explainer",
+      "topicKey": "visa:f-1",
+      "priority": 25300.98888888889,
+      "readerValue": 52,
+      "factsHash": "3c3db54185981cef",
+      "whyItMatters": [
+        "This is an agency announcement. It records what the agency said; the legal instrument, and the detail of how it applies, are published separately.",
+        "The record is linked to F-1 academic student. Whether it reaches any particular person depends on facts this account does not have.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/hsi-uscis-interagency-partners-conduct-stem-opt-compliance-operation-in-pe1a6i",
+      "ogImage": "/og/change/hsi-uscis-interagency-partners-conduct-stem-opt-compliance-operation-in-pe1a6i.png",
+      "freshness": {
+        "publishedAt": "2026-12-21",
+        "discoveredAt": "2026-12-23",
+        "expiresAt": "2027-01-02"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-23T19:47:52.412Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-23T19:47:52.412Z",
+          "status": "verified",
+          "reason": "reader value 52/100 clears the floor; share page https://immigrationclock.com/what-changed/hsi-uscis-interagency-partners-conduct-stem-opt-compliance-operation-in-pe1a6i"
+        }
+      ]
+    },
+    {
+      "id": "event:uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9::why_it_matters",
+      "subjectId": "event:uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "USCIS Updates Naturalization Application to Collect Additional Vetting Information",
+      "suggestedHeadline": null,
+      "sourceName": "USCIS newsroom",
+      "sourceUrl": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
+      "eventId": "uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
+      "category": "explainer",
+      "topicKey": "source:uscis_newsroom",
+      "priority": 24708.966666666667,
+      "readerValue": 54,
+      "factsHash": "8ccecb9c3295162e",
+      "whyItMatters": [
+        "This updates material the agency had already published. It changes existing guidance rather than creating a new requirement on its own.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon",
+      "ogImage": "/og/change/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon.png",
+      "freshness": {
+        "publishedAt": "2026-12-17",
+        "discoveredAt": "2026-12-18",
+        "expiresAt": "2027-01-08"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:39:51.985Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-18T18:39:51.985Z",
+          "status": "verified",
+          "reason": "reader value 54/100 clears the floor; share page https://immigrationclock.com/what-changed/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon"
+        }
+      ]
+    },
+    {
+      "id": "event:uscis_newsroom:645d5891-6b60-450f-ad65-ff741f20df86::why_it_matters",
+      "subjectId": "event:uscis_newsroom:645d5891-6b60-450f-ad65-ff741f20df86",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "verified",
+      "headline": "HSI, USCIS, Interagency Partners Conduct STEM OPT Compliance Operation in National Capital Region",
+      "suggestedHeadline": null,
+      "sourceName": "USCIS newsroom",
+      "sourceUrl": "https://www.uscis.gov/newsroom/news-releases/hsi-uscis-interagency-partners-conduct-stem-opt-compliance-operation-in-national-capital-region",
+      "eventId": "uscis_newsroom:645d5891-6b60-450f-ad65-ff741f20df86",
+      "category": "explainer",
+      "topicKey": "visa:f-1",
+      "priority": 24600.98888888889,
+      "readerValue": 52,
+      "factsHash": "d6b265975f20ab49",
+      "whyItMatters": [
+        "This is an agency announcement. It records what the agency said; the legal instrument, and the detail of how it applies, are published separately.",
+        "The record is linked to F-1 academic student. Whether it reaches any particular person depends on facts this account does not have.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/hsi-uscis-interagency-partners-conduct-stem-opt-compliance-operation-in-pe1a6i",
+      "ogImage": "/og/change/hsi-uscis-interagency-partners-conduct-stem-opt-compliance-operation-in-pe1a6i.png",
+      "freshness": {
+        "publishedAt": "2026-12-21",
+        "discoveredAt": "2026-12-23",
+        "expiresAt": "2027-01-13"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-23T19:47:52.412Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-23T19:47:52.412Z",
+          "status": "verified",
+          "reason": "reader value 52/100 clears the floor; share page https://immigrationclock.com/what-changed/hsi-uscis-interagency-partners-conduct-stem-opt-compliance-operation-in-pe1a6i"
         }
       ]
     },
@@ -60,7 +194,7 @@
       "eventId": "eoir_precedents:30-in-dec-353",
       "category": "explainer",
       "topicKey": "visa:daca",
-      "priority": 25128.98888888889,
+      "priority": 24428.972222222223,
       "readerValue": 48,
       "factsHash": "0259ef7aef2e2de2",
       "whyItMatters": [
@@ -93,94 +227,6 @@
       ]
     },
     {
-      "id": "event:uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9::what_changed",
-      "subjectId": "event:uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
-      "contentType": "what_changed",
-      "tier": "news",
-      "status": "verified",
-      "headline": "USCIS Updates Naturalization Application to Collect Additional Vetting Information",
-      "suggestedHeadline": null,
-      "sourceName": "USCIS newsroom",
-      "sourceUrl": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
-      "eventId": "uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
-      "category": "explainer",
-      "topicKey": "source:uscis_newsroom",
-      "priority": 24708.983333333334,
-      "readerValue": 54,
-      "factsHash": "4ce21a9fd2f79ffd",
-      "whyItMatters": [
-        "This updates material the agency had already published. It changes existing guidance rather than creating a new requirement on its own.",
-        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon",
-      "ogImage": "/og/change/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon.png",
-      "freshness": {
-        "publishedAt": "2026-12-17",
-        "discoveredAt": "2026-12-18",
-        "expiresAt": "2026-12-28"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-12-18T18:39:51.985Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-12-18T18:39:51.985Z",
-          "status": "verified",
-          "reason": "reader value 54/100 clears the floor; share page https://immigrationclock.com/what-changed/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon"
-        }
-      ]
-    },
-    {
-      "id": "event:uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9::why_it_matters",
-      "subjectId": "event:uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
-      "contentType": "why_it_matters",
-      "tier": "follow_up",
-      "status": "verified",
-      "headline": "USCIS Updates Naturalization Application to Collect Additional Vetting Information",
-      "suggestedHeadline": null,
-      "sourceName": "USCIS newsroom",
-      "sourceUrl": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
-      "eventId": "uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
-      "category": "explainer",
-      "topicKey": "source:uscis_newsroom",
-      "priority": 24708.983333333334,
-      "readerValue": 54,
-      "factsHash": "8ccecb9c3295162e",
-      "whyItMatters": [
-        "This updates material the agency had already published. It changes existing guidance rather than creating a new requirement on its own.",
-        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon",
-      "ogImage": "/og/change/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon.png",
-      "freshness": {
-        "publishedAt": "2026-12-17",
-        "discoveredAt": "2026-12-18",
-        "expiresAt": "2027-01-08"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-12-18T18:39:51.985Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-12-18T18:39:51.985Z",
-          "status": "verified",
-          "reason": "reader value 54/100 clears the floor; share page https://immigrationclock.com/what-changed/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon"
-        }
-      ]
-    },
-    {
       "id": "event:eoir_precedents:30-in-dec-353::why_it_matters",
       "subjectId": "event:eoir_precedents:30-in-dec-353",
       "contentType": "why_it_matters",
@@ -193,7 +239,7 @@
       "eventId": "eoir_precedents:30-in-dec-353",
       "category": "explainer",
       "topicKey": "visa:daca",
-      "priority": 24428.98888888889,
+      "priority": 24428.972222222223,
       "readerValue": 48,
       "factsHash": "9bccffa4cdbfef18",
       "whyItMatters": [
@@ -238,7 +284,7 @@
       "eventId": "uscis_policy_manual:20261218-unlawfulpresence",
       "category": "explainer",
       "topicKey": "source:uscis_policy_manual",
-      "priority": 24308.98888888889,
+      "priority": 23608.972222222223,
       "readerValue": 30,
       "factsHash": "f7496457ecb0e263",
       "whyItMatters": [
@@ -282,7 +328,7 @@
       "eventId": "uscis_policy_manual:20261218-unlawfulpresence",
       "category": "explainer",
       "topicKey": "source:uscis_policy_manual",
-      "priority": 23608.98888888889,
+      "priority": 23608.972222222223,
       "readerValue": 30,
       "factsHash": "2b4db273a7207cb3",
       "whyItMatters": [
@@ -326,7 +372,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:rulemaking",
-      "priority": 22001,
+      "priority": 22004,
       "readerValue": 60,
       "factsHash": "2cd0a8bc078a3682",
       "whyItMatters": [
@@ -357,49 +403,6 @@
       ]
     },
     {
-      "id": "explainer:uscis-filing-deadline-weekend-holiday::explainer",
-      "subjectId": "explainer:uscis-filing-deadline-weekend-holiday",
-      "contentType": "explainer",
-      "tier": "evergreen",
-      "status": "verified",
-      "headline": "When a USCIS filing deadline falls on a weekend or holiday",
-      "suggestedHeadline": null,
-      "sourceName": "USCIS Policy Manual, Volume 1, Part B, Chapter 6: Submitting Requests; USCIS Policy Manual: Updates; 8 CFR 1.2: Definitions",
-      "sourceUrl": "https://www.uscis.gov/policy-manual/volume-1-part-b-chapter-6",
-      "eventId": null,
-      "category": "explainer",
-      "topicKey": "explainer:agency-process",
-      "priority": 20013,
-      "readerValue": 60,
-      "factsHash": "0b3555e011ff02f3",
-      "whyItMatters": [
-        "Under this guidance, a paper filing and an online filing with the same deadline can end on different days. When the last day lands on a weekend, the next business day applies to paper only."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/explained/uscis-filing-deadline-weekend-holiday",
-      "ogImage": "/og/explainer/uscis-filing-deadline-weekend-holiday.png",
-      "freshness": {
-        "publishedAt": null,
-        "discoveredAt": "2026-11-01",
-        "expiresAt": "2027-11-01"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-11-01T18:45:49.769Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-11-01T18:45:49.769Z",
-          "status": "verified",
-          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/explained/uscis-filing-deadline-weekend-holiday"
-        }
-      ]
-    },
-    {
       "id": "explainer:h1b-cap-and-registration::explainer",
       "subjectId": "explainer:h1b-cap-and-registration",
       "contentType": "explainer",
@@ -412,7 +415,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:work-visas",
-      "priority": 20011,
+      "priority": 20014,
       "readerValue": 60,
       "factsHash": "2155126758739879",
       "whyItMatters": [
@@ -455,7 +458,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:green-cards",
-      "priority": 20009,
+      "priority": 20012,
       "readerValue": 60,
       "factsHash": "a6606cb551a6ca9a",
       "whyItMatters": [
@@ -498,7 +501,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:enforcement-data",
-      "priority": 20007,
+      "priority": 20010,
       "readerValue": 60,
       "factsHash": "d6d04dbcbd05227b",
       "whyItMatters": [
@@ -541,7 +544,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:citizenship",
-      "priority": 20004,
+      "priority": 20007,
       "readerValue": 60,
       "factsHash": "403b424e8e089a09",
       "whyItMatters": [
@@ -584,7 +587,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:how-we-work",
-      "priority": 20003,
+      "priority": 20006,
       "readerValue": 60,
       "factsHash": "cea4874987d83c4f",
       "whyItMatters": [
@@ -615,125 +618,45 @@
       ]
     },
     {
-      "id": "discovery:explainers::data_discovery",
-      "subjectId": "discovery:explainers",
-      "contentType": "data_discovery",
+      "id": "explainer:uscis-filing-deadline-weekend-holiday::explainer",
+      "subjectId": "explainer:uscis-filing-deadline-weekend-holiday",
+      "contentType": "explainer",
       "tier": "evergreen",
       "status": "verified",
-      "headline": "ImmigrationClock explains",
+      "headline": "When a USCIS filing deadline falls on a weekend or holiday",
       "suggestedHeadline": null,
-      "sourceName": "ImmigrationClock",
-      "sourceUrl": null,
+      "sourceName": "USCIS Policy Manual, Volume 1, Part B, Chapter 6: Submitting Requests; USCIS Policy Manual: Updates; 8 CFR 1.2: Definitions",
+      "sourceUrl": "https://www.uscis.gov/policy-manual/volume-1-part-b-chapter-6",
       "eventId": null,
-      "category": "discovery",
-      "topicKey": "topic:explained",
-      "priority": 15008,
-      "readerValue": 50,
-      "factsHash": "c08156681740f7f7",
-      "whyItMatters": [],
+      "category": "explainer",
+      "topicKey": "explainer:agency-process",
+      "priority": 20001,
+      "readerValue": 60,
+      "factsHash": "0b3555e011ff02f3",
+      "whyItMatters": [
+        "Under this guidance, a paper filing and an online filing with the same deadline can end on different days. When the last day lands on a weekend, the next business day applies to paper only."
+      ],
       "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/explained",
-      "ogImage": "/og/page/explained.png",
+      "shareUrl": "https://immigrationclock.com/explained/uscis-filing-deadline-weekend-holiday",
+      "ogImage": "/og/explainer/uscis-filing-deadline-weekend-holiday.png",
       "freshness": {
         "publishedAt": null,
-        "discoveredAt": "2026-09-03",
-        "expiresAt": "2027-09-03"
+        "discoveredAt": "2026-11-01",
+        "expiresAt": "2027-11-01"
       },
       "scheduledFor": null,
       "publishedAt": null,
       "externalUrl": null,
       "history": [
         {
-          "at": "2026-09-03T14:24:04.543Z",
+          "at": "2026-11-01T18:45:49.769Z",
           "status": "candidate",
           "reason": "produced by the selector from verified data"
         },
         {
-          "at": "2026-09-03T14:24:04.543Z",
+          "at": "2026-11-01T18:45:49.769Z",
           "status": "verified",
-          "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/explained"
-        }
-      ]
-    },
-    {
-      "id": "discovery:employer-directory::data_discovery",
-      "subjectId": "discovery:employer-directory",
-      "contentType": "data_discovery",
-      "tier": "evergreen",
-      "status": "verified",
-      "headline": "The H-1B employer directory",
-      "suggestedHeadline": null,
-      "sourceName": "ImmigrationClock",
-      "sourceUrl": null,
-      "eventId": null,
-      "category": "discovery",
-      "topicKey": "visa:h-1b",
-      "priority": 15007,
-      "readerValue": 50,
-      "factsHash": "5c1283c010a04733",
-      "whyItMatters": [],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/h1b/employers",
-      "ogImage": "/og/page/h1b-employers.png",
-      "freshness": {
-        "publishedAt": null,
-        "discoveredAt": "2026-09-03",
-        "expiresAt": "2027-09-03"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "verified",
-          "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/h1b/employers"
-        }
-      ]
-    },
-    {
-      "id": "discovery:key-dates::data_discovery",
-      "subjectId": "discovery:key-dates",
-      "contentType": "data_discovery",
-      "tier": "evergreen",
-      "status": "verified",
-      "headline": "Key dates, counted down",
-      "suggestedHeadline": null,
-      "sourceName": "ImmigrationClock",
-      "sourceUrl": null,
-      "eventId": null,
-      "category": "discovery",
-      "topicKey": "topic:deadlines",
-      "priority": 15006,
-      "readerValue": 50,
-      "factsHash": "083c2db3a9bb6e57",
-      "whyItMatters": [],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/key-dates",
-      "ogImage": "/og/page/key-dates.png",
-      "freshness": {
-        "publishedAt": null,
-        "discoveredAt": "2026-09-03",
-        "expiresAt": "2027-09-03"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "verified",
-          "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/key-dates"
+          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/explained/uscis-filing-deadline-weekend-holiday"
         }
       ]
     },
@@ -750,7 +673,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:following",
-      "priority": 15005,
+      "priority": 15008,
       "readerValue": 50,
       "factsHash": "edf94cc1c7228c10",
       "whyItMatters": [],
@@ -791,9 +714,9 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:policy-changes",
-      "priority": 15004,
+      "priority": 15007,
       "readerValue": 50,
-      "factsHash": "060e904607dc8dbd",
+      "factsHash": "311830cbaceacc30",
       "whyItMatters": [],
       "suggestedPost": null,
       "shareUrl": "https://immigrationclock.com/what-changed",
@@ -832,7 +755,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:layoffs",
-      "priority": 15002,
+      "priority": 15005,
       "readerValue": 50,
       "factsHash": "32a3ee86ffdbde5e",
       "whyItMatters": [],
@@ -873,7 +796,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:newsletter",
-      "priority": 15001,
+      "priority": 15004,
       "readerValue": 50,
       "factsHash": "e6303436550c85c1",
       "whyItMatters": [],
@@ -898,6 +821,129 @@
           "at": "2026-09-03T14:24:04.543Z",
           "status": "verified",
           "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/pulse"
+        }
+      ]
+    },
+    {
+      "id": "discovery:explainers::data_discovery",
+      "subjectId": "discovery:explainers",
+      "contentType": "data_discovery",
+      "tier": "evergreen",
+      "status": "verified",
+      "headline": "ImmigrationClock explains",
+      "suggestedHeadline": null,
+      "sourceName": "ImmigrationClock",
+      "sourceUrl": null,
+      "eventId": null,
+      "category": "discovery",
+      "topicKey": "topic:explained",
+      "priority": 15003,
+      "readerValue": 50,
+      "factsHash": "c08156681740f7f7",
+      "whyItMatters": [],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/explained",
+      "ogImage": "/og/page/explained.png",
+      "freshness": {
+        "publishedAt": null,
+        "discoveredAt": "2026-09-03",
+        "expiresAt": "2027-09-03"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "verified",
+          "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/explained"
+        }
+      ]
+    },
+    {
+      "id": "discovery:employer-directory::data_discovery",
+      "subjectId": "discovery:employer-directory",
+      "contentType": "data_discovery",
+      "tier": "evergreen",
+      "status": "verified",
+      "headline": "The H-1B employer directory",
+      "suggestedHeadline": null,
+      "sourceName": "ImmigrationClock",
+      "sourceUrl": null,
+      "eventId": null,
+      "category": "discovery",
+      "topicKey": "visa:h-1b",
+      "priority": 15002,
+      "readerValue": 50,
+      "factsHash": "5c1283c010a04733",
+      "whyItMatters": [],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/h1b/employers",
+      "ogImage": "/og/page/h1b-employers.png",
+      "freshness": {
+        "publishedAt": null,
+        "discoveredAt": "2026-09-03",
+        "expiresAt": "2027-09-03"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "verified",
+          "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/h1b/employers"
+        }
+      ]
+    },
+    {
+      "id": "discovery:key-dates::data_discovery",
+      "subjectId": "discovery:key-dates",
+      "contentType": "data_discovery",
+      "tier": "evergreen",
+      "status": "verified",
+      "headline": "Key dates, counted down",
+      "suggestedHeadline": null,
+      "sourceName": "ImmigrationClock",
+      "sourceUrl": null,
+      "eventId": null,
+      "category": "discovery",
+      "topicKey": "topic:deadlines",
+      "priority": 15001,
+      "readerValue": 50,
+      "factsHash": "083c2db3a9bb6e57",
+      "whyItMatters": [],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/key-dates",
+      "ogImage": "/og/page/key-dates.png",
+      "freshness": {
+        "publishedAt": null,
+        "discoveredAt": "2026-09-03",
+        "expiresAt": "2027-09-03"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "verified",
+          "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/key-dates"
         }
       ]
     },
@@ -4884,6 +4930,56 @@
       ]
     },
     {
+      "id": "event:eoir_precedents:30-in-dec-353::breaking_change",
+      "subjectId": "event:eoir_precedents:30-in-dec-353",
+      "contentType": "breaking_change",
+      "tier": "news",
+      "status": "rejected",
+      "headline": "Board of Immigration Appeals precedent: 30 I&N Dec. 353 (BIA 2026)",
+      "suggestedHeadline": null,
+      "sourceName": "Immigration appeals precedent decisions (BIA and Attorney General)",
+      "sourceUrl": "https://www.justice.gov/eoir/media/1478466/dl?inline",
+      "eventId": "eoir_precedents:30-in-dec-353",
+      "category": "development",
+      "topicKey": "visa:daca",
+      "priority": 75128.98888888888,
+      "readerValue": 48,
+      "factsHash": "7ba2e9462300e517",
+      "whyItMatters": [
+        "A court decision binds according to the court that issued it, and it can be appealed. What it changes in practice depends on the order itself, which this record does not summarise.",
+        "The record is linked to Deferred Action for Childhood Arrivals. Whether it reaches any particular person depends on facts this account does not have.",
+        "ImmigrationClock is watching the docket for a stay or an appeal, and the agency's own notice of how it will comply."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4",
+      "ogImage": "/og/change/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4.png",
+      "freshness": {
+        "publishedAt": "2026-12-18",
+        "discoveredAt": "2026-12-19",
+        "expiresAt": "2026-12-22"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-19T18:08:06.601Z",
+          "status": "verified",
+          "reason": "reader value 48/100 clears the floor; share page https://immigrationclock.com/what-changed/board-of-immigration-appeals-precedent-30-i-n-dec-353-bia-2026-iuskf4"
+        },
+        {
+          "at": "2026-12-23T19:47:52.412Z",
+          "status": "rejected",
+          "reason": "expired: no longer a candidate on 2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "event:federal_register:2026-16290::effective_date",
       "subjectId": "event:federal_register:2026-16290",
       "contentType": "effective_date",
@@ -6534,7 +6630,7 @@
       "eventId": null,
       "category": "data_insight",
       "topicKey": "visa:h-1b",
-      "priority": 30005,
+      "priority": 30008,
       "readerValue": 65,
       "factsHash": "11d78ec76986427b",
       "whyItMatters": [],
@@ -7024,6 +7120,16 @@
           "at": "2026-12-20T18:10:16.450Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-23T19:47:52.412Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-23T19:47:52.412Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -7040,7 +7146,7 @@
       "eventId": null,
       "category": "data_insight",
       "topicKey": "visa:h-1b",
-      "priority": 30003,
+      "priority": 30006,
       "readerValue": 65,
       "factsHash": "18b61ebf2981afed",
       "whyItMatters": [],
@@ -7540,6 +7646,16 @@
           "at": "2026-12-20T18:10:16.450Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-23T19:47:52.412Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-23T19:47:52.412Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -7556,9 +7672,9 @@
       "eventId": null,
       "category": "data_insight",
       "topicKey": "topic:layoffs",
-      "priority": 30001,
+      "priority": 30004,
       "readerValue": 65,
-      "factsHash": "9c936a107e834075",
+      "factsHash": "95ac5247df890ff8",
       "whyItMatters": [],
       "suggestedPost": {
         "x": "2,358 WARN notices from Texas — the most of any state in our feed.\n\nSource: State WARN Act notices (state open-data portals), Jan 12, 2004 to Sep 9, 2026. States publish over different periods; counts reflect reporting as well as layoffs.\n\nhttps://immigrationclock.com/insights/warn-by-state?utm_source=x&utm_medium=social&utm_campaign=data_signal&utm_content=signal%3Awarn-by-state",
@@ -8080,6 +8196,16 @@
           "at": "2026-12-20T18:10:16.450Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-23T19:47:52.412Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-23T19:47:52.412Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -8472,6 +8598,55 @@
           "at": "2026-09-12T16:13:48.006Z",
           "status": "rejected",
           "reason": "expired: no longer a candidate on 2026-09-12"
+        }
+      ]
+    },
+    {
+      "id": "event:uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9::what_changed",
+      "subjectId": "event:uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
+      "contentType": "what_changed",
+      "tier": "news",
+      "status": "rejected",
+      "headline": "USCIS Updates Naturalization Application to Collect Additional Vetting Information",
+      "suggestedHeadline": null,
+      "sourceName": "USCIS newsroom",
+      "sourceUrl": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
+      "eventId": "uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
+      "category": "explainer",
+      "topicKey": "source:uscis_newsroom",
+      "priority": 24708.983333333334,
+      "readerValue": 54,
+      "factsHash": "4ce21a9fd2f79ffd",
+      "whyItMatters": [
+        "This updates material the agency had already published. It changes existing guidance rather than creating a new requirement on its own.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon",
+      "ogImage": "/og/change/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon.png",
+      "freshness": {
+        "publishedAt": "2026-12-17",
+        "discoveredAt": "2026-12-18",
+        "expiresAt": "2026-12-28"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:39:51.985Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-18T18:39:51.985Z",
+          "status": "verified",
+          "reason": "reader value 54/100 clears the floor; share page https://immigrationclock.com/what-changed/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon"
+        },
+        {
+          "at": "2026-12-23T19:47:52.412Z",
+          "status": "rejected",
+          "reason": "expired: no longer a candidate on 2026-12-23"
         }
       ]
     },
