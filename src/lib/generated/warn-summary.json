@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:47:27.419Z",
+  "generatedAt": "2026-12-23T17:41:11.912Z",
   "coverageNote": "Real WARN notices aggregated from state feeds — structured open-data portals (TX, OR, CA) plus states parsed via biglocalnews/warn-scraper. Not every state has a WARN act or a public feed; this is a growing subset, not a national total.",
   "sourceName": "State WARN Act notices (state open-data portals)",
   "sourceUrl": "https://www.dol.gov/agencies/eta/layoffs/warn",
@@ -51,25 +51,43 @@
       "latestNotice": "2026-12-15",
       "withNoticeDate": 1139,
       "withEffectiveOnly": 0
+    },
+    {
+      "code": "CA",
+      "agency": "California Employment Development Department",
+      "pageUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/",
+      "datasetUrl": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
+      "dateBasis": "notice",
+      "noticeCount": 667,
+      "employeesTotal": 36370,
+      "latestNotice": "2026-12-18",
+      "withNoticeDate": 667,
+      "withEffectiveOnly": 0
     }
   ],
-  "stateCount": 4,
+  "stateCount": 5,
   "stateCodes": [
+    "CA",
     "NJ",
     "TX",
     "VA",
     "WA"
   ],
-  "noticeCount": 7445,
-  "employeesTotal": 985844,
-  "employerCount": 5804,
-  "minNoticeDate": "2004-01-12",
+  "noticeCount": 8112,
+  "employeesTotal": 1022214,
+  "employerCount": 6340,
+  "minNoticeDate": "2001-12-14",
   "maxNoticeDate": "2026-12-18",
   "yearBasisNote": "Yearly totals date each notice by the state-published notice/received date where available, and fall back to the layoff effective date for states that publish only that (e.g. New Jersey). Notices with neither date are excluded from yearly totals but included in the overall counts.",
-  "datedByNoticeDate": 5109,
+  "datedByNoticeDate": 5776,
   "datedByEffectiveDate": 2325,
   "noticesWithoutDate": 11,
   "byYear": [
+    {
+      "year": 2001,
+      "employees": 25,
+      "notices": 2
+    },
     {
       "year": 2004,
       "employees": 17191,
@@ -167,8 +185,8 @@
     },
     {
       "year": 2023,
-      "employees": 61648,
-      "notices": 452
+      "employees": 61699,
+      "notices": 456
     },
     {
       "year": 2024,
@@ -182,8 +200,8 @@
     },
     {
       "year": 2026,
-      "employees": 76066,
-      "notices": 482
+      "employees": 112360,
+      "notices": 1143
     },
     {
       "year": 2027,
@@ -319,38 +337,38 @@
     },
     {
       "month": "2026-06",
-      "employees": 3496,
-      "notices": 32
+      "employees": 3687,
+      "notices": 36
     },
     {
       "month": "2026-07",
-      "employees": 4194,
-      "notices": 35
+      "employees": 8863,
+      "notices": 118
     },
     {
       "month": "2026-08",
-      "employees": 5543,
-      "notices": 49
+      "employees": 10711,
+      "notices": 179
     },
     {
       "month": "2026-09",
-      "employees": 18301,
-      "notices": 62
+      "employees": 24840,
+      "notices": 184
     },
     {
       "month": "2026-10",
-      "employees": 4630,
-      "notices": 40
+      "employees": 15277,
+      "notices": 142
     },
     {
       "month": "2026-11",
-      "employees": 3374,
-      "notices": 25
+      "employees": 10532,
+      "notices": 212
     },
     {
       "month": "2026-12",
-      "employees": 3375,
-      "notices": 30
+      "employees": 5297,
+      "notices": 63
     },
     {
       "month": "2027-01",
@@ -494,6 +512,23 @@
         "year": 2027,
         "employees": 2664,
         "notices": 19
+      }
+    ],
+    "CA": [
+      {
+        "year": 2001,
+        "employees": 25,
+        "notices": 2
+      },
+      {
+        "year": 2023,
+        "employees": 51,
+        "notices": 4
+      },
+      {
+        "year": 2026,
+        "employees": 36294,
+        "notices": 661
       }
     ],
     "WA": [
