@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T17:30:32.445Z",
-  "startedAt": "2026-12-24T17:30:30.465Z",
-  "finishedAt": "2026-12-24T17:30:32.445Z",
+  "generatedAt": "2026-12-24T19:43:55.942Z",
+  "startedAt": "2026-12-24T19:43:54.011Z",
+  "finishedAt": "2026-12-24T19:43:55.942Z",
   "ok": true,
   "errors": [],
   "note": "generatedAt is when this pipeline last ran. It is NOT a claim that the underlying datasets are real-time.",
@@ -10,7 +10,7 @@
     "value": 4,
     "period": "November 2026",
     "sourceUpdatedAt": "2026-11-01",
-    "fetchedAt": "2026-12-24T17:30:30.672Z",
+    "fetchedAt": "2026-12-24T19:43:54.242Z",
     "sourceName": "U.S. Bureau of Labor Statistics",
     "sourceUrl": "https://www.bls.gov/cps/",
     "note": "Seasonally adjusted national unemployment rate (LNS14000000)."
@@ -28,7 +28,7 @@
       "2026": 382490
     },
     "datasetUrl": "https://www.cbp.gov/sites/default/files/2026-12/nationwide-encounters-fy24-fy27-nov-aor.csv",
-    "fetchedAt": "2026-12-24T17:30:30.956Z",
+    "fetchedAt": "2026-12-24T19:43:54.592Z",
     "sourceName": "CBP Nationwide Encounters",
     "sourceUrl": "https://www.cbp.gov/newsroom/stats/nationwide-encounters",
     "sourceUpdatedAt": "2026-12-24",
@@ -159,7 +159,7 @@
         "count": 2
       }
     ],
-    "fetchedAt": "2026-12-24T17:30:32.189Z",
+    "fetchedAt": "2026-12-24T19:43:55.661Z",
     "sourceName": "Texas WARN Notices (Texas Workforce Commission)",
     "sourceUrl": "https://data.texas.gov/d/8w53-c4f6",
     "datasetUrl": "https://data.texas.gov/resource/8w53-c4f6.json",
@@ -238,7 +238,7 @@
       }
     ],
     "datasetUrl": "https://www.justice.gov/eoir/media/1344791/dl?inline",
-    "fetchedAt": "2026-12-24T17:30:32.445Z",
+    "fetchedAt": "2026-12-24T19:43:55.942Z",
     "sourceName": "EOIR Adjudication Statistics",
     "sourceUrl": "https://www.justice.gov/eoir/workload-and-adjudication-statistics",
     "sourceUpdatedAt": "2026-10-28",
@@ -252,7 +252,7 @@
       "feed": "BLS Public Data API",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-24T17:30:30.672Z",
+      "lastFetchedAt": "2026-12-24T19:43:54.242Z",
       "lastError": null
     },
     {
@@ -262,7 +262,7 @@
       "feed": "CBP Nationwide Encounters (CSV)",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-24T17:30:30.956Z",
+      "lastFetchedAt": "2026-12-24T19:43:54.592Z",
       "lastError": null
     },
     {
@@ -312,7 +312,7 @@
       "feed": "Texas via data.texas.gov (Socrata), TX only; other states curated",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-24T17:30:32.189Z",
+      "lastFetchedAt": "2026-12-24T19:43:55.661Z",
       "lastError": null
     },
     {
@@ -322,7 +322,7 @@
       "feed": "EOIR adjudication statistics (PDF table)",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-24T17:30:32.445Z",
+      "lastFetchedAt": "2026-12-24T19:43:55.942Z",
       "lastError": null
     }
   ]
