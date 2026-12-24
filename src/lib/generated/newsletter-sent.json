@@ -105,6 +105,13 @@
       "audienceId": "84934be1-58ef-41f1-8680-3cd665df4d32",
       "broadcastId": "6239f602-ec9a-4444-b9d7-7f5df4e753f2",
       "sentAt": "2026-12-17T18:46:31.237Z"
+    },
+    {
+      "issueId": "weekly-en-2026-12-24",
+      "locale": "en",
+      "audienceId": "84934be1-58ef-41f1-8680-3cd665df4d32",
+      "broadcastId": "aaade124-0634-4143-94ee-cdc884300243",
+      "sentAt": "2026-12-24T19:44:54.600Z"
     }
   ]
 }
