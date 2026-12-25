@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:43:58.557Z",
+  "generatedAt": "2026-12-25T16:10:38.012Z",
   "coverageNote": "Real WARN notices aggregated from state feeds — structured open-data portals (TX, OR, CA) plus states parsed via biglocalnews/warn-scraper. Not every state has a WARN act or a public feed; this is a growing subset, not a national total.",
   "states": [
     {
@@ -44,17 +44,17 @@
       "pageUrl": "https://www.vec.virginia.gov/warn-notices",
       "datasetUrl": "https://www.vec.virginia.gov/warn-notices",
       "dateBasis": "notice",
-      "noticeCount": 1139,
-      "employeesTotal": 132963,
+      "noticeCount": 1140,
+      "employeesTotal": 133022,
       "latestNotice": "2026-12-15",
-      "withNoticeDate": 1139,
+      "withNoticeDate": 1140,
       "withEffectiveOnly": 0
     }
   ],
   "stateCount": 4,
-  "noticeCount": 7445,
-  "employeesTotal": 985844,
-  "employerCount": 5804,
+  "noticeCount": 7446,
+  "employeesTotal": 985903,
+  "employerCount": 5805,
   "minNoticeDate": "2004-01-12",
   "maxNoticeDate": "2026-12-18",
   "byEmployer": [
@@ -41408,6 +41408,17 @@
       "latestNotice": "2004-01-12"
     },
     {
+      "normalized": "WILLIAMBURG RESORTS",
+      "name": "Williamburg Resorts Inc.",
+      "slug": "williamburg-resorts-inc",
+      "notices": 1,
+      "employees": 59,
+      "states": [
+        "VA"
+      ],
+      "latestNotice": "2026-12-14"
+    },
+    {
       "normalized": "BIOTOUCH",
       "name": "BioTouch Company",
       "slug": "biotouch-company",
@@ -64519,6 +64530,18 @@
       "employees": 115,
       "layoffType": null,
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "Williamburg Resorts Inc.",
+      "normalized": "WILLIAMBURG RESORTS",
+      "city": "Williamsburg VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-12-14",
+      "effectiveDate": null,
+      "employees": 59,
+      "layoffType": "Layoff",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
       "employer": "Barrette Outdoor Living",

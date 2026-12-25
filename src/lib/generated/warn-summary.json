@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:43:58.557Z",
+  "generatedAt": "2026-12-25T16:10:38.012Z",
   "coverageNote": "Real WARN notices aggregated from state feeds — structured open-data portals (TX, OR, CA) plus states parsed via biglocalnews/warn-scraper. Not every state has a WARN act or a public feed; this is a growing subset, not a national total.",
   "sourceName": "State WARN Act notices (state open-data portals)",
   "sourceUrl": "https://www.dol.gov/agencies/eta/layoffs/warn",
@@ -46,10 +46,10 @@
       "pageUrl": "https://www.vec.virginia.gov/warn-notices",
       "datasetUrl": "https://www.vec.virginia.gov/warn-notices",
       "dateBasis": "notice",
-      "noticeCount": 1139,
-      "employeesTotal": 132963,
+      "noticeCount": 1140,
+      "employeesTotal": 133022,
       "latestNotice": "2026-12-15",
-      "withNoticeDate": 1139,
+      "withNoticeDate": 1140,
       "withEffectiveOnly": 0
     }
   ],
@@ -60,13 +60,13 @@
     "VA",
     "WA"
   ],
-  "noticeCount": 7445,
-  "employeesTotal": 985844,
-  "employerCount": 5804,
+  "noticeCount": 7446,
+  "employeesTotal": 985903,
+  "employerCount": 5805,
   "minNoticeDate": "2004-01-12",
   "maxNoticeDate": "2026-12-18",
   "yearBasisNote": "Yearly totals date each notice by the state-published notice/received date where available, and fall back to the layoff effective date for states that publish only that (e.g. New Jersey). Notices with neither date are excluded from yearly totals but included in the overall counts.",
-  "datedByNoticeDate": 5109,
+  "datedByNoticeDate": 5110,
   "datedByEffectiveDate": 2325,
   "noticesWithoutDate": 11,
   "byYear": [
@@ -182,8 +182,8 @@
     },
     {
       "year": 2026,
-      "employees": 76066,
-      "notices": 482
+      "employees": 76125,
+      "notices": 483
     },
     {
       "year": 2027,
@@ -349,8 +349,8 @@
     },
     {
       "month": "2026-12",
-      "employees": 3375,
-      "notices": 30
+      "employees": 3434,
+      "notices": 31
     },
     {
       "month": "2027-01",
@@ -696,8 +696,8 @@
       },
       {
         "year": 2026,
-        "employees": 8781,
-        "notices": 71
+        "employees": 8840,
+        "notices": 72
       }
     ],
     "TX": [
