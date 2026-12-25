@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T19:47:48.198Z",
+  "updatedAt": "2026-12-25T19:35:11.761Z",
   "items": [
     {
       "id": "event:federal_register:2026-23777::effective_date",
@@ -15,11 +15,11 @@
       "eventId": "federal_register:2026-23777",
       "category": "actionable",
       "topicKey": "source:federal_register",
-      "priority": 55742.82777777778,
+      "priority": 55752.822222222225,
       "readerValue": 70,
-      "factsHash": "9b0b22042be6d7cf",
+      "factsHash": "dc45975119dc7ed8",
       "whyItMatters": [
-        "The rule is final but does not apply until January 22, 2027, 29 days from today. Until then the rules in force today stay in force.",
+        "The rule is final but does not apply until January 22, 2027, 28 days from today. Until then the rules in force today stay in force.",
         "A rescission removes the rule it names from January 22, 2027. It does not by itself change the statute the rule was issued under, or the agency's other authorities.",
         "ImmigrationClock is watching the January 22, 2027 effective date."
       ],
@@ -48,50 +48,6 @@
       ]
     },
     {
-      "id": "event:uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9::why_it_matters",
-      "subjectId": "event:uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
-      "contentType": "why_it_matters",
-      "tier": "follow_up",
-      "status": "verified",
-      "headline": "USCIS Updates Naturalization Application to Collect Additional Vetting Information",
-      "suggestedHeadline": null,
-      "sourceName": "USCIS newsroom",
-      "sourceUrl": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
-      "eventId": "uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
-      "category": "explainer",
-      "topicKey": "source:uscis_newsroom",
-      "priority": 24708.96111111111,
-      "readerValue": 54,
-      "factsHash": "8ccecb9c3295162e",
-      "whyItMatters": [
-        "This updates material the agency had already published. It changes existing guidance rather than creating a new requirement on its own.",
-        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon",
-      "ogImage": "/og/change/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon.png",
-      "freshness": {
-        "publishedAt": "2026-12-17",
-        "discoveredAt": "2026-12-18",
-        "expiresAt": "2027-01-08"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-12-18T18:39:51.985Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-12-18T18:39:51.985Z",
-          "status": "verified",
-          "reason": "reader value 54/100 clears the floor; share page https://immigrationclock.com/what-changed/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon"
-        }
-      ]
-    },
-    {
       "id": "event:uscis_newsroom:645d5891-6b60-450f-ad65-ff741f20df86::what_changed",
       "subjectId": "event:uscis_newsroom:645d5891-6b60-450f-ad65-ff741f20df86",
       "contentType": "what_changed",
@@ -104,7 +60,7 @@
       "eventId": "uscis_newsroom:645d5891-6b60-450f-ad65-ff741f20df86",
       "category": "explainer",
       "topicKey": "visa:f-1",
-      "priority": 24600.983333333334,
+      "priority": 24600.977777777778,
       "readerValue": 52,
       "factsHash": "3c3db54185981cef",
       "whyItMatters": [
@@ -149,7 +105,7 @@
       "eventId": "uscis_newsroom:645d5891-6b60-450f-ad65-ff741f20df86",
       "category": "explainer",
       "topicKey": "visa:f-1",
-      "priority": 24600.983333333334,
+      "priority": 24600.977777777778,
       "readerValue": 52,
       "factsHash": "d6b265975f20ab49",
       "whyItMatters": [
@@ -194,7 +150,7 @@
       "eventId": "eoir_precedents:30-in-dec-353",
       "category": "explainer",
       "topicKey": "visa:daca",
-      "priority": 24428.966666666667,
+      "priority": 24428.96111111111,
       "readerValue": 48,
       "factsHash": "9bccffa4cdbfef18",
       "whyItMatters": [
@@ -239,7 +195,7 @@
       "eventId": "uscis_policy_manual:20261218-unlawfulpresence",
       "category": "explainer",
       "topicKey": "source:uscis_policy_manual",
-      "priority": 23608.966666666667,
+      "priority": 23608.96111111111,
       "readerValue": 30,
       "factsHash": "2b4db273a7207cb3",
       "whyItMatters": [
@@ -283,7 +239,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:rulemaking",
-      "priority": 22005,
+      "priority": 22006,
       "readerValue": 60,
       "factsHash": "2cd0a8bc078a3682",
       "whyItMatters": [
@@ -314,49 +270,6 @@
       ]
     },
     {
-      "id": "explainer:h1b-cap-and-registration::explainer",
-      "subjectId": "explainer:h1b-cap-and-registration",
-      "contentType": "explainer",
-      "tier": "evergreen",
-      "status": "verified",
-      "headline": "How the H-1B cap works",
-      "suggestedHeadline": null,
-      "sourceName": "USCIS — H-1B cap season; USCIS — FY 2027 H-1B cap initial registration period opens on March 4",
-      "sourceUrl": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-cap-season",
-      "eventId": null,
-      "category": "explainer",
-      "topicKey": "explainer:work-visas",
-      "priority": 20015,
-      "readerValue": 60,
-      "factsHash": "2155126758739879",
-      "whyItMatters": [
-        "The cap is the reason \"H-1B season\" exists. A reader who knows which petitions are capped, and when the window opens, can tell a real deadline from a headline."
-      ],
-      "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/explained/h1b-cap-and-registration",
-      "ogImage": "/og/explainer/h1b-cap-and-registration.png",
-      "freshness": {
-        "publishedAt": null,
-        "discoveredAt": "2026-09-03",
-        "expiresAt": "2027-09-03"
-      },
-      "scheduledFor": null,
-      "publishedAt": null,
-      "externalUrl": null,
-      "history": [
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "candidate",
-          "reason": "produced by the selector from verified data"
-        },
-        {
-          "at": "2026-09-03T14:24:04.543Z",
-          "status": "verified",
-          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/explained/h1b-cap-and-registration"
-        }
-      ]
-    },
-    {
       "id": "explainer:visa-bulletin-priority-dates::explainer",
       "subjectId": "explainer:visa-bulletin-priority-dates",
       "contentType": "explainer",
@@ -369,7 +282,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:green-cards",
-      "priority": 20013,
+      "priority": 20014,
       "readerValue": 60,
       "factsHash": "a6606cb551a6ca9a",
       "whyItMatters": [
@@ -412,7 +325,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:enforcement-data",
-      "priority": 20011,
+      "priority": 20012,
       "readerValue": 60,
       "factsHash": "d6d04dbcbd05227b",
       "whyItMatters": [
@@ -455,7 +368,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:citizenship",
-      "priority": 20008,
+      "priority": 20009,
       "readerValue": 60,
       "factsHash": "403b424e8e089a09",
       "whyItMatters": [
@@ -498,7 +411,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:how-we-work",
-      "priority": 20007,
+      "priority": 20008,
       "readerValue": 60,
       "factsHash": "cea4874987d83c4f",
       "whyItMatters": [
@@ -541,7 +454,7 @@
       "eventId": null,
       "category": "explainer",
       "topicKey": "explainer:agency-process",
-      "priority": 20002,
+      "priority": 20003,
       "readerValue": 60,
       "factsHash": "0b3555e011ff02f3",
       "whyItMatters": [
@@ -572,25 +485,27 @@
       ]
     },
     {
-      "id": "discovery:change-archive-search::data_discovery",
-      "subjectId": "discovery:change-archive-search",
-      "contentType": "data_discovery",
+      "id": "explainer:h1b-cap-and-registration::explainer",
+      "subjectId": "explainer:h1b-cap-and-registration",
+      "contentType": "explainer",
       "tier": "evergreen",
       "status": "verified",
-      "headline": "Search the change archive",
+      "headline": "How the H-1B cap works",
       "suggestedHeadline": null,
-      "sourceName": "ImmigrationClock",
-      "sourceUrl": null,
+      "sourceName": "USCIS — H-1B cap season; USCIS — FY 2027 H-1B cap initial registration period opens on March 4",
+      "sourceUrl": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-cap-season",
       "eventId": null,
-      "category": "discovery",
-      "topicKey": "topic:policy-changes",
-      "priority": 15008,
-      "readerValue": 50,
-      "factsHash": "338989f3fd2505a5",
-      "whyItMatters": [],
+      "category": "explainer",
+      "topicKey": "explainer:work-visas",
+      "priority": 20001,
+      "readerValue": 60,
+      "factsHash": "2155126758739879",
+      "whyItMatters": [
+        "The cap is the reason \"H-1B season\" exists. A reader who knows which petitions are capped, and when the window opens, can tell a real deadline from a headline."
+      ],
       "suggestedPost": null,
-      "shareUrl": "https://immigrationclock.com/what-changed",
-      "ogImage": "/og/page/what-changed.png",
+      "shareUrl": "https://immigrationclock.com/explained/h1b-cap-and-registration",
+      "ogImage": "/og/explainer/h1b-cap-and-registration.png",
       "freshness": {
         "publishedAt": null,
         "discoveredAt": "2026-09-03",
@@ -608,7 +523,7 @@
         {
           "at": "2026-09-03T14:24:04.543Z",
           "status": "verified",
-          "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/what-changed"
+          "reason": "reader value 60/100 clears the floor; share page https://immigrationclock.com/explained/h1b-cap-and-registration"
         }
       ]
     },
@@ -625,7 +540,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:layoffs",
-      "priority": 15006,
+      "priority": 15007,
       "readerValue": 50,
       "factsHash": "32a3ee86ffdbde5e",
       "whyItMatters": [],
@@ -666,7 +581,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:newsletter",
-      "priority": 15005,
+      "priority": 15006,
       "readerValue": 50,
       "factsHash": "e6303436550c85c1",
       "whyItMatters": [],
@@ -707,7 +622,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:explained",
-      "priority": 15004,
+      "priority": 15005,
       "readerValue": 50,
       "factsHash": "c08156681740f7f7",
       "whyItMatters": [],
@@ -748,7 +663,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "visa:h-1b",
-      "priority": 15003,
+      "priority": 15004,
       "readerValue": 50,
       "factsHash": "5c1283c010a04733",
       "whyItMatters": [],
@@ -789,7 +704,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:deadlines",
-      "priority": 15002,
+      "priority": 15003,
       "readerValue": 50,
       "factsHash": "083c2db3a9bb6e57",
       "whyItMatters": [],
@@ -830,7 +745,7 @@
       "eventId": null,
       "category": "discovery",
       "topicKey": "topic:following",
-      "priority": 15001,
+      "priority": 15002,
       "readerValue": 50,
       "factsHash": "edf94cc1c7228c10",
       "whyItMatters": [],
@@ -855,6 +770,47 @@
           "at": "2026-09-03T14:24:04.543Z",
           "status": "verified",
           "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/following"
+        }
+      ]
+    },
+    {
+      "id": "discovery:change-archive-search::data_discovery",
+      "subjectId": "discovery:change-archive-search",
+      "contentType": "data_discovery",
+      "tier": "evergreen",
+      "status": "verified",
+      "headline": "Search the change archive",
+      "suggestedHeadline": null,
+      "sourceName": "ImmigrationClock",
+      "sourceUrl": null,
+      "eventId": null,
+      "category": "discovery",
+      "topicKey": "topic:policy-changes",
+      "priority": 15001,
+      "readerValue": 50,
+      "factsHash": "338989f3fd2505a5",
+      "whyItMatters": [],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed",
+      "ogImage": "/og/page/what-changed.png",
+      "freshness": {
+        "publishedAt": null,
+        "discoveredAt": "2026-09-03",
+        "expiresAt": "2027-09-03"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-09-03T14:24:04.543Z",
+          "status": "verified",
+          "reason": "reader value 50/100 clears the floor; share page https://immigrationclock.com/what-changed"
         }
       ]
     },
@@ -6541,7 +6497,7 @@
       "eventId": null,
       "category": "data_insight",
       "topicKey": "visa:h-1b",
-      "priority": 30009,
+      "priority": 30010,
       "readerValue": 65,
       "factsHash": "11d78ec76986427b",
       "whyItMatters": [],
@@ -7051,6 +7007,16 @@
           "at": "2026-12-24T19:47:48.198Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-25T19:35:11.761Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-25T19:35:11.761Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -7067,7 +7033,7 @@
       "eventId": null,
       "category": "data_insight",
       "topicKey": "visa:h-1b",
-      "priority": 30007,
+      "priority": 30008,
       "readerValue": 65,
       "factsHash": "18b61ebf2981afed",
       "whyItMatters": [],
@@ -7587,6 +7553,16 @@
           "at": "2026-12-24T19:47:48.198Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-25T19:35:11.761Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-25T19:35:11.761Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -7603,9 +7579,9 @@
       "eventId": null,
       "category": "data_insight",
       "topicKey": "topic:layoffs",
-      "priority": 30005,
+      "priority": 30006,
       "readerValue": 65,
-      "factsHash": "26a350e25daa92f3",
+      "factsHash": "00a6963d11a0f94e",
       "whyItMatters": [],
       "suggestedPost": {
         "x": "2,358 WARN notices from Texas — the most of any state in our feed.\n\nSource: State WARN Act notices (state open-data portals), Jan 12, 2004 to Sep 9, 2026. States publish over different periods; counts reflect reporting as well as layoffs.\n\nhttps://immigrationclock.com/insights/warn-by-state?utm_source=x&utm_medium=social&utm_campaign=data_signal&utm_content=signal%3Awarn-by-state",
@@ -8147,6 +8123,16 @@
           "at": "2026-12-24T19:47:48.198Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2026-12-25T19:35:11.761Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2026-12-25T19:35:11.761Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -8588,6 +8574,55 @@
           "at": "2026-12-23T19:47:52.412Z",
           "status": "rejected",
           "reason": "expired: no longer a candidate on 2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "event:uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9::why_it_matters",
+      "subjectId": "event:uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
+      "contentType": "why_it_matters",
+      "tier": "follow_up",
+      "status": "rejected",
+      "headline": "USCIS Updates Naturalization Application to Collect Additional Vetting Information",
+      "suggestedHeadline": null,
+      "sourceName": "USCIS newsroom",
+      "sourceUrl": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
+      "eventId": "uscis_newsroom:580c4e30-305d-49ad-b5b2-2030aeeef2a9",
+      "category": "explainer",
+      "topicKey": "source:uscis_newsroom",
+      "priority": 24708.96111111111,
+      "readerValue": 54,
+      "factsHash": "8ccecb9c3295162e",
+      "whyItMatters": [
+        "This updates material the agency had already published. It changes existing guidance rather than creating a new requirement on its own.",
+        "ImmigrationClock is watching for a separately posted effective date. None has been recorded."
+      ],
+      "suggestedPost": null,
+      "shareUrl": "https://immigrationclock.com/what-changed/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon",
+      "ogImage": "/og/change/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon.png",
+      "freshness": {
+        "publishedAt": "2026-12-17",
+        "discoveredAt": "2026-12-18",
+        "expiresAt": "2027-01-08"
+      },
+      "scheduledFor": null,
+      "publishedAt": null,
+      "externalUrl": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:39:51.985Z",
+          "status": "candidate",
+          "reason": "produced by the selector from verified data"
+        },
+        {
+          "at": "2026-12-18T18:39:51.985Z",
+          "status": "verified",
+          "reason": "reader value 54/100 clears the floor; share page https://immigrationclock.com/what-changed/uscis-updates-naturalization-application-to-collect-additional-vetting-bbacon"
+        },
+        {
+          "at": "2026-12-25T19:35:11.761Z",
+          "status": "rejected",
+          "reason": "expired: no longer a candidate on 2026-12-25"
         }
       ]
     },
