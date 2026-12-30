@@ -5951,6 +5951,249 @@
       "retrievedAt": "2026-12-24",
       "adapter": "federal-register@2"
     },
+    "federal_register:2026-26468": {
+      "id": "federal_register:2026-26468",
+      "file": "federal_register_2026-26468.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/29/2026-26468.txt",
+      "contentHash": "sha256:4a5304f375da0f210bf4c5d9a64c7912ef44e7a6a7211863ab12be3e5d6dbed5",
+      "characters": 194711,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26518": {
+      "id": "federal_register:2026-26518",
+      "file": "federal_register_2026-26518.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26518.txt",
+      "contentHash": "sha256:f93386c40f997b2270e6d4923e69d1ccb5ba4b4a95b15b76f46db4d423e32a1d",
+      "characters": 6596,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26520": {
+      "id": "federal_register:2026-26520",
+      "file": "federal_register_2026-26520.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26520.txt",
+      "contentHash": "sha256:fe4ebebbdd9dd559543b18dfc1e1ce12c02d8400393327c0dd519462a47c4673",
+      "characters": 6899,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26521": {
+      "id": "federal_register:2026-26521",
+      "file": "federal_register_2026-26521.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26521.txt",
+      "contentHash": "sha256:44aae69b6444a9bd459aca1b99427ac86eb4992cc72753d3384a9efc7cf465d9",
+      "characters": 6348,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26522": {
+      "id": "federal_register:2026-26522",
+      "file": "federal_register_2026-26522.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26522.txt",
+      "contentHash": "sha256:61ed1b1cde1c06162b0dc4d0fd3cf164f6919d85887d2c61962cd1a0f964def3",
+      "characters": 6181,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26523": {
+      "id": "federal_register:2026-26523",
+      "file": "federal_register_2026-26523.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26523.txt",
+      "contentHash": "sha256:7ea8aa1ce85729a685863215fcd448fdb0aa58d9273849c0c967f8b5a0d3e93e",
+      "characters": 6743,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26524": {
+      "id": "federal_register:2026-26524",
+      "file": "federal_register_2026-26524.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26524.txt",
+      "contentHash": "sha256:7cc5e1c9409abb8e1582c9006b6007c6f7552b8ae23fc2658b816b748b8caf90",
+      "characters": 7412,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26525": {
+      "id": "federal_register:2026-26525",
+      "file": "federal_register_2026-26525.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26525.txt",
+      "contentHash": "sha256:d661142516e769ad88a95f6a43f25eb3e8e83403966ea10a83b2006a6062806b",
+      "characters": 6547,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26526": {
+      "id": "federal_register:2026-26526",
+      "file": "federal_register_2026-26526.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26526.txt",
+      "contentHash": "sha256:09d8889b1fac5a944f99ced2b3e96f587a13041156d2e3dc0c5c41d2325d4aa5",
+      "characters": 7694,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26527": {
+      "id": "federal_register:2026-26527",
+      "file": "federal_register_2026-26527.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26527.txt",
+      "contentHash": "sha256:ae67318f46606a6e20ac961ddd36b5db8d05fcf90f20e08e59db78b7d02f510d",
+      "characters": 6958,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26528": {
+      "id": "federal_register:2026-26528",
+      "file": "federal_register_2026-26528.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26528.txt",
+      "contentHash": "sha256:3358b11b2359cf9cfd30d3533d3cf7a310012f8470037ab76eb3475993637f40",
+      "characters": 6796,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26529": {
+      "id": "federal_register:2026-26529",
+      "file": "federal_register_2026-26529.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26529.txt",
+      "contentHash": "sha256:09bf4bd7f35ee625b98fe8f7081adeaa6eee9c8a82761e26eb22582e90e7cbca",
+      "characters": 6208,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26530": {
+      "id": "federal_register:2026-26530",
+      "file": "federal_register_2026-26530.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26530.txt",
+      "contentHash": "sha256:40b7aaeedbb2621a3f3a5e7dcb81b12735883903d5fd20defd34f603af27ba18",
+      "characters": 6971,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26531": {
+      "id": "federal_register:2026-26531",
+      "file": "federal_register_2026-26531.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26531.txt",
+      "contentHash": "sha256:197d9001f3412abd8aaacbfd73c316244e5a9f45c73a1d9f8462516cb18c581f",
+      "characters": 6152,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26532": {
+      "id": "federal_register:2026-26532",
+      "file": "federal_register_2026-26532.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26532.txt",
+      "contentHash": "sha256:e50a695ec5233d443c0fec9017f21013bb95b7c27a4ef77f59c91b4f1b66f434",
+      "characters": 6828,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26533": {
+      "id": "federal_register:2026-26533",
+      "file": "federal_register_2026-26533.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26533.txt",
+      "contentHash": "sha256:f0605f60470ea9202dee0564db43f69dc6344fca787b9a65ae20b9d92f7717ed",
+      "characters": 6777,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26534": {
+      "id": "federal_register:2026-26534",
+      "file": "federal_register_2026-26534.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26534.txt",
+      "contentHash": "sha256:36e56f66ede4235592caacc52beb9e7cb0a9caab856c8b02457bf8e523848d7f",
+      "characters": 6222,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26535": {
+      "id": "federal_register:2026-26535",
+      "file": "federal_register_2026-26535.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26535.txt",
+      "contentHash": "sha256:6c5442dae0f50a5677be2d3eed728ab1c76e32f342bdc5614ee3c657e1d76329",
+      "characters": 7213,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26536": {
+      "id": "federal_register:2026-26536",
+      "file": "federal_register_2026-26536.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26536.txt",
+      "contentHash": "sha256:89d09521eaa30a4fd7e158d0e80243dbbdcd037ff7f618c61b2bef6c3391dbce",
+      "characters": 6214,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26537": {
+      "id": "federal_register:2026-26537",
+      "file": "federal_register_2026-26537.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26537.txt",
+      "contentHash": "sha256:9cfb78b8fea2e2573fe27b578d65475bb97f2a7b3d00b932990d13dd589dbd66",
+      "characters": 6443,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26538": {
+      "id": "federal_register:2026-26538",
+      "file": "federal_register_2026-26538.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26538.txt",
+      "contentHash": "sha256:ec043192c08cfa190d55aaece58349d1fc31e12f5effc57c800810b83ff082dc",
+      "characters": 7817,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26539": {
+      "id": "federal_register:2026-26539",
+      "file": "federal_register_2026-26539.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26539.txt",
+      "contentHash": "sha256:7036d5b29370b4d5cf2f20a5d067fb71b9ecb2396718f75f2392b6e51eba41af",
+      "characters": 6147,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26540": {
+      "id": "federal_register:2026-26540",
+      "file": "federal_register_2026-26540.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26540.txt",
+      "contentHash": "sha256:3da8950ce5c76374c3ff94fd6bd5dbae38bbcd31e96a7aaa9908b0292b9769ac",
+      "characters": 6764,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26541": {
+      "id": "federal_register:2026-26541",
+      "file": "federal_register_2026-26541.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26541.txt",
+      "contentHash": "sha256:96d92e5ce720e9e9898a5446a8ee6ac96f3659f40885193805bdacb2d1305b5a",
+      "characters": 6559,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26542": {
+      "id": "federal_register:2026-26542",
+      "file": "federal_register_2026-26542.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26542.txt",
+      "contentHash": "sha256:e90f392d6a3ee78d726568eff322ec94935f2b181f9c82749e81a4785f53a75d",
+      "characters": 6767,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26543": {
+      "id": "federal_register:2026-26543",
+      "file": "federal_register_2026-26543.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26543.txt",
+      "contentHash": "sha256:92e503c01448cafd69607f92c9b98ccd40f7f48393938e00d1eebaca6fcbef00",
+      "characters": 6898,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
+    "federal_register:2026-26544": {
+      "id": "federal_register:2026-26544",
+      "file": "federal_register_2026-26544.txt",
+      "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/30/2026-26544.txt",
+      "contentHash": "sha256:05401be40e6c15260edf078d4bbe92c1b2095ce20328639db9a0f3bc0a38d66b",
+      "characters": 6166,
+      "retrievedAt": "2026-12-30",
+      "adapter": "federal-register@2"
+    },
     "federal_register:C1-2026-09289": {
       "id": "federal_register:C1-2026-09289",
       "file": "federal_register_C1-2026-09289.txt",
