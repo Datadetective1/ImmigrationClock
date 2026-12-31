@@ -23,6 +23,14 @@
 // (`ctx.limit`) rather than an accident of page size.
 // =============================================================================
 
+// The text endpoint sometimes returns an access page with status 200.
+// Treat that as a failed fetch, not an edit to the official document.
+export function usableRegisterBody(text: string): boolean {
+  const head = text.slice(0, 4096);
+  return text.trim().length > 0 &&
+    !/Federal Register\s*::\s*Request Access|<title[^>]*>\s*(?:Access Denied|Just a moment|Request Access|Attention Required)/i.test(head);
+}
+
 export const FR_API = "https://www.federalregister.gov/api/v1/documents.json";
 export const FR_UA = { "User-Agent": "ImmigrationClock/1.0 (+https://immigrationclock.com)" };
 

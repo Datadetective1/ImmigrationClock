@@ -21,6 +21,7 @@ import { existsSync } from "node:fs";
 import { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import * as XLSX from "xlsx";
+import { missingStateSnapshots } from "./warn-coverage";
 import { normalizeEmployer, slugify } from "../src/lib/format";
 
 const OUT = fileURLToPath(new URL("../src/lib/generated/warn.json", import.meta.url));
@@ -273,6 +274,7 @@ const ADAPTERS: Adapter[] = [
 ];
 
 interface StateMeta {
+  carriedFrom?: string;
   agency: string;
   pageUrl: string;
   datasetUrl: string;
@@ -292,7 +294,7 @@ async function main() {
       const employeesTotal = notices.reduce((s, n) => s + n.employees, 0);
       console.log(`[build-warn] ${a.code}: ${notices.length} notices, ${employeesTotal.toLocaleString()} employees`);
     } catch (err: any) {
-      // One dead state must not sink the run — skip it, keep the others.
+      // Missing states are recovered below, after the second source runs.
       console.warn(`[build-warn] ${a.code} skipped: ${err?.message || err}`);
     }
   }
@@ -333,6 +335,19 @@ async function main() {
   }
 
   if (all.length === 0) throw new Error("no notices from any state");
+
+  // Check against the committed full snapshot, not the set of APIs that
+  // happened to answer this run. Keep the original date across repeat failures.
+  const carried: string[] = [];
+  if (existsSync(OUT)) {
+    const previous = JSON.parse(await readFile(OUT, "utf8"));
+    for (const { code, rows, meta } of missingStateSnapshots<Notice>(all, previous)) {
+      all.push(...rows);
+      stateMeta.set(code, meta);
+      carried.push(`${code} as of ${meta.carriedFrom.slice(0, 10)}`);
+      console.warn(`[build-warn] ${code}: retaining ${rows.length} notices from ${meta.carriedFrom}`);
+    }
+  }
 
   // Dedupe within a state (employer + notice date + size). Different states can
   // legitimately share an employer+date, so state is part of the key.
@@ -415,7 +430,7 @@ async function main() {
           : s.withEffectiveOnly > 0
             ? "effective"
             : "notice";
-      return { code, agency: m.agency, pageUrl: m.pageUrl, datasetUrl: m.datasetUrl, dateBasis, ...s };
+      return { code, ...m, dateBasis, ...s };
     })
     .sort((a, b) => b.employeesTotal - a.employeesTotal);
 
@@ -425,7 +440,8 @@ async function main() {
   const payload = {
     generatedAt: new Date().toISOString(),
     coverageNote:
-      "Real WARN notices aggregated from state feeds — structured open-data portals (TX, OR, CA) plus states parsed via biglocalnews/warn-scraper. Not every state has a WARN act or a public feed; this is a growing subset, not a national total.",
+      "WARN notices from state data portals and biglocalnews/warn-scraper. Only the listed states are included, not a national total." +
+      (carried.length ? ` Previously verified data retained for unavailable feeds: ${carried.join("; ")}.` : ""),
     states: stateSummaries,
     stateCount: stateSummaries.length,
     noticeCount: notices.length,

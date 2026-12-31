@@ -32,6 +32,7 @@ import { existsSync } from "node:fs";
 import { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { restoreRetainedImpact } from "./retained-impact";
 import { runnableAdapters, ADAPTERS } from "../src/domains/graph/adapters";
 import { federalRegisterAdapter, __testing as frTesting } from "../src/domains/graph/adapters/federal-register";
 const { isImmigrationRelevant, noticeChangesStatusOrFees } = frTesting;
@@ -339,7 +340,9 @@ async function main() {
   // Merge: a freshly fetched event replaces its committed twin by stable id, and
   // everything previously recorded is retained. dedupeEvents keeps first-seen,
   // so fresh must come first.
-  const deduped = sortEvents(dedupeEvents([...fresh, ...existing]).map(rescoreStoredNotice).map(correctStoredCourtRecord));
+  const deduped = restoreRetainedImpact(
+    sortEvents(dedupeEvents([...fresh, ...existing]).map(rescoreStoredNotice).map(correctStoredCourtRecord))
+  );
 
   // One presidential action, one event: once the Federal Register's official copy
   // is in the store, the same-day White House entry for it is dropped.

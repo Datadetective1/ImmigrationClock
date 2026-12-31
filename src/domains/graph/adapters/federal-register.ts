@@ -33,6 +33,7 @@ import { richText } from "../text";
 import { putSourceText } from "@/lib/source-text";
 import {
   BODY_FETCH_CONCURRENCY,
+  usableRegisterBody,
   FR_UA as UA,
   fetchAllDocuments,
   mapWithConcurrency,
@@ -265,7 +266,7 @@ async function fetchBody(url: string | null | undefined): Promise<string | null>
     const text = await res.text();
     // Scope and requirement language lives in the preamble. Cap the read so one
     // very long rule cannot dominate extraction time or memory.
-    return text.slice(0, 200_000);
+    return usableRegisterBody(text) ? text.slice(0, 200_000) : null;
   } catch {
     return null;
   } finally {
@@ -414,7 +415,7 @@ async function fetchEvents(ctx: AdapterContext): Promise<AdapterResult> {
   const events = await mapWithConcurrency(capped.events, BODY_FETCH_CONCURRENCY, async (d) => {
     const body = await fetchBody(d.raw_text_url);
     if (!body) {
-      warnings.push(`could not fetch full text for ${d.document_number}; impact from abstract only`);
+      warnings.push(`could not fetch full text for ${d.document_number}; checking for verified retained text`);
     }
 
     const event = toEvent(d, verifiedAt, body);

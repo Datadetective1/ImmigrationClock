@@ -30,6 +30,7 @@ import { richText } from "../text";
 import { putSourceText } from "@/lib/source-text";
 import {
   BODY_FETCH_CONCURRENCY,
+  usableRegisterBody,
   FR_UA as UA,
   fetchAllDocuments,
   mapWithConcurrency,
@@ -111,7 +112,8 @@ async function fetchBody(url: string | null | undefined): Promise<string | null>
   try {
     const res = await fetch(url, { headers: UA, signal: controller.signal });
     if (!res.ok) return null;
-    return (await res.text()).slice(0, 200_000);
+    const text = await res.text();
+    return usableRegisterBody(text) ? text.slice(0, 200_000) : null;
   } catch {
     return null;
   } finally {
