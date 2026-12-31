@@ -1,59 +1,85 @@
 {
-  "generatedAt": "2026-12-30T18:12:58.455Z",
-  "since": "2026-10-01",
+  "generatedAt": "2026-12-31T18:20:57.406Z",
+  "since": "2026-10-02",
   "adapters": [
     {
       "key": "federal-register",
       "name": "Federal Register",
       "status": "ready",
-      "lastRunAt": "2026-12-30T18:12:56.856Z",
+      "lastRunAt": "2026-12-31T18:20:56.082Z",
       "ok": true,
-      "eventCount": 80,
-      "newCount": 27,
-      "latestPublishedAt": "2026-12-30",
+      "eventCount": 78,
+      "newCount": 1,
+      "latestPublishedAt": "2026-12-31",
       "warnings": [
-        "584 of 664 document(s) from tracked agencies were not immigration-related"
+        "580 of 658 document(s) from tracked agencies were not immigration-related",
+        "could not fetch full text for 2026-23635; impact from abstract only",
+        "could not fetch full text for 2026-23320; impact from abstract only",
+        "could not fetch full text for 2026-22320; impact from abstract only",
+        "could not fetch full text for 2026-23370; impact from abstract only",
+        "could not fetch full text for 2026-22212; impact from abstract only",
+        "could not fetch full text for 2026-22139; impact from abstract only",
+        "could not fetch full text for 2026-21880; impact from abstract only",
+        "could not fetch full text for 2026-21775; impact from abstract only",
+        "could not fetch full text for 2026-21698; impact from abstract only",
+        "could not fetch full text for 2026-21684; impact from abstract only",
+        "could not fetch full text for 2026-21683; impact from abstract only",
+        "could not fetch full text for 2026-21682; impact from abstract only",
+        "could not fetch full text for 2026-21662; impact from abstract only",
+        "could not fetch full text for 2026-21063; impact from abstract only",
+        "could not fetch full text for 2026-21062; impact from abstract only",
+        "could not fetch full text for 2026-21024; impact from abstract only",
+        "could not fetch full text for 2026-20956; impact from abstract only",
+        "could not fetch full text for 2026-20955; impact from abstract only",
+        "could not fetch full text for 2026-20941; impact from abstract only",
+        "could not fetch full text for 2026-20660; impact from abstract only",
+        "could not fetch full text for 2026-20550; impact from abstract only",
+        "could not fetch full text for 2026-20422; impact from abstract only",
+        "could not fetch full text for 2026-20367; impact from abstract only",
+        "could not fetch full text for 2026-20233; impact from abstract only"
       ]
     },
     {
       "key": "executive-actions",
       "name": "Executive Orders & Presidential Proclamations",
       "status": "ready",
-      "lastRunAt": "2026-12-30T18:12:57.285Z",
+      "lastRunAt": "2026-12-31T18:20:56.485Z",
       "ok": true,
       "eventCount": 2,
       "newCount": 0,
       "latestPublishedAt": "2026-12-16",
       "warnings": [
-        "48 of 50 presidential document(s) were not immigration-related"
+        "48 of 50 presidential document(s) were not immigration-related",
+        "could not fetch full text for 2026-20318",
+        "could not fetch full text for 2026-25681"
       ]
     },
     {
       "key": "white-house-actions",
       "name": "White House presidential actions",
       "status": "ready",
-      "lastRunAt": "2026-12-30T18:12:57.414Z",
+      "lastRunAt": "2026-12-31T18:20:56.653Z",
       "ok": true,
       "eventCount": 3,
       "newCount": 0,
       "latestPublishedAt": "2026-12-15",
       "warnings": [
-        "7 nomination or appointment post(s) skipped",
-        "5 commemorative proclamation(s) skipped",
-        "15 presidential action(s) were not immigration-related"
+        "6 nomination or appointment post(s) skipped",
+        "4 commemorative proclamation(s) skipped",
+        "17 presidential action(s) were not immigration-related"
       ]
     },
     {
       "key": "uscis-newsroom",
       "name": "USCIS newsroom & policy alerts",
       "status": "ready",
-      "lastRunAt": "2026-12-30T18:12:57.512Z",
+      "lastRunAt": "2026-12-31T18:20:56.845Z",
       "ok": true,
       "eventCount": 14,
       "newCount": 0,
       "latestPublishedAt": "2026-12-21",
       "warnings": [
-        "23 individual criminal-case press release(s) excluded by editorial policy (see adapter header)",
+        "24 individual criminal-case press release(s) excluded by editorial policy (see adapter header)",
         "1 item(s) were not policy-relevant"
       ]
     },
@@ -61,10 +87,10 @@
       "key": "uscis-policy-manual",
       "name": "USCIS Policy Manual",
       "status": "ready",
-      "lastRunAt": "2026-12-30T18:12:57.566Z",
+      "lastRunAt": "2026-12-31T18:20:56.924Z",
       "ok": true,
       "eventCount": 10,
-      "newCount": 1,
+      "newCount": 0,
       "latestPublishedAt": "2026-12-30",
       "warnings": []
     },
@@ -72,7 +98,7 @@
       "key": "federal-courts",
       "name": "Federal court decisions",
       "status": "ready",
-      "lastRunAt": "2026-12-30T18:12:57.567Z",
+      "lastRunAt": "2026-12-31T18:20:56.924Z",
       "ok": true,
       "eventCount": 0,
       "newCount": 0,
@@ -85,18 +111,18 @@
       "key": "eoir-precedents",
       "name": "Immigration appeals precedent decisions",
       "status": "ready",
-      "lastRunAt": "2026-12-30T18:12:57.880Z",
+      "lastRunAt": "2026-12-31T18:20:57.128Z",
       "ok": true,
-      "eventCount": 1,
-      "newCount": 1,
-      "latestPublishedAt": "2026-12-30",
+      "eventCount": 0,
+      "newCount": 0,
+      "latestPublishedAt": null,
       "warnings": []
     },
     {
       "key": "congress",
       "name": "Congress: bills and public laws",
       "status": "ready",
-      "lastRunAt": "2026-12-30T18:12:57.880Z",
+      "lastRunAt": "2026-12-31T18:20:57.128Z",
       "ok": true,
       "eventCount": 0,
       "newCount": 0,
@@ -109,11 +135,11 @@
       "key": "cbp-encounters",
       "name": "CBP nationwide encounters",
       "status": "live",
-      "lastRunAt": "2026-12-30T18:12:57.906Z",
+      "lastRunAt": "2026-12-31T18:20:57.155Z",
       "ok": true,
       "eventCount": 1,
       "newCount": 0,
-      "latestPublishedAt": "2026-12-30",
+      "latestPublishedAt": "2026-12-31",
       "warnings": [
         "7 CBP release(s) had no publication month recorded and were skipped rather than dated by guess"
       ]
@@ -122,7 +148,7 @@
       "key": "eoir-caseload",
       "name": "Immigration court caseload (EOIR)",
       "status": "live",
-      "lastRunAt": "2026-12-30T18:12:57.908Z",
+      "lastRunAt": "2026-12-31T18:20:57.157Z",
       "ok": true,
       "eventCount": 1,
       "newCount": 0,
@@ -133,7 +159,7 @@
       "key": "dol-oflc",
       "name": "DOL Office of Foreign Labor Certification",
       "status": "ready",
-      "lastRunAt": "2026-12-30T18:12:58.431Z",
+      "lastRunAt": "2026-12-31T18:20:57.381Z",
       "ok": true,
       "eventCount": 0,
       "newCount": 0,
@@ -142,17 +168,17 @@
     }
   ],
   "counts": {
-    "total": 785,
+    "total": 786,
     "bySeverity": {
+      "routine": 352,
       "major": 230,
-      "notable": 204,
-      "routine": 351
+      "notable": 204
     },
     "byClassification": {
+      "announcement": 468,
+      "data_release": 13,
       "court_decision": 69,
       "updated_information": 85,
-      "announcement": 467,
-      "data_release": 13,
       "final_rule": 70,
       "executive_action": 37,
       "proposed_rule": 28,
@@ -161,37 +187,127 @@
     }
   },
   "addedIds": [
-    "eoir_precedents:30-in-dec-359",
-    "uscis_policy_manual:2026-12-30-adam-walsh-act",
-    "federal_register:2026-26544",
-    "federal_register:2026-26543",
-    "federal_register:2026-26542",
-    "federal_register:2026-26541",
-    "federal_register:2026-26540",
-    "federal_register:2026-26539",
-    "federal_register:2026-26538",
-    "federal_register:2026-26537",
-    "federal_register:2026-26536",
-    "federal_register:2026-26535",
-    "federal_register:2026-26534",
-    "federal_register:2026-26533",
-    "federal_register:2026-26532",
-    "federal_register:2026-26531",
-    "federal_register:2026-26530",
-    "federal_register:2026-26529",
-    "federal_register:2026-26528",
-    "federal_register:2026-26527",
-    "federal_register:2026-26526",
-    "federal_register:2026-26525",
-    "federal_register:2026-26524",
-    "federal_register:2026-26523",
-    "federal_register:2026-26522",
-    "federal_register:2026-26521",
-    "federal_register:2026-26520",
-    "federal_register:2026-26518",
-    "federal_register:2026-26468"
+    "federal_register:2026-26610"
   ],
   "events": [
+    {
+      "id": "federal_register:2026-26610",
+      "sourceKey": "federal_register",
+      "issuingAgencyId": "agency:dhs",
+      "classification": "announcement",
+      "severity": "routine",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Petition for Alien Fiancé(e)",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "publishedAt": "2026-12-31",
+      "effectiveAt": null,
+      "lastVerifiedAt": "2026-12-31",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/31/2026-26610/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26610?publication_date=2026-12-31",
+      "entities": [
+        {
+          "entityId": "agency:dhs",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "agency:uscis",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "topic:policy-changes",
+          "relation": "categorized_as",
+          "basis": "matched",
+          "confidence": 0.6
+        }
+      ],
+      "impact": {
+        "countries": [],
+        "visaCategories": [],
+        "forms": [],
+        "processes": [],
+        "agencies": [
+          {
+            "entityId": "agency:dhs",
+            "basis": "derived",
+            "confidence": 0.99
+          },
+          {
+            "entityId": "agency:uscis",
+            "basis": "derived",
+            "confidence": 0.99
+          }
+        ],
+        "employers": [],
+        "universities": [],
+        "states": [],
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
+      },
+      "reviewStatus": "auto",
+      "sourceDocument": {
+        "file": "federal_register_2026-26610.txt",
+        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/31/2026-26610.txt",
+        "contentHash": "sha256:cb74ec0f5feea0ae6e199eb049483f6ac2d8b276e06ea9cb664844432b7de546",
+        "characters": 6321,
+        "retrievedAt": "2026-12-31",
+        "adapter": "federal-register@2"
+      }
+    },
+    {
+      "id": "cbp_encounters:fy2027-nov",
+      "sourceKey": "cbp_encounters",
+      "issuingAgencyId": "agency:cbp",
+      "classification": "data_release",
+      "severity": "routine",
+      "title": "CBP nationwide encounters: data through November 2026",
+      "summary": "CBP published nationwide encounter figures covering fiscal year 2027 through November 2026. The cumulative year-to-date total is 54,950 encounters. An encounter is an enforcement action, not a person: one individual can be encountered more than once, so encounters and people are different counts.",
+      "publishedAt": "2026-12-31",
+      "dataThrough": "2026-11-30",
+      "effectiveAt": null,
+      "lastVerifiedAt": "2026-12-31",
+      "sourceUrl": "https://www.cbp.gov/newsroom/stats/nationwide-encounters",
+      "sourceDataUrl": "https://www.cbp.gov/sites/default/files/2026-12/nationwide-encounters-fy24-fy27-nov-aor.csv",
+      "entities": [
+        {
+          "entityId": "agency:cbp",
+          "relation": "issued_by",
+          "basis": "explicit",
+          "confidence": 1
+        },
+        {
+          "entityId": "topic:border",
+          "relation": "categorized_as",
+          "basis": "explicit",
+          "confidence": 1
+        }
+      ],
+      "provenance": "reported",
+      "impact": {
+        "countries": [],
+        "visaCategories": [],
+        "agencies": [
+          {
+            "entityId": "agency:cbp",
+            "basis": "derived",
+            "confidence": 1
+          }
+        ],
+        "employers": [],
+        "universities": [],
+        "states": [],
+        "completeness": "unspecified",
+        "undetermined": "A statistical release does not change anyone's status or obligations. It reports what already happened."
+      },
+      "reviewStatus": "auto",
+      "limitations": [
+        "An encounter is an enforcement action, not a person. Title 8 apprehensions, Title 8 inadmissibles, and expulsions are counted together, and one person can be encountered several times in a year, so encounters exceed the number of individuals.",
+        "Figures are year-to-date for fiscal year 2027, which begins on 1 October. They are not a calendar-year count and are not comparable to a full year until the year closes.",
+        "CBP does not publish a release date, only a publication month, so this event is dated to the first of that month. The month the figures actually cover is given as the data-through date and is exact."
+      ]
+    },
     {
       "id": "eoir_precedents:30-in-dec-359",
       "sourceKey": "eoir_precedents",
@@ -255,7 +371,7 @@
       "summary": "U.S. Citizenship and Immigration Services (USCIS) is issuing policy guidance in the USCIS Policy Manual regarding the applicability of the Adam Walsh Child Protection and Safety Act of 2006 (Adam Walsh Act) to family-based petitions and nonimmigrant fiancé(e) petitions.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/policy-manual/updates",
       "entities": [
         {
@@ -319,7 +435,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26544/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26544?publication_date=2026-12-30",
       "entities": [
@@ -393,7 +509,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26543/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26543?publication_date=2026-12-30",
       "entities": [
@@ -467,7 +583,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26542/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26542?publication_date=2026-12-30",
       "entities": [
@@ -548,7 +664,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26541/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26541?publication_date=2026-12-30",
       "entities": [
@@ -627,7 +743,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26540/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26540?publication_date=2026-12-30",
       "entities": [
@@ -701,7 +817,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26539/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26539?publication_date=2026-12-30",
       "entities": [
@@ -767,7 +883,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26538/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26538?publication_date=2026-12-30",
       "entities": [
@@ -846,7 +962,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26537/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26537?publication_date=2026-12-30",
       "entities": [
@@ -933,7 +1049,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26536/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26536?publication_date=2026-12-30",
       "entities": [
@@ -999,7 +1115,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26535/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26535?publication_date=2026-12-30",
       "entities": [
@@ -1086,7 +1202,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26534/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26534?publication_date=2026-12-30",
       "entities": [
@@ -1160,7 +1276,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26533/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26533?publication_date=2026-12-30",
       "entities": [
@@ -1234,7 +1350,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26532/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26532?publication_date=2026-12-30",
       "entities": [
@@ -1300,7 +1416,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26531/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26531?publication_date=2026-12-30",
       "entities": [
@@ -1374,7 +1490,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26530/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26530?publication_date=2026-12-30",
       "entities": [
@@ -1448,7 +1564,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26529/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26529?publication_date=2026-12-30",
       "entities": [
@@ -1529,7 +1645,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26528/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26528?publication_date=2026-12-30",
       "entities": [
@@ -1611,7 +1727,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26527/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26527?publication_date=2026-12-30",
       "entities": [
@@ -1692,7 +1808,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26526/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26526?publication_date=2026-12-30",
       "entities": [
@@ -1766,7 +1882,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26525/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26525?publication_date=2026-12-30",
       "entities": [
@@ -1847,7 +1963,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26524/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26524?publication_date=2026-12-30",
       "entities": [
@@ -1921,7 +2037,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26523/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26523?publication_date=2026-12-30",
       "entities": [
@@ -1995,7 +2111,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26522/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26522?publication_date=2026-12-30",
       "entities": [
@@ -2061,7 +2177,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26521/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26521?publication_date=2026-12-30",
       "entities": [
@@ -2156,7 +2272,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26520/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26520?publication_date=2026-12-30",
       "entities": [
@@ -2222,7 +2338,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/30/2026-26518/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26518?publication_date=2026-12-30",
       "entities": [
@@ -2279,58 +2395,6 @@
       }
     },
     {
-      "id": "cbp_encounters:fy2027-nov",
-      "sourceKey": "cbp_encounters",
-      "issuingAgencyId": "agency:cbp",
-      "classification": "data_release",
-      "severity": "routine",
-      "title": "CBP nationwide encounters: data through November 2026",
-      "summary": "CBP published nationwide encounter figures covering fiscal year 2027 through November 2026. The cumulative year-to-date total is 54,950 encounters. An encounter is an enforcement action, not a person: one individual can be encountered more than once, so encounters and people are different counts.",
-      "publishedAt": "2026-12-30",
-      "dataThrough": "2026-11-30",
-      "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
-      "sourceUrl": "https://www.cbp.gov/newsroom/stats/nationwide-encounters",
-      "sourceDataUrl": "https://www.cbp.gov/sites/default/files/2026-12/nationwide-encounters-fy24-fy27-nov-aor.csv",
-      "entities": [
-        {
-          "entityId": "agency:cbp",
-          "relation": "issued_by",
-          "basis": "explicit",
-          "confidence": 1
-        },
-        {
-          "entityId": "topic:border",
-          "relation": "categorized_as",
-          "basis": "explicit",
-          "confidence": 1
-        }
-      ],
-      "provenance": "reported",
-      "impact": {
-        "countries": [],
-        "visaCategories": [],
-        "agencies": [
-          {
-            "entityId": "agency:cbp",
-            "basis": "derived",
-            "confidence": 1
-          }
-        ],
-        "employers": [],
-        "universities": [],
-        "states": [],
-        "completeness": "unspecified",
-        "undetermined": "A statistical release does not change anyone's status or obligations. It reports what already happened."
-      },
-      "reviewStatus": "auto",
-      "limitations": [
-        "An encounter is an enforcement action, not a person. Title 8 apprehensions, Title 8 inadmissibles, and expulsions are counted together, and one person can be encountered several times in a year, so encounters exceed the number of individuals.",
-        "Figures are year-to-date for fiscal year 2027, which begins on 1 October. They are not a calendar-year count and are not comparable to a full year until the year closes.",
-        "CBP does not publish a release date, only a publication month, so this event is dated to the first of that month. The month the figures actually cover is given as the data-through date and is exact."
-      ]
-    },
-    {
       "id": "federal_register:2026-26468",
       "sourceKey": "federal_register",
       "issuingAgencyId": "agency:dol",
@@ -2340,7 +2404,7 @@
       "summary": "Since 2021, the Department of Labor (Department) has not provided generally-applicable regulations addressing joint employer status under the Fair Labor Standards Act (FLSA or Act). In this final rule, the Department advises how to determine joint employer status under the FLSA and codifies these regulations in Part 791 of Title 29, where its joint employer regulations were located prior to 2021. The rule establishes distinct analyses for vertical and horizontal joint employment, as well as a provision identifying certain business models and business practices that by themselves do not make joint employer status more or less likely. Additionally, this rule amends provisions in its regulations implementing the Family and Medical Leave Act (FMLA) and Migrant and Seasonal Agricultural Worker Protection Act (MSPA) to provide that joint employer status under those laws is determined using the same analysis applicable under the FLSA, as the FMLA and MSPA both incorporate the FLSA's relevant employment definitions. The Department expects that this rule will promote more consistent enforcement, help workers better understand their rights and available remedies, reduce compliance and litigation costs, encourage beneficial business practices, and promote greater uniformity in the analysis applied by courts.",
       "publishedAt": "2026-12-29",
       "effectiveAt": "2027-03-01",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26468?publication_date=2026-12-29",
       "entities": [
@@ -2400,7 +2464,7 @@
       "summary": "U.S. Citizenship and Immigration Services (USCIS) is updating guidance in the USCIS Policy Manual regarding general administrative topics, including case assistance, information sharing, and reporting misconduct, fraud, abuse, and scams.",
       "publishedAt": "2026-12-29",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261229-CaseAssistance.pdf",
       "entities": [
         {
@@ -2457,7 +2521,7 @@
       "summary": "The Department of Homeland Security (DHS or the Department), U.S. Citizenship and Immigration Services (USCIS) is hereby providing notice that it is adjusting the employment-based fifth preference (EB- 5) visa category's minimum investment amounts as required under the Immigration and Nationality Act (INA).",
       "publishedAt": "2026-12-28",
       "effectiveAt": "2027-01-01",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26241?publication_date=2026-12-28",
       "entities": [
@@ -2556,7 +2620,7 @@
       "summary": "The Secretary of Homeland Security has determined, pursuant to law, that it is necessary to waive certain laws, regulations, and other legal requirements in order to ensure the expeditious construction of barriers and roads in the vicinity of the international land border in the state of Arizona.",
       "publishedAt": "2026-12-23",
       "effectiveAt": "2026-12-23",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26175/determination-pursuant-to-section-102-of-the-illegal-immigration-reform-and-immigrant-responsibility",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-26175?publication_date=2026-12-23",
       "entities": [
@@ -2611,7 +2675,7 @@
       "summary": "U.S Immigration and Customs Enforcement’s Homeland Security Investigations announced a coordinated compliance operation involving employers participating in the Science, Technology, Engineering and Mathematics Optional Practical Training program.",
       "publishedAt": "2026-12-21",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/news-releases/hsi-uscis-interagency-partners-conduct-stem-opt-compliance-operation-in-national-capital-region",
       "entities": [
         {
@@ -2744,7 +2808,7 @@
       "summary": "Ali Taha Hassan Al-Nisani came to the United States as a refugee in 2009",
       "publishedAt": "2026-12-18",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/news-releases/department-of-justice-files-case-in-us-alien-terrorist-removal-court-to-deport-iraqi-alien-who-led",
       "entities": [
         {
@@ -2807,7 +2871,7 @@
       "summary": "U.S. Citizenship and Immigration Services (USCIS) is issuing policy guidance in the USCIS Policy Manual to address how USCIS determines inadmissibility based on unlawful presence under section 212(a)(9)(B)(i) of the Immigration and Nationality Act (INA).",
       "publishedAt": "2026-12-18",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261218-UnlawfulPresence.pdf",
       "entities": [
         {
@@ -2882,7 +2946,7 @@
       "summary": "Through this notice, the Department of Homeland Security (DHS) announces that the Secretary of Homeland Security (Secretary) is terminating the designation of Sudan for Temporary Protected Status. The designation of Sudan was set to expire on October 19, 2026. After reviewing country conditions and consulting with appropriate U.S. Government agencies, the Secretary determined that Sudan no longer continues to meet the conditions for designation for Temporary Protected Status. The Secretary, therefore, is terminating the Temporary Protected Status designation of Sudan as required by statute. This termination is effective February 16, 2027. After February 16, 2027, nationals of Sudan (and aliens having no nationality who last habitually resided in Sudan) who have been granted Temporary Protected Status under Sudan's designation will no longer have Temporary Protected Status.",
       "publishedAt": "2026-12-17",
       "effectiveAt": "2027-02-16",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/17/2026-25758/termination-of-the-designation-of-sudan-for-temporary-protected-status",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25758?publication_date=2026-12-17",
       "entities": [
@@ -2967,7 +3031,7 @@
       "summary": "Today, U.S. Citizenship and Immigration Services (USCIS) published a new edition of Form N-400, Application for Naturalization that collects additional information, including aliens’ social media usernames or handles.",
       "publishedAt": "2026-12-17",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
       "entities": [
         {
@@ -3024,7 +3088,7 @@
       "summary": "The Department of Homeland Security has posted a Federal Register notice announcing the termination of the designation of Temporary Protected Status (TPS) for Sudan, effective Feb. 16, 2027, 60 days after publication of the Federal Register notice.",
       "publishedAt": "2026-12-16",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan",
       "entities": [
         {
@@ -3159,7 +3223,7 @@
       "summary": "No abstract was published with this document.",
       "publishedAt": "2026-12-16",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25681?publication_date=2026-12-16",
       "entities": [
@@ -3192,15 +3256,7 @@
       "limitations": [
         "A presidential document directs the executive branch. How and when it reaches individual cases depends on the agency guidance that implements it, which is published separately.",
         "The Federal Register published no abstract for this document; read the original."
-      ],
-      "sourceDocument": {
-        "file": "federal_register_2026-25681.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/16/2026-25681.txt",
-        "contentHash": "sha256:c283ec999b126d53bca268e7a2ee4a82e85e7b9d1891f85e8f24a0d3e5b12162",
-        "characters": 7953,
-        "retrievedAt": "2026-12-24",
-        "adapter": "executive-actions@2"
-      }
+      ]
     },
     {
       "id": "federal_register:2026-25582",
@@ -3212,7 +3268,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-16",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25582/agency-information-collection-activities-revision-of-a-currently-approved-collection-petition-for",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25582?publication_date=2026-12-16",
       "entities": [
@@ -3293,7 +3349,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed revision of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e. the time, effort, and resources used by the respondents to respond), the estimated cost to the respondent, and the actual information collection instruments.",
       "publishedAt": "2026-12-16",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25542/agency-information-collection-activities-revision-of-a-currently-approved-collection-request-for",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25542?publication_date=2026-12-16",
       "entities": [
@@ -3367,7 +3423,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed revision of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e., the time, effort, and resources used by the respondents to respond), the estimated cost to the respondent, and the actual information collection instruments.",
       "publishedAt": "2026-12-16",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25540/agency-information-collection-activities-revision-of-a-currently-approved-collection-immigration",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25540?publication_date=2026-12-16",
       "entities": [
@@ -3440,7 +3496,7 @@
       "summary": "We, the undersigned, recognize the importance of building lasting peace, cooperation, and prosperity across the South Caucasus and Central Asia, and between Asia and Europe. We honor the courage of Armenia and Azerbaijan in choosing peace, which has made this moment possible. We respect the sovereignty, independence, territorial integrity, and internationally recognized borders of each…",
       "publishedAt": "2026-12-15",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
       "sourceDataUrl": "https://www.whitehouse.gov/presidential-actions/feed/",
       "entities": [
@@ -3565,7 +3621,7 @@
       "summary": "The Department of Homeland Security proposes to amend its premium processing regulations to increase the integrity of USCIS' premium processing program. This rule proposes to require certain conditions be met before starting the premium processing timeframe; expand the scenarios under which the timeframe will stop and recommence; modify when the timeframe is satisfied or stopped; expand the circumstances under which USCIS may retain the premium processing fee; and extend the timeframe from 15 to 30 business days for petitions filed for aliens with extraordinary ability and outstanding professors and researchers.",
       "publishedAt": "2026-12-15",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25482?publication_date=2026-12-15",
       "entities": [
@@ -3692,7 +3748,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed extension of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e., the time, effort, and resources used by the respondents to respond), the estimated cost to the respondent, and the actual information collection instruments.",
       "publishedAt": "2026-12-15",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/15/2026-25507/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25507?publication_date=2026-12-15",
       "entities": [
@@ -3766,7 +3822,7 @@
       "summary": "Through this notice, the Department of Homeland Security (DHS) announces that the Secretary of Homeland Security (Secretary) is terminating the designation of Lebanon for Temporary Protected Status (TPS). The designation of Lebanon is set to expire on November 27, 2026. After reviewing country conditions and consulting with appropriate U.S. Government agencies, the Secretary determined that Lebanon no longer continues to meet the conditions for designation for TPS. The Secretary, therefore, is terminating the TPS designation of Lebanon as required by statute. This termination is effective February 12, 2027. After February 12, 2027, nationals of Lebanon (and aliens having no nationality who last habitually resided in Lebanon) who have been granted TPS under Lebanon's designation will no longer have TPS.",
       "publishedAt": "2026-12-14",
       "effectiveAt": "2027-02-12",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25329?publication_date=2026-12-14",
       "entities": [
@@ -4009,7 +4065,7 @@
       "summary": "The Secretary of Homeland Security, after consultation with the Secretary of Labor, is exercising time-limited Fiscal Year 2027 authority to issue up to, but not more than, 64,716 additional visas for the fiscal year. All of these supplemental visas will be available only to American businesses that are suffering or will suffer impending irreparable harm (i.e., permanent and severe financial loss), as attested by the employer. Additionally, they will be limited to nationals of designated countries. These supplemental visas will be distributed in three allocations based on the petitioner's start date of need through the end of the fiscal year.",
       "publishedAt": "2026-12-11",
       "effectiveAt": "2026-12-10",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25257?publication_date=2026-12-11",
       "entities": [
@@ -4179,7 +4235,7 @@
       "summary": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill with alien workers on a permanent or temporary basis through certain EB-2 and EB-3 employment-based immigrant visas via the Permanent Labor Certification (PERM) program or through H-1B, H-1B1, or E-3 nonimmigrant visas. Specifically, DOL is amending its regulations governing the PERM program and Labor Condition Applications (LCAs) to incorporate changes to the computation of wage levels under the Department's four-tier prevailing wage structure based on the Occupational Employment and Wage Statistics (OEWS) wage survey administered by the Department's Bureau of Labor Statistics (BLS). These amendments will align prevailing wages with the wages paid to similarly employed U.S. workers, strengthen program integrity by discouraging the replacement of U.S. workers, and help ensure U.S. workers' wages and working conditions will not be adversely affected by these visa programs.",
       "publishedAt": "2026-12-11",
       "effectiveAt": "2027-02-09",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25225?publication_date=2026-12-11",
       "entities": [
@@ -4531,7 +4587,7 @@
       "summary": "The Department of Homeland Security (\"DHS\") is terminating the Family Reunification Parole (\"FRP\") programs implemented in 2007, 2014, and 2023 (\"programs\") for aliens from Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras, and their immediate family members. This Federal Register notice replaces and supersedes the Federal Register notice by the same title published on December 15, 2025. This notice provides context and guidance to the public regarding the termination of these programs, termination of parole for aliens paroled under the FRP programs, and revocation of employment authorization based on parole under the FRP programs.",
       "publishedAt": "2026-12-11",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25224?publication_date=2026-12-11",
       "entities": [
@@ -4766,7 +4822,7 @@
       "summary": "AUTHORIZING THE GENERAL SERVICES ADMINISTRATION TO CONSTRUCT, MAINTAIN, AND OPERATE THE DOUGLAS COMMERCIAL LAND PORT OF ENTRY By virtue of the authority vested in me as President of the United States of America (the “President”), I hereby grant permission, subject to the conditions set forth herein, to the General Services Administration (the “permittee”), to construct,…",
       "publishedAt": "2026-12-11",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
       "sourceDataUrl": "https://www.whitehouse.gov/presidential-actions/feed/",
       "entities": [
@@ -4806,7 +4862,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed extension of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e., the time, effort, and resources used by the respondents to respond), the estimated cost to the respondent, and the actual information collection instruments.",
       "publishedAt": "2026-12-11",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/11/2026-25256/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-25256?publication_date=2026-12-11",
       "entities": [
@@ -4886,7 +4942,7 @@
       "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose. My Administration has achieved the largest reduction in violent crime ever recorded. By closing our border, supporting our Federal, State, and local law enforcement officers, and making the…",
       "publishedAt": "2026-12-10",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
       "sourceDataUrl": "https://www.whitehouse.gov/presidential-actions/feed/",
       "entities": [
@@ -4926,7 +4982,7 @@
       "summary": "Temporary Protected Status was always meant to be just that – temporary",
       "publishedAt": "2026-12-10",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-temporary-protected-status-for-lebanon",
       "entities": [
         {
@@ -5062,7 +5118,7 @@
       "summary": "Effective Dec. 11, 2026, as directed by President Trump’s January 2025 Executive Order on “Securing Our Borders,” the Department of Homeland Security (DHS) will terminate the Family Reunification Parole (FRP) loopholes for nationals of Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras.",
       "publishedAt": "2026-12-10",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-threats-to-national-security",
       "entities": [
         {
@@ -5215,7 +5271,7 @@
       "summary": "U.S. Citizenship and Immigration Services (USCIS) is updating policy guidance in the USCIS Policy Manual to clarify change of address requirements for aliens in the United States and penalties aliens face if they fail to comply. This guidance becomes effective January 8, 2027.",
       "publishedAt": "2026-12-09",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-ChangeOfAddress.pdf",
       "entities": [
         {
@@ -5265,7 +5321,7 @@
       "summary": "U.S. Citizenship and Immigration Services (USCIS) has updated policy guidance to clarify change-of-address reporting requirements for aliens in the United States and the consequences of failing to comply.",
       "publishedAt": "2026-12-09",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements",
       "entities": [
         {
@@ -5314,7 +5370,7 @@
       "summary": "U.S. Citizenship and Immigration Services (USCIS) is updating guidance in the USCIS Policy Manual to clarify how USCIS handles requests to replace USCIS-issued secure travel and identity documents.",
       "publishedAt": "2026-12-09",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-SecureDocs.pdf",
       "entities": [
         {
@@ -5377,7 +5433,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-09",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/09/2026-24995/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24995?publication_date=2026-12-09",
       "entities": [
@@ -5443,7 +5499,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-09",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/09/2026-24994/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24994?publication_date=2026-12-09",
       "entities": [
@@ -5517,7 +5573,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-09",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/09/2026-24992/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24992?publication_date=2026-12-09",
       "entities": [
@@ -5591,7 +5647,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-09",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/09/2026-24987/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24987?publication_date=2026-12-09",
       "entities": [
@@ -5664,7 +5720,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-12-09",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/09/2026-24986/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24986?publication_date=2026-12-09",
       "entities": [
@@ -5730,7 +5786,7 @@
       "summary": "The Criminal Division, Department of Justice (DOJ), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
       "publishedAt": "2026-12-09",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/09/2026-24973/agency-information-collection-activities-proposed-ecollection-ecomments-requested-new-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24973?publication_date=2026-12-09",
       "entities": [
@@ -5864,7 +5920,7 @@
       "summary": "The Executive Office for Immigration Review (EOIR), Department of Justice (DOJ), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
       "publishedAt": "2026-12-08",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/08/2026-24865/agency-information-collection-activities-proposed-collection-ecomments-requested-revision-and",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24865?publication_date=2026-12-08",
       "entities": [
@@ -5933,7 +5989,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed extension of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e., the time, effort, and resources used by the respondents to respond), the estimated cost to the respondent, and the actual information collection instruments.",
       "publishedAt": "2026-12-08",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/08/2026-24860/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24860?publication_date=2026-12-08",
       "entities": [
@@ -6007,7 +6063,7 @@
       "summary": "This rule updates the DHS practice for notifying the public of changes to travel authorization validity periods for travelers with approved travel authorization under the Visa Waiver Program (VWP)'s Electronic System for Travel Authorization (ESTA), which is administered by U.S. Customs and Border Protection (CBP). It provides that notice of any change to ESTA validity periods will be posted on the DHS VWP website. This change will allow DHS to announce updates more efficiently and expeditiously by removing the requirement to publish the change in the Federal Register and moving publication of changes from the CBP ESTA website to the DHS VWP website.",
       "publishedAt": "2026-12-07",
       "effectiveAt": "2026-12-07",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24768?publication_date=2026-12-07",
       "entities": [
@@ -6076,7 +6132,7 @@
       "summary": "The Department of Homeland Security, U.S. Customs and Border Protection (CBP) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). The information collection is published in the Federal Register to obtain comments from the public and affected agencies.",
       "publishedAt": "2026-12-07",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/07/2026-24766/agency-information-collection-activities-extension-application-to-pay-off-or-discharge-an-alien",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24766?publication_date=2026-12-07",
       "entities": [
@@ -6150,7 +6206,7 @@
       "summary": "The Department of State is seeking Office of Management and Budget (OMB) approval for the information collection described below. In accordance with the Paperwork Reduction Act of 1995, we are requesting comments on this collection from all interested individuals and organizations. The purpose of this notice is to allow 60 days for public comment preceding submission of the collection to OMB.",
       "publishedAt": "2026-12-07",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/07/2026-24739/60-day-notice-of-proposed-information-collection-ds-5544-report-visa-fraud-form",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24739?publication_date=2026-12-07",
       "entities": [
@@ -6258,7 +6314,7 @@
       "summary": "U.S. Attorney Michael DiGiacomo announced that Jacques Beaumont, 68, of Buffalo, and Wendy Lynn Harrison, 69, of Franklinville, were charged with voter fraud in separate criminal complaints. U.S. Citizenship and Immigration Services supported the investigation.",
       "publishedAt": "2026-12-04",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/news-releases/two-individuals-charged-in-separate-complaints-with-voter-fraud",
       "entities": [
         {
@@ -6307,7 +6363,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed extension of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e. the time, effort, and resources used by the respondents to respond), the estimated cost to the respondent, and the actual information collection instruments.",
       "publishedAt": "2026-12-03",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/12/03/2026-24450/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-24450?publication_date=2026-12-03",
       "entities": [
@@ -6503,7 +6559,7 @@
       "summary": "This final rule rescinds the analysis for determining employee or independent contractor status under the Fair Labor Standards Act (FLSA or Act) set forth in the Department of Labor's (Department) regulations and replaces it with an analysis similar to what it published in a final rule promulgated in 2021, with several modifications and enhancements. In addition, this final rule amends provisions in the Department's regulations implementing the Family and Medical Leave Act (FMLA) and Migrant and Seasonal Agricultural Worker Protection Act (MSPA) to provide that employee or independent contractor status under those laws should be determined using the Department's FLSA analysis, as the FMLA and MSPA both incorporate the FLSA's scope of employment.",
       "publishedAt": "2026-11-23",
       "effectiveAt": "2027-01-22",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-23777?publication_date=2026-11-23",
       "entities": [
@@ -6616,7 +6672,7 @@
       "summary": "U.S. Citizenship and Immigration Services (USCIS) is updating policy guidance in the USCIS Policy Manual to address policy changes to Special Immigrant Juvenile (SIJ) based adjustment of status adjudications. The updates aim to ensure that all applicants who adjust status as an SIJ merit a favorable exercise of discretion, in addition to meeting all other eligibility requirements.",
       "publishedAt": "2026-11-20",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261120-SIJAdjustment.pdf",
       "entities": [
         {
@@ -6679,7 +6735,7 @@
       "summary": "U.S. Citizenship and Immigration Services (USCIS) is issuing policy guidance in the USCIS Policy Manual to address policy changes to the Special Immigrant Juvenile (SIJ) content to ensure it more accurately reflects Congress’ intent and plain language provided in the SIJ statute.",
       "publishedAt": "2026-11-20",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261120-SIJIntegrity.pdf",
       "entities": [
         {
@@ -6736,7 +6792,7 @@
       "summary": "The Transportation Security Administration (TSA) invites public comment on one currently approved Information Collection Request (ICR), Office of Management and Budget (OMB) control number 1652-0021, abstracted below, that we will submit to OMB for an extension, in compliance with the Paperwork Reduction Act (PRA). The ICR describes the nature of the information collection and its expected burden. The collection supports security threat assessments for aliens (\"candidates\") seeking flight training from Federal Aviation Administration (FAA)-certified providers, ensuring they do not pose a threat to aviation or national security. Flight training providers must also conduct and maintain records of security awareness training.",
       "publishedAt": "2026-11-20",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/11/20/2026-23635/extension-of-agency-information-collection-activity-under-omb-review-flight-training-security",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-23635?publication_date=2026-11-20",
       "entities": [
@@ -6771,15 +6827,7 @@
         "completeness": "unspecified",
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-23635.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/11/20/2026-23635.txt",
-        "contentHash": "sha256:dc4cedd3bb8018b10db6726da7f0525bf41f22f09edc4422e2ca1d7b345f3d7f",
-        "characters": 4896,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "eoir_precedents:30-in-dec-241",
@@ -6844,7 +6892,7 @@
       "summary": "The Department of Labor (Department or DOL) proposes to amend its regulations regarding the certification of job opportunities offered by employers seeking to employ aliens on a permanent basis in the United States. This Notice of Proposed Rulemaking (NPRM or proposed rule) strengthens the standards by which the Department receives and reviews employers' applications for permanent labor certification and improves the integrity of the overall employment-based immigrant visa program to more effectively protect the wages and job opportunities of U.S. workers similarly employed in the United States. Among the issues addressed in this proposed rule are eliminating further administration of Schedule A, which exempts certain job opportunities from the statutorily required labor market test; strengthening the minimum standards of recruitment to ensure all employers seeking labor certification access the broadest pool of high-quality U.S. workers using the latest technologies and methods; enhancing safeguards for U.S. workers impacted by layoffs, including those laid off by employers using third-party staffing companies and establishing standards for employers to report layoffs; expanding requirements for employers to provide U.S. workers with notice of filing (NOF) applications for permanent labor certification; improving employer compliance with program requirements and consideration of qualified U.S. workers that is comparable to job opportunities for which permanent labor certification is not required; and codifying the Department's practice of electronically receiving, processing, and issuing final determinations on employer requests for prevailing wages and permanent labor certifications. The changes in this proposed rule are consistent with the Secretary of Labor's (Secretary) statutory responsibilities to certify that there are not sufficient workers in the United States who are able, willing, qualified, and available to fill the petitioning employer's job opportunity at the time of application for a visa and admission to the United States, and that the employment of such alien will not adversely affect the wages and working conditions of similarly employed workers in the United States.",
       "publishedAt": "2026-11-17",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-23370?publication_date=2026-11-17",
       "entities": [
@@ -6863,52 +6911,8 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:eb-2",
-            "basis": "stated",
-            "evidence": "…provisions of the INA.\\5\\ The INA provides one exception, which applies only to certain aliens eligible for the EB-2 visa classification.",
-            "method": "derived_high_confidence",
-            "confidence": 0.9
-          },
-          {
-            "entityId": "visa:eb-3",
-            "basis": "stated",
-            "evidence": "Section 1153(b)(3) governs the EB-3 classification of immigrant work visas granted to aliens who are either ``skilled workers,'' ``professionals,'' or ``other'' (unskilled) workers, as defined by the statute.",
-            "method": "derived_high_confidence",
-            "confidence": 0.9
-          }
-        ],
-        "forms": [
-          {
-            "entityId": "form:i-140",
-            "basis": "stated",
-            "evidence": "…certification applications and resulting certifications; established a 180-day validity period for the use of approved labor certifications filed in connection with an I-140 Immigrant Petition with USCIS; prohibited the sale, barter or purchase of permanent labor certifications and applications;…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:eta-9089",
-            "basis": "stated",
-            "evidence": "…domestic labor market for qualified U.S. workers, and post a NOF to employees before submitting an Application for Permanent Employment Certification (the current Form ETA-9089) to OFLC for review and processing. A request for a PWD, which is collected through the Application for Prevailing Wage…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:eta-9141",
-            "basis": "stated",
-            "evidence": "…Form ETA-9089) to OFLC for review and processing. A request for a PWD, which is collected through the Application for Prevailing Wage Determination (the current Form ETA-9141), enables OFLC to review the duties, requirements, and worksite location(s) of the job opportunity and provide the employer…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:eta-750a",
-            "basis": "stated",
-            "evidence": "…form number, or its associated appendices and related information collections. --------------------------------------------------------------------------- \\36\\ Forms ETA-750A and ETA-750B were used to process professional athlete applications and National Interest Waiver applications, prior to the…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "visaCategories": [],
+        "forms": [],
         "processes": [
           {
             "entityId": "process:labor-certification",
@@ -6928,25 +6932,13 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "exhaustive",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "…worker for an immigrant visa under the EB-2 or EB-3 preference categories generally must file a visa petition with the Department of Homeland Security (DHS) on the alien's behalf, and the petition must include a labor certification from the Secretary.\\4\\ Further, the Department of State (DOS) may not issue a visa unless the Secretary has issued a labor certification in conformity with the…",
-          "effectiveFrom": null
-        }
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "limitations": [
         "This is a PROPOSED rule. It is not in force, may change before finalisation, and may never be finalised."
-      ],
-      "sourceDocument": {
-        "file": "federal_register_2026-23370.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/11/17/2026-23370.txt",
-        "contentHash": "sha256:8ab17eba7170435ac437a525752948373e1e3d559df2ed12ba51e361ca23eb51",
-        "characters": 192850,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      ]
     },
     {
       "id": "federal_register:2026-23320",
@@ -6958,7 +6950,7 @@
       "summary": "In February 2026, the Department issued an interim final rule (\"IFR\"), effective March 9, 2026, to streamline Board of Immigration Appeals (\"Board\" or \"BIA\") procedures. The IFR's comment period closed on April 8, 2026. In this final rule, the Department responds to comments received and finalizes the IFR with minor changes.",
       "publishedAt": "2026-11-17",
       "effectiveAt": "2026-12-17",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/11/17/2026-23320/appellate-procedures-for-the-board-of-immigration-appeals",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-23320?publication_date=2026-11-17",
       "entities": [
@@ -6983,15 +6975,7 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:asylum",
-            "basis": "stated",
-            "evidence": "Other than the narrow exception for certain cases involving asylum applications, the Department intended for the 10-day appeal deadline to apply to all appeals, including appeals from decisions of an adjudicating official in practitioner discipline cases.",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "visaCategories": [],
         "forms": [],
         "processes": [],
         "agencies": [
@@ -7009,22 +6993,10 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "The IFR explained that this language ``would not change any existing understandings regarding when a removal order becomes final or when a petition for review must be filed.'' 91 FR 5271.",
-          "effectiveFrom": "2026-12-17"
-        }
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-23320.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/11/17/2026-23320.txt",
-        "contentHash": "sha256:ecb1dd646f31ee2b5024012df684e1d7a18757ff0ee2d92dac1e1ef0cd181209",
-        "characters": 193012,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "cbp_encounters:fy2026-sep",
@@ -7352,7 +7324,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-11-02",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/11/02/2026-22320/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-22320?publication_date=2026-11-02",
       "entities": [
@@ -7378,22 +7350,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:g-1190",
-            "basis": "stated",
-            "evidence": "…number of respondents and the amount of time estimated for an average respondent to respond: The estimated total number of respondents for the information collection Form G-1190 is 2,500 and the estimated hour burden per response is 0.083 hours. The estimated total number of respondents for the…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:g-1515",
-            "basis": "stated",
-            "evidence": "…collection Form G-1190 is 2,500 and the estimated hour burden per response is 0.083 hours. The estimated total number of respondents for the information collection Form G-1515 is 1,200 and the estimated hour burden per response is responses is 0.166 hours. (6) An estimate of the total public…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -7413,15 +7370,7 @@
         "completeness": "unspecified",
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-22320.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/11/02/2026-22320.txt",
-        "contentHash": "sha256:29cf3f5dcbc906f13ea243d17b718697427173c22f80e59acbb79ed274642653",
-        "characters": 6511,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "eoir_precedents:30-in-dec-212",
@@ -7492,7 +7441,7 @@
       "summary": "The Department of Labor (DOL) is submitting this Wage and Hour Division (WHD)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
       "publishedAt": "2026-10-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/30/2026-22212/agency-information-collection-activities-submission-for-omb-review-comment-request-housing-occupancy",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-22212?publication_date=2026-10-30",
       "entities": [
@@ -7527,15 +7476,7 @@
         "completeness": "unspecified",
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-22212.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22212.txt",
-        "contentHash": "sha256:a3cecb2230580483c2f5c193fc112ffef5fda2568a61ef1cbc41104bfa6f3412",
-        "characters": 5606,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "federal_register:2026-22139",
@@ -7547,7 +7488,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-10-30",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/30/2026-22139/agency-information-collection-activities-new-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-22139?publication_date=2026-10-30",
       "entities": [
@@ -7573,15 +7514,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-936",
-            "basis": "stated",
-            "evidence": "…Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or households. USCIS will use the information collected on Form I-936 to discretionarily determine whether applicant or beneficiary may file a paper benefit request based on a claim that…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -7601,15 +7534,7 @@
         "completeness": "unspecified",
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-22139.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22139.txt",
-        "contentHash": "sha256:7e5e8be5ddf2d586e85dafda63200a24e1345109d9f04204b7608397f1d57b62",
-        "characters": 6605,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "eoir_precedents:30-in-dec-207",
@@ -7787,7 +7712,7 @@
       "summary": "Under the leadership of President Donald J. Trump and Secretary of Homeland Security Markwayne Mullin, U.S. Citizenship and Immigration Services is delivering on the Administration’s agenda and putting the American people first.",
       "publishedAt": "2026-10-29",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/news-releases/under-president-trumps-leadership-uscis-takes-unprecedented-22-million-enforcement-actions",
       "entities": [
         {
@@ -7956,7 +7881,7 @@
       "publishedAt": "2026-10-28",
       "dataThrough": "2026-10-22",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.justice.gov/eoir/workload-and-adjudication-statistics",
       "sourceDataUrl": "https://www.justice.gov/eoir/media/1344791/dl?inline",
       "entities": [
@@ -8007,7 +7932,7 @@
       "summary": "U.S. Citizenship and Immigration Services (USCIS) is revising guidance in the USCIS Policy Manual regarding filing fees for L-1 petitions and the regulatory changes made by the 9-11 Response and Biometric Entry-Exit Fee for H-1B and L-1 Visas final rule (9-11 Biometric Fee final rule).",
       "publishedAt": "2026-10-27",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261027-IntracompanyTransfereeFees.pdf",
       "entities": [
         {
@@ -8137,7 +8062,7 @@
       "summary": "This notice announces the decision of the Secretary of Homeland Security (Secretary) to suspend the Commonwealth of the Northern Mariana Islands (CNMI) Economic Vitality & Security Travel Authorization Program (EVS-TAP). EVS-TAP allows prescreened nationals of the People's Republic of China (PRC) to travel to the CNMI without a visa for temporary visits under specified conditions. Pursuant to the Immigration and Nationality Act and Department of Homeland Security (DHS) regulations, the Secretary has broad authority to suspend the program for good cause, including threats to national security, law enforcement interests, and immigration enforcement. The Secretary has determined that there is good cause to suspend EVS-TAP, while DHS, in consultation with the Secretary of State and the Secretary of the Interior, evaluates the program.",
       "publishedAt": "2026-10-27",
       "effectiveAt": "2026-10-30",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/27/2026-21880/suspension-of-the-commonwealth-of-the-northern-mariana-islands-cnmi-economic-vitality-and-security",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-21880?publication_date=2026-10-27",
       "entities": [
@@ -8165,7 +8090,7 @@
           {
             "entityId": "country:china",
             "basis": "stated",
-            "evidence": "…https://www.justice.gov/usao-gu/pr/prc-citizen-sentenced-conspiring-transport-illegal-aliens-guam , last accessed: Sept. 30, 2026. \\6\\ The Department of Justice, Citizen from the People's Republic of China Sentenced for Conspiracy to Transport Illegal Aliens, Feb. 25, 2025.…",
+            "evidence": "EVS-TAP allows prescreened nationals of the People's Republic of China (PRC) to travel to the CNMI without a visa for temporary visits under specified conditions.",
             "method": "derived_high_confidence",
             "relation": "nationals_of",
             "confidence": 0.9
@@ -8184,22 +8109,9 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Background Generally, under the Immigration and Nationality Act (INA), 8 U.S.C. 1101 et. seq., aliens seeking admission to the United States, including nonimmigrants visiting temporarily for business or pleasure, must obtain a visa before traveling to the United States.",
-          "effectiveFrom": "2026-10-30"
-        }
+        "completeness": "partial"
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-21880.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/27/2026-21880.txt",
-        "contentHash": "sha256:d4641115c3d2033e3e9032b7ebd715830d8ec54e9198219f5368d522806b2fa0",
-        "characters": 21885,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "uscis_newsroom:29b535d3-d82d-407f-b105-ca2404775a02",
@@ -8211,7 +8123,7 @@
       "summary": "On Sept. 28, 2026, the U.S. District Court for the District of Massachusetts issued an order requiring DHS to remediate certain adverse consequences for the class of aliens paroled into the United States after scheduling an appointment through the CBP One mobile app, and whose parole was terminated by the federal government via mass email in April 2025. Sileiri Doe v. DHS, 1:25-cv-12245-ADB (D. Mass).",
       "publishedAt": "2026-10-26",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/alerts/litigation-related-update-sileiri-doe-class-members-may-request-reopening-or-reconsideration-of-an",
       "entities": [
         {
@@ -8331,7 +8243,7 @@
       "summary": "The Executive Office for Immigration Review (EOIR), Department of Justice (DOJ), will be submitting the following information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995. The proposed information collection was previously published in the Federal Register on August 20, 2026, 91 FR 53897, allowing a 60- day comment period.",
       "publishedAt": "2026-10-26",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/26/2026-21775/agency-information-collection-activities-proposed-collection-ecomments-requested-revision-of-a",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-21775?publication_date=2026-10-26",
       "entities": [
@@ -8387,15 +8299,7 @@
         "completeness": "unspecified",
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-21775.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/26/2026-21775.txt",
-        "contentHash": "sha256:0808de5a0fc686e2223dc5d47d567286caa412bc99df4b67bf9afdd47c27fd57",
-        "characters": 9438,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "federal_register:2026-21698",
@@ -8407,7 +8311,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed extension of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e. the time, effort, and resources used by the respondents to respond), the estimated cost to the respondent, and the actual information collection instruments.",
       "publishedAt": "2026-10-23",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/23/2026-21698/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-21698?publication_date=2026-10-23",
       "entities": [
@@ -8432,31 +8336,8 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:eb-2",
-            "basis": "stated",
-            "evidence": "The Physicians National Interest Waiver will be used to notify foreign physician applicants of the medical service requirements for national interest waiver physicians applying for adjustment of status.",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
-        "forms": [
-          {
-            "entityId": "form:i-140",
-            "basis": "stated",
-            "evidence": "…used if you are an employment-based applicant for adjustment of status who is filing or has previously filed a Form I-485 as the principal beneficiary of a valid Form I-140 in an employment-based immigrant visa category that requires a job offer, and you now seek, in connection with your Form I-…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-485",
-            "basis": "stated",
-            "evidence": "…Without Change, of a Currently Approved Collection. (2) Title of the Form/Collection: Application to Register Permanent Residence or Adjust Status; Supplement A to Form I-485, Adjustment of Status Under Section 245(i); Supplement J, Confirmation of Bona Fide Offer or Request for Job Portability…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "visaCategories": [],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -8473,17 +8354,10 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial"
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-21698.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/23/2026-21698.txt",
-        "contentHash": "sha256:1b2b0943ca41e4b0fe71f1cc7a34d81eec92ff2347d1b236e1aa1d0abc54551f",
-        "characters": 7878,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "federal_register:2026-21684",
@@ -8495,7 +8369,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed revision of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e., the time, effort, and resources used by the respondents to respond), the estimated cost to the respondent, and the actual information collection instruments.",
       "publishedAt": "2026-10-23",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/23/2026-21684/agency-information-collection-activities-revision-of-a-currently-approved-collection-application-for",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-21684?publication_date=2026-10-23",
       "entities": [
@@ -8520,31 +8394,8 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:daca",
-            "basis": "stated",
-            "evidence": "Certain individuals, principally lawful permanent residents, conditional permanent residents, refugees, asylees, applicants for adjustment of status, noncitizens with pending Temporary Protected Status (TPS) applications and granted TPS, eligible recipients of Deferred Action for Childhood Arrivals (DACA),…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "visa:tps",
-            "basis": "stated",
-            "evidence": "Certain individuals, principally lawful permanent residents, conditional permanent residents, refugees, asylees, applicants for adjustment of status, noncitizens with pending Temporary Protected Status (TPS) applications and granted TPS, eligible recipients of Deferred Action for Childhood Arrivals (DACA),…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
-        "forms": [
-          {
-            "entityId": "form:i-131",
-            "basis": "stated",
-            "evidence": "…Travel Documents, Parole Documents, and Arrival/Departure Records. (3) Agency form number, if any, and the applicable component of the DHS sponsoring the collection: Form I-131; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "visaCategories": [],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -8561,17 +8412,10 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial"
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-21684.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/23/2026-21684.txt",
-        "contentHash": "sha256:956d3173cfe8839bcd9edae50b0d5197d2d9df7f01d6180985c6bf0c03711c77",
-        "characters": 7476,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "federal_register:2026-21683",
@@ -8583,7 +8427,7 @@
       "summary": "In accordance with the Paperwork Reduction Act (PRA) of 1995 the Department of Homeland Security (DHS), U.S. Immigration and Customs Enforcement (ICE) will submit the following Information Collection Request (ICR) to the Office of Management and Budget (OMB) for review and clearance. This information collection was previously published in the Federal Register on December 15, 2025, allowing for a 60-day comment period. In the 60-day notice, the burden hours on the public were stated incorrectly. Those have now been changed to the correct values. ICE received several comments which have been addressed in the supporting statement available on www.reginfo.gov/public/do/PRAMain. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-10-23",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/23/2026-21683/agency-information-collection-activities-extension-of-a-currently-approved-collection-electronic",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-21683?publication_date=2026-10-23",
       "entities": [
@@ -8629,15 +8473,7 @@
         "completeness": "unspecified",
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-21683.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/23/2026-21683.txt",
-        "contentHash": "sha256:2a5a050fbf760e35e252dc2bc247538db80fb2dd3d55610c566c560019e96100",
-        "characters": 4908,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "federal_register:2026-21682",
@@ -8649,7 +8485,7 @@
       "summary": "The Department of Homeland Security will submit the following Information Collection Request (ICR) to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995 (Pub. L. 104-13, 44 U.S.C. Chapter 35). DHS previously published this information collection request (ICR) in the Federal Register on June 11, 2026 for a 60-day public comment period. 2 comments were received by DHS. These comments have been addressed in the Supporting Statement available on www.reginfo.gov/public/do/ PRAMain. The purpose of this notice is to allow an additional 30-days for public comments. As a correction, the previous 60 Day notice was posted with the incorrect docket number ICEB-2019-0003. This has been corrected.",
       "publishedAt": "2026-10-23",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/23/2026-21682/agency-information-collection-activities-sevp-generic-clearance-for-the-collection-of-qualitative",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-21682?publication_date=2026-10-23",
       "entities": [
@@ -8695,15 +8531,7 @@
         "completeness": "unspecified",
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-21682.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/23/2026-21682.txt",
-        "contentHash": "sha256:38a6abe694c295ea7eb53e12f810b59396c668e82c5168535a5054be8d9d8621",
-        "characters": 4930,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "federal_register:2026-21662",
@@ -8715,7 +8543,7 @@
       "summary": "The Department of State has submitted the information collections described below to the Office of Management and Budget (OMB) for approval. In accordance with the Paperwork Reduction Act of 1995, we are requesting comments on these collections from all interested individuals and organizations. The purpose of this Notice is to allow 60 days for public comment.",
       "publishedAt": "2026-10-23",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/23/2026-21662/60-day-notice-of-proposed-information-collection-two-2-passport-services-information-collections",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-21662?publication_date=2026-10-23",
       "entities": [
@@ -8750,15 +8578,7 @@
         "completeness": "unspecified",
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-21662.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/23/2026-21662.txt",
-        "contentHash": "sha256:bf213987532e4f50dd86b4f2393a60f53d32ae4fb00852163e0980769d889f1a",
-        "characters": 6495,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "uscis_policy_manual:2026-10-23-definition-of-day-for-purposes-of-filing-deadlines",
@@ -8770,7 +8590,7 @@
       "summary": "This technical update incorporates into Volume 1 the policy guidance that U.S. Citizenship and Immigration Services (USCIS) announced on September 23, 2026 clarifying how USCIS applies the regulatory definition of “day” to filing deadlines. This policy became effective October 23, 2026.",
       "publishedAt": "2026-10-23",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/policy-manual/updates",
       "entities": [
         {
@@ -8881,7 +8701,7 @@
       "summary": "U.S. Citizenship and Immigration Services assisted an investigation that resulted in charges against two Canadian aliens residing in eastern Idaho for unlawfully voting in the 2022 general election.",
       "publishedAt": "2026-10-22",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/news-releases/aliens-in-idaho-charged-for-illegal-voting",
       "entities": [
         {
@@ -8983,7 +8803,7 @@
       "summary": "U.S. Citizenship and Immigration Services assisted with the investigation that resulted in charges against Jingming Chen, 31 of Quincy, Massachusetts, for conspiracy to commit marriage fraud and immigration document fraud.",
       "publishedAt": "2026-10-19",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/news-releases/massachusetts-man-charged-for-his-role-in-marriage-and-immigration-document-fraud",
       "entities": [
         {
@@ -9143,7 +8963,7 @@
       "summary": "In the Notice section of today's Federal Register, the Executive Office for Immigration Review (EOIR), a component within the United States Department of Justice (DOJ or Department), has published a notice of a new system of records titled \"Fraud and Abuse Prevention Program Records\" and numbered JUSTICE/EOIR-006. This system of records is exempt from U.S.C. 552a(c)(3) and (d) pursuant to 5 U.S.C. 552a (k)(2). EOIR proposes to exempt this system of records from certain provisions of the Privacy Act in order to protect law enforcement sensitive materials maintained in the system. For the reasons provided below, the Department proposes to amend its Privacy Act regulations by exempting records in this system from certain provisions of the Privacy Act. Public comment is invited.",
       "publishedAt": "2026-10-15",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/15/2026-21063/privacy-act-of-1974-implementation",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-21063?publication_date=2026-10-15",
       "entities": [
@@ -9187,15 +9007,7 @@
       "reviewStatus": "auto",
       "limitations": [
         "This is a PROPOSED rule. It is not in force, may change before finalisation, and may never be finalised."
-      ],
-      "sourceDocument": {
-        "file": "federal_register_2026-21063.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/15/2026-21063.txt",
-        "contentHash": "sha256:86ec5cfa67690e171c700996c8e85246cdb706cbca61c649c4f3c7a36c9d7429",
-        "characters": 17360,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      ]
     },
     {
       "id": "federal_register:2026-21062",
@@ -9207,7 +9019,7 @@
       "summary": "Pursuant to the Privacy Act of 1974 and Office of Management and Budget (OMB) Circular No. A-108, notice is hereby given that the Executive Office for Immigration Review (EOIR), a component within the United States Department of Justice (DOJ or Department), proposes to develop a new system of records notice titled \"Fraud and Abuse Prevention Program Records,\" and numbered JUSTICE/EOIR-006. This system of records assists the EOIR Fraud and Abuse Prevention Program (Fraud Program) in receiving, tracking, and managing complaints of suspected immigration fraud, abuse, and unauthorized practice of immigration law, and in referring complaints to Federal, state, and local law enforcement and disciplinary authorities when appropriate. Fraud Program records were previously included within a different system of records, JUSTICE/EOIR-001. See 69 FR 16179 (May 11, 2004). However, JUSTICE/EOIR-001 was recently modified and now only partially covers Fraud Program records. See JUSTICE/EOIR-001, Adjudication and Appeal Records of the Office of the Chief Immigration Judge and Board of Immigration Appeals, 90 FR 42265 (Aug. 29, 2025). Accordingly, EOIR proposes to establish a new system of records encompassing all Fraud Program records.",
       "publishedAt": "2026-10-15",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/15/2026-21062/privacy-act-of-1974-systems-of-records",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-21062?publication_date=2026-10-15",
       "entities": [
@@ -9233,15 +9045,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:eoir-59",
-            "basis": "stated",
-            "evidence": "…place of birth. The request must be signed and either notarized or submitted under penalty of perjury. Although no specific form is required, individuals may use Form EOIR-59, Certification and Release of Records, available at https://www.justice.gov/eoir/eoir-forms . More information regarding…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9254,22 +9058,9 @@
         "universities": [],
         "states": [],
         "completeness": "unspecified",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "The request must be signed and either notarized or submitted under penalty of perjury.",
-          "effectiveFrom": null
-        },
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-21062.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/15/2026-21062.txt",
-        "contentHash": "sha256:d69fddc2fed630144aa6116ad51a90eb83f27c1013d6efd0629f0c11287ee90c",
-        "characters": 25306,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "federal_register:2026-20956",
@@ -9281,7 +9072,7 @@
       "summary": "This interim final rule (IFR) amends Department of Homeland Security (DHS) regulations to expedite termination of refugee status when DHS determines an alien was not a refugee within the meaning of section 101(a)(42) of the Immigration and Nationality Act at the time of admission to the United States. The response period to a Notice of Intent to Terminate (NOIT) is reduced from thirty to ten days. These changes aim to restore integrity to the immigration system, mitigate risks to national security and public safety, and prevent fraud and exploitation.",
       "publishedAt": "2026-10-14",
       "effectiveAt": "2026-10-14",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/14/2026-20956/removing-30-day-refugee-termination-notice",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-20956?publication_date=2026-10-14",
       "entities": [
@@ -9309,29 +9100,7 @@
             "confidence": 0.9
           }
         ],
-        "forms": [
-          {
-            "entityId": "form:i-485",
-            "basis": "stated",
-            "evidence": "…Determination No. 2020-02, 84 FR 65535 (Nov. 1, 2019). See also DHS, U.S. Citizenship and Immigration Services, Office of Performance and Quality Refugee Arrival and I-485 Applications to Register Permanent Residence or Adjust Status (data queried Feb. 2026). Department of State, Bureau of…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-590",
-            "basis": "stated",
-            "evidence": "…post-USCIS interview support, and facilitates the Priority 1 referrals to the USRAP process. After an alien is determined to have access to the USRAP, they may file a Form I-590, Registration for Classification as Refugee.\\10\\ Applications for refugee classification are primarily processed…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-730",
-            "basis": "stated",
-            "evidence": "…6, 1997). Other minor changes included renumbering from 207.8 to 207.9 and including updated DHS service procedures. Procedures for Filing a Derivative Petition (Form I-730) for a Spouse and Unmarried Children of a Refugee/Asylee, 63 FR 3792 (Jan. 27, 1998); Immigration Benefits Business…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9343,22 +9112,9 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "In order to be eligible for refugee status, principal applicants must meet the requirements of the refugee definition in INA 101(a)(42), 8 U.S.C. 1101(a)(42), must be admissible to the United States, and must qualify under one of the designated USRAP processing priorities.\\17\\ USCIS may in turn terminate a derivative refugee's status if the principal's status is terminated.\\18\\…",
-          "effectiveFrom": "2026-10-14"
-        }
+        "completeness": "partial"
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-20956.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/14/2026-20956.txt",
-        "contentHash": "sha256:dff82adbf5818ff8be06cad117223d20834dcc22852e16be53c9fe510203447a",
-        "characters": 121877,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "federal_register:2026-21024",
@@ -9370,7 +9126,7 @@
       "summary": "On June 27, 2025, the Departments issued an interim final rule (\"IFR\") to streamline assessment of civil penalties under the Immigration and Nationality Act (\"INA\") for aliens who fail to depart during a voluntary departure period, willfully fail or refuse to depart after a final removal order and certain other proscribed activities, or are apprehended while improperly entering or attempting to enter the United States. This final rule addresses comments and finalizes the IFR with one change: it permits acceptance of a late-filed appeal based on documented mail delivery delays that ICE finds were beyond the alien's control.",
       "publishedAt": "2026-10-14",
       "effectiveAt": "2026-10-14",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/14/2026-21024/imposition-and-collection-of-civil-penalties-for-certain-immigration-related-violations",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-21024?publication_date=2026-10-14",
       "entities": [
@@ -9401,31 +9157,8 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:tps",
-            "basis": "stated",
-            "evidence": "The commenter asserted that the application is not broadly accessible to all aliens subject to civil monetary penalties under the IFR but is limited to aliens who entered at or between a port of entry, those who arrived under a parole program, and those whose Temporary Protected Status had been terminated.",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "visa:asylum",
-            "basis": "stated",
-            "evidence": "Aliens who present themselves at a port of entry to seek asylum or other related protection are not subject to civil penalties under this rule. 3.",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
-        "forms": [
-          {
-            "entityId": "form:i-213",
-            "basis": "stated",
-            "evidence": "…encounter provides the only fact necessary to impose these penalties. Additionally, when USBP agents apprehend an alien entering unlawfully, the agents prepare a Form I-213, Record of Deportable/Inadmissible Alien, which documents the apprehension and is sufficient to demonstrate liability for…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "visaCategories": [],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9447,22 +9180,10 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "partial",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Under the IFR, an alien must file a notice of appeal within 15 business days of service of the initial decision and order. 8 CFR 281.1(e)(1).",
-          "effectiveFrom": "2026-10-14"
-        }
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-21024.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/14/2026-21024.txt",
-        "contentHash": "sha256:c63a5ca06350d324b4c750fed3839594861b7c3fa0f5a5932360e2c8db552d45",
-        "characters": 194430,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "federal_register:2026-20955",
@@ -9474,7 +9195,7 @@
       "summary": "On October 30, 2025, DHS published an interim final rule (IFR) that amended DHS regulations to end the practice of automatically extending the validity of employment authorization documents (Forms I- 766 or EADs) for aliens who have timely filed an application to renew their EAD in certain employment authorization categories. This final rule responds to comments received on the IFR and reaffirms and finalizes the provisions of the IFR. Ending the automatic extension of EADs enhances benefit integrity and prioritizes the proper vetting and screening of aliens before granting a new period of employment authorization and/or a new EAD.",
       "publishedAt": "2026-10-14",
       "effectiveAt": "2026-10-14",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/14/2026-20955/removal-of-automatic-extensions-for-certain-employment-authorization-documents",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-20955?publication_date=2026-10-14",
       "entities": [
@@ -9493,73 +9214,8 @@
       ],
       "impact": {
         "countries": [],
-        "visaCategories": [
-          {
-            "entityId": "visa:tps",
-            "basis": "stated",
-            "evidence": "Section 244(a)(1)(B) of the INA, 8 U.S.C. 1254a(a)(1)(B), which states that the Secretary shall authorize employment and provide evidence of employment authorization for aliens who have been granted Temporary Protected Status;",
-            "method": "derived_high_confidence",
-            "confidence": 0.9
-          },
-          {
-            "entityId": "visa:refugee",
-            "basis": "stated",
-            "evidence": "DHS recognizes that aliens who are granted asylum or refugee status are authorized employment incident to their asylum or refugee status.",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "visa:asylum",
-            "basis": "stated",
-            "evidence": "Preap, 586 U.S. 392, 397 n.2 (2019). --------------------------------------------------------------------------- Section 208(d)(2) of the INA, 8 U.S.C. 1158(d)(2), which provides the Secretary with authority to grant employment authorization, in his or her discretion, to applicants for asylum if 180 days have passed…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
-        "forms": [
-          {
-            "entityId": "form:i-9",
-            "basis": "stated",
-            "evidence": "…--------------------------------------------------------------------------- USCIS updated the web page on the USCIS website with the appropriate information.\\21\\ USCIS also updated I-9 Central on the USCIS website and the Handbook for Employers, M-274, to provide employers and employees with…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-94",
-            "basis": "stated",
-            "evidence": "…--------------------------------------------------------------------------- \\15\\ In this case, the new status expiration date is the date stated on the alien's Form I-94, Arrival Departure document. \\16\\ An L-2 can still have other evidence of documentation of employment authorization, such as a…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-485",
-            "basis": "stated",
-            "evidence": "…and correct. --------------------------------------------------------------------------- For example, an alien with a pending adjustment of status application (Form I-485) has an EAD that expires on May 30, 2026. The alien's adjustment of status application has not been adjudicated and continues…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-765",
-            "basis": "stated",
-            "evidence": "…--------------------------------------------------------------------------- \\9\\ See 87 FR 26614, 26617-26 (May 4, 2022) (identifying USCIS' precarious fiscal status, the COVID-19 public health emergency, and dramatic increases in Form I-765 filings); see also 89 FR 24628, 24634-40 (Apr. 8, 2024)…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-766",
-            "basis": "stated",
-            "evidence": "…reaffirms and finalizes changes made by the IFR to DHS regulations to end the practice of automatically extending the validity of employment authorization documents (Forms I-766 or EADs) for aliens who have timely filed an application to renew their EAD in certain employment authorization…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-797c",
-            "basis": "stated",
-            "evidence": "…(``facially expired'') is considered unexpired under this rule for up to 540 days from the expiration date on the front of the EAD when combined with a Notice of Action (Form I-797C) indicating timely filing (that is, the receipt notice for the Form I-765 issued by USCIS has a receipt date that is…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "visaCategories": [],
+        "forms": [],
         "processes": [
           {
             "entityId": "process:employment-authorization",
@@ -9579,22 +9235,10 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "exhaustive",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Rather, the INA makes clear that aliens, to lawfully work in the United States, must be so authorized by law or a grant of employment authorization by the Secretary.",
-          "effectiveFrom": "2026-10-14"
-        }
+        "completeness": "unspecified",
+        "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-20955.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/14/2026-20955.txt",
-        "contentHash": "sha256:95079e9355c044b8e4b29c131268081245c9525d44125944ba104205d1261b9e",
-        "characters": 193164,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "federal_register:2026-20941",
@@ -9606,7 +9250,7 @@
       "summary": "The U.S. Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS), proposes to remove 8 CFR 214.1(c)(5), which generally provides that USCIS gives deference to a prior approval involving the same facts when adjudicating a request to extend a petition for an alien's employment or stay. This change would better align DHS regulations with the statute, which places the burden of proving eligibility for all immigration benefits on the petitioner, applicant, or beneficiary; strengthen adjudicatory review; and support agency priorities to improve the integrity of the immigration system and better protect the interests of U.S. workers.",
       "publishedAt": "2026-10-14",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/14/2026-20941/removing-deference-to-prior-uscis-determinations-of-eligibility",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-20941?publication_date=2026-10-14",
       "entities": [
@@ -9632,22 +9276,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-129",
-            "basis": "stated",
-            "evidence": "…instructs USCIS officers to give deference to a prior determination of a petitioner's, applicant's, or beneficiary's eligibility when adjudicating a request filed on Form I-129, Petition for a Nonimmigrant Worker, involving the same parties and the same underlying facts.\\1\\ This requirement most…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-539",
-            "basis": "stated",
-            "evidence": "…L-1, O-1, O-2, P-1, P-2, P-3, P-1S, P-2S, P-3S, Q-1, R-1, or TN nonimmigrant workers. For dependents of such workers, extension of stay requests may be filed on Form I-539, Application to Extend/Change Nonimmigrant Status. ---------------------------------------------------------------------------…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9660,25 +9289,12 @@
         "universities": [],
         "states": [],
         "completeness": "unspecified",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Section 214(c)(1) of the INA, 8 U.S.C. 1184(c)(1), which, inter alia, authorizes the Secretary to prescribe how an importing employer may petition for nonimmigrant workers, as well as the form of the petition and the information that an importing employer must provide in the petition;",
-          "effectiveFrom": null
-        },
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
       "reviewStatus": "auto",
       "limitations": [
         "This is a PROPOSED rule. It is not in force, may change before finalisation, and may never be finalised."
-      ],
-      "sourceDocument": {
-        "file": "federal_register_2026-20941.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/14/2026-20941.txt",
-        "contentHash": "sha256:11bdc8ab22e8688a036e1ed0584ecb4a4a9c863b8b4ad41322d87d0e82a4f36d",
-        "characters": 108393,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      ]
     },
     {
       "id": "eoir_precedents:30-in-dec-145",
@@ -9750,7 +9366,7 @@
       "summary": "U.S. Citizenship and Immigration Services partnered with the Department of Justice in its filing of denaturalization actions against dozens of individuals accused of serious offenses, including acting as an agent for a foreign government, committing voluntary manslaughter, and aggravated sodomy against a special‑needs man.",
       "publishedAt": "2026-10-13",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/news-releases/justice-department-moves-to-strip-citizenship-from-40-criminals-in-largest-single-period-filing",
       "entities": [
         {
@@ -9805,7 +9421,7 @@
       "summary": "U.S. Citizenship and Immigration Services (USCIS) is opening an asylum office in Charlotte, North Carolina.",
       "publishedAt": "2026-10-09",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/newsroom/alerts/uscis-opens-asylum-office-in-charlotte",
       "entities": [
         {
@@ -9861,7 +9477,7 @@
       "summary": "This rule proposes new fees for Optional Practical Training (OPT) to combat fraud, strengthen the integrity of the immigration system, and protect U.S. workers. The following fees would apply for each F-1 nonimmigrant student to engage in OPT through a Student and Exchange Visitor Program-certified institution: $70,000 for initial OPT; and $30,000 for any subsequent OPT.",
       "publishedAt": "2026-10-08",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/08/2026-20660/optional-practical-training-fees",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-20660?publication_date=2026-10-08",
       "entities": [
@@ -9901,13 +9517,6 @@
             "confidence": 0.9
           },
           {
-            "entityId": "visa:h-1b",
-            "basis": "stated",
-            "evidence": "…intended for F-1 nonimmigrant students to automatically extend status and/or employment authorization if they are selected beneficiaries of an H-1B cap petition that has been timely filed and is pending USCIS adjudication.\\35\\ The cap-gap occurs because an employer may not file, and USCIS may not accept, a…",
-            "method": "derived_high_confidence",
-            "confidence": 0.9
-          },
-          {
             "entityId": "visa:f-1",
             "basis": "stated",
             "evidence": "…fees for Optional Practical Training (OPT) to combat fraud, strengthen the integrity of the immigration system, and protect U.S. workers. The following fees would apply for each F-1 nonimmigrant student to engage in OPT through a Student and Exchange Visitor Program-certified institution: $70,000 for initial OPT;…",
@@ -9915,29 +9524,7 @@
             "confidence": 0.9
           }
         ],
-        "forms": [
-          {
-            "entityId": "form:i-765",
-            "basis": "stated",
-            "evidence": "…assume the added responsibility of maintaining the student's SEVIS record for the entire period of authorized OPT.\\47\\ The F-1 nonimmigrant student will then file a Form I-765, Application for Employment Authorization, with USCIS, which will adjudicate the application on the basis of the DSO's…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-20",
-            "basis": "stated",
-            "evidence": "…secure a training opportunity before the DSO can recommend OPT.\\46\\ Upon issuing the OPT recommendation, the DSO provides the F-1 nonimmigrant student with a signed Form I-20, and the educational institution must assume the added responsibility of maintaining the student's SEVIS record for the…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          },
-          {
-            "entityId": "form:i-983",
-            "basis": "stated",
-            "evidence": "…additional requirements for the educational institutions, F-1 nonimmigrant students, and their employers, for participating in STEM OPT.\\52\\ A student must submit the Form I-983, Training Plan for STEM OPT Students or successor form, which includes the employer's attestation of adherence to the…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -9949,25 +9536,12 @@
         "employers": [],
         "universities": [],
         "states": [],
-        "completeness": "exhaustive",
-        "actionRequired": {
-          "summary": "The document states a requirement for those it covers. The exact obligation, and whether it applies to a particular person, depends on the document's own terms. The relevant passage is quoted below.",
-          "evidence": "Participating schools must be certified by U.S.",
-          "effectiveFrom": null
-        }
+        "completeness": "partial"
       },
       "reviewStatus": "auto",
       "limitations": [
         "This is a PROPOSED rule. It is not in force, may change before finalisation, and may never be finalised."
-      ],
-      "sourceDocument": {
-        "file": "federal_register_2026-20660.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/08/2026-20660.txt",
-        "contentHash": "sha256:7b4341b2ec018846bdc0547a00ed46a1bc8c6f64c8b366beb5efa07882b0c6cf",
-        "characters": 188120,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      ]
     },
     {
       "id": "eoir_precedents:30-in-dec-137",
@@ -10039,7 +9613,7 @@
       "summary": "No abstract was published with this document.",
       "publishedAt": "2026-10-07",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/07/2026-20550/title-determinations-pursuant-to-section-2b2-of-the-migration-and-refugee-assistance-act-of-1962",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-20550?publication_date=2026-10-07",
       "entities": [
@@ -10077,15 +9651,7 @@
       "reviewStatus": "auto",
       "limitations": [
         "The Federal Register published no abstract for this document; read the original."
-      ],
-      "sourceDocument": {
-        "file": "federal_register_2026-20550.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/07/2026-20550.txt",
-        "contentHash": "sha256:41ce1c33b56cfeba797db6a0a625410f7c610f5ea988b3c9b80d787c3140fbda",
-        "characters": 2220,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      ]
     },
     {
       "id": "eoir_precedents:30-in-dec-130",
@@ -10150,7 +9716,7 @@
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed extension of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e. the time, effort, and resources used by the respondents to respond), the estimated cost to the respondent, and the actual information collection instruments.",
       "publishedAt": "2026-10-06",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/06/2026-20422/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-20422?publication_date=2026-10-06",
       "entities": [
@@ -10176,15 +9742,7 @@
       "impact": {
         "countries": [],
         "visaCategories": [],
-        "forms": [
-          {
-            "entityId": "form:i-90",
-            "basis": "stated",
-            "evidence": "…sponsoring the collection: I-90; USCIS. (4) Affected public who will be asked or required to respond, as well as a brief abstract: Primary: Individuals or households. Form I-90 is used by USCIS to determine eligibility to replace a Lawful Permanent Resident Card. (5) An estimate of the total…",
-            "method": "derived_weak",
-            "confidence": 0.5
-          }
-        ],
+        "forms": [],
         "processes": [],
         "agencies": [
           {
@@ -10204,15 +9762,7 @@
         "completeness": "unspecified",
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-20422.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/06/2026-20422.txt",
-        "contentHash": "sha256:39afd3dfdc04afe11bbf0398d159d87ba136aff64b4458f56defa10fe4b467e0",
-        "characters": 6075,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "federal_register:2026-20367",
@@ -10224,7 +9774,7 @@
       "summary": "In accordance with the Paperwork Reduction Act (PRA) of 1995 the Department of Homeland Security (DHS), U.S. Immigration and Customs Enforcement (ICE) will submit the following Information Collection Request (ICR) to the Office of Management and Budget (OMB) for review and clearance. This information collection was previously published in the Federal Register on December 17, 2025, allowing for a 60-day comment period. ICE received one comment in support thereof of this information collection. The purpose of this notice is to allow an additional 30 days for public comments.",
       "publishedAt": "2026-10-05",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/05/2026-20367/agency-information-collection-activities-revision-of-a-currently-approved-collection",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-20367?publication_date=2026-10-05",
       "entities": [
@@ -10270,15 +9820,7 @@
         "completeness": "unspecified",
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-20367.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/05/2026-20367.txt",
-        "contentHash": "sha256:019568804f97d4e8cdd5c95a1a0bc0e7b411ef3dc6f86a67b4cd21ffdfbb9b38",
-        "characters": 4079,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "eoir_precedents:30-in-dec-124",
@@ -10396,7 +9938,7 @@
       "summary": "The Secretary of Homeland Security has determined, pursuant to law, that it is necessary to waive certain laws, regulations, and other legal requirements in order to ensure the expeditious construction of barriers and roads in the vicinity of the international land border in the state of New Mexico.",
       "publishedAt": "2026-10-02",
       "effectiveAt": "2026-10-02",
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/02/2026-20233/determination-pursuant-to-section-102-of-the-illegal-immigration-reform-and-immigrant-responsibility",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-20233?publication_date=2026-10-02",
       "entities": [
@@ -10431,15 +9973,7 @@
         "completeness": "unspecified",
         "undetermined": "The document does not name specific countries or visa categories in its scope language. Read the original to confirm whether it applies to a particular case."
       },
-      "reviewStatus": "auto",
-      "sourceDocument": {
-        "file": "federal_register_2026-20233.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/02/2026-20233.txt",
-        "contentHash": "sha256:8671dde2a51aa8ebfc7ef0026316cd515204dc79ffac2773e44c46f6888e632c",
-        "characters": 7575,
-        "retrievedAt": "2026-12-24",
-        "adapter": "federal-register@2"
-      }
+      "reviewStatus": "auto"
     },
     {
       "id": "uscis_policy_manual:2026-10-02-employment-authorization-related-technical-changes",
@@ -10451,7 +9985,7 @@
       "summary": "This technical update to Volume 10, Part A, Employment Authorization Policies and Procedures updates language regarding automatic extension of employment authorization documents (EADs), incorporates the (c)(40) EAD category in the EAD validity table, and makes other technical changes to conform with recent regulatory and statutory updates.",
       "publishedAt": "2026-10-02",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.uscis.gov/policy-manual/updates",
       "entities": [
         {
@@ -11776,7 +11310,7 @@
       "summary": "No abstract was published with this document.",
       "publishedAt": "2026-09-25",
       "effectiveAt": null,
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2026-12-31",
       "sourceUrl": "https://www.federalregister.gov/documents/2026/10/02/2026-20318/presidential-determination-on-refugee-admissions-for-fiscal-year-2027",
       "sourceDataUrl": "https://www.federalregister.gov/api/v1/documents/2026-20318?publication_date=2026-10-02",
       "entities": [
@@ -11810,15 +11344,7 @@
         "A presidential document directs the executive branch. How and when it reaches individual cases depends on the agency guidance that implements it, which is published separately.",
         "The Federal Register published no abstract for this document; read the original.",
         "Signed 2026-09-25 and published 2026-10-02. It may have taken effect on signing."
-      ],
-      "sourceDocument": {
-        "file": "federal_register_2026-20318.txt",
-        "textUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/02/2026-20318.txt",
-        "contentHash": "sha256:b976029d81eb6c274db0db969fce150998d10399789f86f45eb7ddeb584bbe3c",
-        "characters": 3766,
-        "retrievedAt": "2026-12-24",
-        "adapter": "executive-actions@2"
-      }
+      ]
     },
     {
       "id": "uscis_newsroom:fb3fa1fb-5a6e-4bdf-bcb6-d14c6bcdff3d",
