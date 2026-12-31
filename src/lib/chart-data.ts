@@ -6,6 +6,7 @@ import {
   enforcementByState,
   enforcementByCountry,
   borderYearly,
+  nationwideYears,
   borderMonthly,
   borderByCountry,
   visaSeries,
@@ -57,8 +58,13 @@ export function enforcementCountryData() {
 }
 
 export function borderYearlyData(border: "southwest" | "northern" | "nationwide" = "southwest") {
+  if (border === "nationwide") {
+    return nationwideYears().map(({ fy, value, partial }) => ({
+      label: fiscalYearLabel(fy) + (partial ? " YTD" : ""), partial, Encounters: value,
+    }));
+  }
   return borderYearly(border).map((r) => ({
-    label: fyChartLabel(r.fiscalYear),
+    label: fiscalYearLabel(r.fiscalYear) + (r.fiscalYear === CURRENT_FY ? " (partial)" : ""),
     partial: r.fiscalYear === CURRENT_FY,
     Encounters: r.totalEncounters,
   }));
@@ -66,7 +72,7 @@ export function borderYearlyData(border: "southwest" | "northern" | "nationwide"
 
 export function borderDemographicsData(border: "southwest" | "northern" | "nationwide" = "southwest") {
   return borderYearly(border).map((r) => ({
-    label: fyChartLabel(r.fiscalYear),
+    label: fiscalYearLabel(r.fiscalYear) + (r.fiscalYear === CURRENT_FY ? " (partial)" : ""),
     partial: r.fiscalYear === CURRENT_FY,
     "Single adults": r.singleAdults,
     "Family units": r.familyUnits,
@@ -76,7 +82,7 @@ export function borderDemographicsData(border: "southwest" | "northern" | "natio
 
 export function borderMonthlyData() {
   return borderMonthly().map((r) => ({
-    label: `${monthLabel(r.month!)} '${String(r.fiscalYear).slice(2)}`,
+    label: `${monthLabel(r.month!)} '${String(r.fiscalYear - (r.month! >= 10 ? 1 : 0)).slice(2)}`,
     Encounters: r.totalEncounters,
   }));
 }
