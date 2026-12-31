@@ -16,7 +16,7 @@ import { buildMetadata } from "@/lib/seo";
 import { ogImagePath } from "@/lib/share";
 import { offerById } from "@/lib/billing/offers";
 import { ALERTS_PAGE_PATH } from "@/lib/bulletin-alerts/options";
-import { VISA_BULLETIN_PATH, latestBulletin } from "@/lib/visa-bulletin";
+import { FORECAST_PATH, VISA_BULLETIN_PATH, latestBulletin } from "@/lib/visa-bulletin";
 import { WAIT_TIME_PATH } from "@/lib/visa-bulletin/wait-time";
 
 const TRIAL_DAYS = offerById("free-trial").trialDays;
@@ -87,7 +87,8 @@ export default function AlertsPage({ searchParams }: { searchParams?: { confirme
             <Link href={WAIT_TIME_PATH} className="link-accent">
               green card wait times
             </Link>{" "}
-            page.
+            page. To compare the two most recent months on this site, try the{" "}
+            <Link href={FORECAST_PATH} className="link-accent">green card priority date forecast</Link>.
           </p>
         </section>
 
