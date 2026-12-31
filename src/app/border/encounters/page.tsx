@@ -15,6 +15,7 @@ import {
   borderMonthlyData,
   borderCountryData,
 } from "@/lib/chart-data";
+import { cbpLatestChange, cbpLastComplete } from "@/lib/history";
 import { cbpRows, UPDATED } from "@/lib/dataset";
 import { LATEST_COMPLETE_FY, CURRENT_FY } from "@/lib/data";
 import { formatNumber, fiscalYearLabel } from "@/lib/format";
@@ -36,7 +37,8 @@ const SOURCE = {
 
 export default function BorderEncountersPage() {
   const swNow = cbpRows.find((r) => r.fiscalYear === CURRENT_FY && r.border === "southwest")!;
-  const natNow = cbpRows.find((r) => r.fiscalYear === CURRENT_FY && r.border === "nationwide")!;
+  const national = cbpLatestChange();
+  const closed = cbpLastComplete();
   const natPrev = cbpRows.find((r) => r.fiscalYear === LATEST_COMPLETE_FY && r.border === "nationwide")!;
 
   const yearly = {
@@ -65,9 +67,17 @@ export default function BorderEncountersPage() {
         share
       >
         <StatRow>
-          <Stat label={`Nationwide · ${fiscalYearLabel(CURRENT_FY)} YTD`} value={formatNumber(natNow.totalEncounters)} sub="Year-to-date" />
-          <Stat label={`SW apprehensions · ${fiscalYearLabel(CURRENT_FY)} YTD`} value={formatNumber(swNow.totalEncounters)} sub="Multi-decade lows" />
-          <Stat label={`Nationwide · ${fiscalYearLabel(LATEST_COMPLETE_FY)}`} value={formatNumber(natPrev.totalEncounters)} sub="Last complete year" />
+          <Stat
+            label={national ? `Nationwide · FY${national.fiscalYear}${national.complete ? "" : " YTD"}` : "Nationwide"}
+            value={national ? formatNumber(national.cumulative) : "—"}
+            sub={national ? `Through ${national.latestPeriod}` : "Not available"}
+          />
+          <Stat label={`SW apprehensions · ${fiscalYearLabel(CURRENT_FY)}`} value={formatNumber(swNow.totalEncounters)} sub="Partial year" />
+          {closed && closed.fy !== national?.fiscalYear ? (
+            <Stat label={`Nationwide · FY${closed.fy}`} value={formatNumber(closed.cbpNationwideYtd)} sub="Full fiscal year" />
+          ) : (
+            <Stat label={`Nationwide · ${fiscalYearLabel(LATEST_COMPLETE_FY)}`} value={formatNumber(natPrev.totalEncounters)} sub="Full fiscal year" />
+          )}
           <Stat label={`Family units · ${fiscalYearLabel(LATEST_COMPLETE_FY)}`} value={formatNumber(natPrev.familyUnits)} />
         </StatRow>
       </PageHeader>
@@ -79,7 +89,7 @@ export default function BorderEncountersPage() {
 
         <ChartCard
           title="Monthly southwest encounters"
-          subtitle={`Last complete fiscal year and ${fiscalYearLabel(CURRENT_FY)} to date`}
+          subtitle={`${fiscalYearLabel(LATEST_COMPLETE_FY)} and partial ${fiscalYearLabel(CURRENT_FY)} · modeled monthly distribution`}
           source={SOURCE}
         >
           <GroupedBarChart

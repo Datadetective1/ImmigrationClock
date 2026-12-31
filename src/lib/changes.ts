@@ -62,14 +62,15 @@ export function buildChangeFeed(): ChangeItem[] {
   const cbp = cbpLatestChange();
   if (cbp && cbp.latestInflow != null) {
     const d = cbp.inflowDeltaPct;
-    const showPct = d != null && Math.abs(Math.round(d)) >= 1;
+    const showPct = d != null && Math.abs(d) >= 1;
+    const total = `FY${cbp.fiscalYear} ${cbp.complete ? "total" : "to date"}: ${formatNumber(cbp.cumulative)}.`;
     items.push({
       key: "cbp-inflow",
       title: `${formatNumber(cbp.latestInflow)} border encounters added in ${cbp.latestPeriod.split(" ")[0]}`,
       detail:
         d != null
-          ? `Monthly inflow ${d >= 1 ? "up" : d <= -1 ? "down" : "about level"} vs the prior month. FY total so far: ${formatNumber(cbp.cumulative)}.`
-          : `FY total so far: ${formatNumber(cbp.cumulative)}.`,
+          ? `Monthly inflow ${d >= 1 ? "up" : d <= -1 ? "down" : "about level"} vs the prior month. ${total}`
+          : total,
       direction: d != null ? dir(d) : "none",
       metric: showPct ? signed(d!) : undefined,
       group: "border",

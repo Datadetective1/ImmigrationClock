@@ -15,7 +15,6 @@ import {
   cbpRows,
   cbpMonthly,
   cbpByCountry,
-  CBP_LIVE,
   visaRows,
   visaByCountry,
   wageRows,
@@ -43,6 +42,7 @@ import type {
   Company,
   SourceRef,
 } from "./types";
+import { cbpLatestChange, cbpLastComplete, cbpClosedYears, HISTORY_UPDATED } from "./history";
 import refresh from "./generated/refresh.json";
 import { EMPLOYERS, EMPLOYERS_META, displayEmployer } from "./employers";
 import { formatNumber } from "./format";
@@ -281,6 +281,18 @@ export function borderYearly(border: "southwest" | "northern" | "nationwide" = "
     .filter((r) => r.border === border)
     .sort((a, b) => a.fiscalYear - b.fiscalYear);
 }
+// Keep nationwide fiscal years separate from the curated regional series.
+// The archive can advance to a new FY before those other datasets do.
+export function nationwideYears() {
+  const totals = new Map(borderYearly("nationwide").map((r) => [r.fiscalYear, r.totalEncounters]));
+  const closed = cbpLastComplete();
+  const latest = cbpLatestChange();
+  for (const p of cbpClosedYears()) totals.set(p.fy, p.cbpNationwideYtd);
+  if (latest) totals.set(latest.fiscalYear, latest.cumulative);
+  return [...totals].sort(([a], [b]) => a - b).map(([fy, value]) => ({
+    fy, value, partial: latest?.fiscalYear === fy ? !latest.complete : fy > (closed?.fy ?? LATEST_COMPLETE_FY),
+  }));
+}
 export function borderMonthly() {
   return cbpMonthly;
 }
@@ -470,7 +482,6 @@ export function buildMetrics(): Metric[] {
 
   // Publication dates of the last fully-REPORTED year (FY2024) per source.
   const ICE_FY24_PUB = "2024-12-19";
-  const CBP_FY24_PUB = "2024-10-29";
 
   // ---- Enforcement ---- (compare projected current year vs last reported FY2024)
   const iceReported = iceByFy[EMPLOYER_LATEST_FY];
@@ -480,9 +491,14 @@ export function buildMetrics(): Metric[] {
   const detentionAge = pointInTimeAge(DETENTION_NOW.asOf, DETENTION_NOW.staleAfterDays);
 
   // ---- Border ----
-  const cbpNow = cbpRows.find((r) => r.fiscalYear === CURRENT_FY && r.border === "nationwide")!;
-  const cbpReported = cbpRows.find((r) => r.fiscalYear === EMPLOYER_LATEST_FY && r.border === "nationwide")!;
-  const borderTrend = ytdTrend(cbpNow.totalEncounters, cbpReported.totalEncounters);
+  const border = cbpLatestChange();
+  const closed = cbpLastComplete();
+  const cbpDate = HISTORY_UPDATED?.slice(0, 10) ?? UPDATED.cbp_encounters;
+  const historic = cbpRows.find((r) => r.fiscalYear === LATEST_COMPLETE_FY && r.border === "nationwide")!;
+  const complete = mp(closed?.cbpNationwideYtd ?? historic.totalEncounters,
+    closed?.fy ?? historic.fiscalYear, "complete", closed ? cbpDate : historic.sourceUpdatedAt, false);
+  const borderSpark = nationwideYears().filter((r) => !r.partial)
+    .map((r) => ({ label: fyTag(r.fy), value: r.value }));
 
   // ---- H-1B national ----
   const h1bLatest = H1B_NATIONAL[LATEST_COMPLETE_FY]; // FY2025 (not yet released → projected)
@@ -590,25 +606,16 @@ export function buildMetrics(): Metric[] {
       group: "border",
       href: "/border/encounters",
       status: "GREEN",
-      tooltip: CBP_LIVE.ok
-        ? `CBP nationwide encounters, fetched live from CBP's published CSV. FY${CURRENT_FY} is year-to-date through ${CBP_LIVE.reportingMonthLabel} (a real reported figure); the trend projects a full-year pace. An encounter is an event, not a person, and is not a deportation.`
-        : "CBP nationwide encounters. FY2026 is year-to-date (encounters are at multi-decade lows). An encounter is an event, not a person, and is not a deportation.",
-      latest: mp(
-        cbpNow.totalEncounters,
-        CURRENT_FY,
-        "ytd",
-        CBP_LIVE.ok && CBP_LIVE.sourceUpdatedAt ? CBP_LIVE.sourceUpdatedAt : UPDATED.cbp_encounters,
-        true,
-        CBP_LIVE.ok
-          ? { provenance: "reported", labelOverride: `FY${CURRENT_FY} through ${CBP_LIVE.reportingMonthLabel}` }
-          : {}
-      ),
-      lastComplete: mp(cbpReported.totalEncounters, EMPLOYER_LATEST_FY, "complete", CBP_FY24_PUB, false),
+      tooltip: "Nationwide CBP encounters count events, not unique people or deportations. Fiscal years start in October. The trend view shows completed years only.",
+      latest: border
+        ? mp(border.cumulative, border.fiscalYear, border.complete ? "complete" : "ytd", cbpDate, true, {
+            provenance: "reported",
+            labelOverride: `FY${border.fiscalYear} through ${border.latestPeriod}`,
+          })
+        : complete,
+      lastComplete: complete,
       src: SRC.cbp,
-      spark: spk((fy) => cbpRows.find((r) => r.fiscalYear === fy && r.border === "nationwide")?.totalEncounters ?? 0, MACRO_YEARS, [CURRENT_FY, LATEST_COMPLETE_FY]),
-      trend: borderTrend.trend,
-      trendPct: borderTrend.trendPct,
-      paceEstimated: true,
+      spark: borderSpark.slice(-5),
     }),
     buildMetric({
       key: "h1b_approvals_fy",

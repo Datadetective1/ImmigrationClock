@@ -6,7 +6,8 @@ import { MethodologyNote } from "@/components/MethodologyNote";
 import { ChangeFeed } from "@/components/ChangeFeed";
 import { PulseSignup } from "@/components/PulseSignup";
 import { LAST_REFRESHED, LIVE_BLS, CURRENT_FY } from "@/lib/data";
-import { cbpRows, iceByFy } from "@/lib/dataset";
+import { cbpLatestChange } from "@/lib/history";
+import { iceByFy } from "@/lib/dataset";
 import { WARN_SUMMARY, WARN_COVERAGE_SENTENCE } from "@/lib/warn-summary";
 import { formatNumber, formatCompact, formatDate, fiscalYearLabel } from "@/lib/format";
 
@@ -26,7 +27,7 @@ export const metadata = buildMetadata({
 });
 
 export default function PulsePage() {
-  const borderYtd = cbpRows.find((r) => r.fiscalYear === CURRENT_FY && r.border === "nationwide");
+  const borderYtd = cbpLatestChange();
   const removalsYtd = iceByFy[CURRENT_FY]?.removals;
   const warnYtd = WARN_SUMMARY.byYear.find((y) => y.year === CURRENT_FY);
 
@@ -44,9 +45,9 @@ export default function PulsePage() {
       >
         <StatRow>
           <Stat
-            label={`Border encounters · ${fiscalYearLabel(CURRENT_FY)} YTD`}
-            value={borderYtd ? formatCompact(borderYtd.totalEncounters) : "—"}
-            sub="Nationwide, reported"
+            label={borderYtd ? `Border encounters · FY${borderYtd.fiscalYear}${borderYtd.complete ? "" : " YTD"}` : "Border encounters"}
+            value={borderYtd ? formatNumber(borderYtd.cumulative) : "—"}
+            sub={borderYtd ? `Nationwide through ${borderYtd.latestPeriod}` : "Not available"}
           />
           <Stat
             label={`ICE removals · ${fiscalYearLabel(CURRENT_FY)} YTD`}

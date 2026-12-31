@@ -136,18 +136,36 @@ async function fetchCbpEncounters(prev) {
     const H = parseCsvLine(lines[0]).map((h) => h.trim());
     const fyI = H.indexOf("Fiscal Year");
     const cntI = H.indexOf("Encounter Count");
+    const monthI = H.findIndex((h) => /^month(?: \(abbv\))?$/i.test(h));
+    // Extra evidence for the Pulse; never make a missing month column a
+    // failure of the existing annual feed.
+    const monthly = new Map();
+    const invalidMonths = new Set();
+    let incompleteRows = false;
     if (fyI < 0 || cntI < 0) throw new Error("unexpected CSV columns");
 
     const totals = {};
     let currentFy = null;
     for (let i = 1; i < lines.length; i++) {
       const r = parseCsvLine(lines[i]);
-      if (r.length < H.length) continue;
+      if (r.length < H.length) { incompleteRows = true; continue; }
       const fyRaw = (r[fyI] || "").trim();
       const fy = parseInt(fyRaw, 10);
-      if (!Number.isFinite(fy)) continue;
+      if (!Number.isFinite(fy)) { incompleteRows = true; continue; }
       const n = parseInt((r[cntI] || "0").replace(/[^0-9-]/g, ""), 10) || 0;
       totals[fy] = (totals[fy] || 0) + n;
+      if (monthI >= 0) {
+        const raw = r[monthI].trim().toUpperCase();
+        const key = raw.slice(0, 3);
+        if (!CBP_MONTH_ORDER[key] || (raw !== key && raw !== MONTH_NAMES[key]?.toUpperCase())
+            || !/^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(r[cntI].trim()) || !Number.isSafeInteger(n)) {
+          invalidMonths.add(fy);
+        } else {
+          const byMonth = monthly.get(fy) ?? {};
+          byMonth[key] = (byMonth[key] ?? 0) + n;
+          monthly.set(fy, byMonth);
+        }
+      }
       if (/FYTD/i.test(fyRaw)) currentFy = fy; // in-progress FY is tagged "(FYTD)"
     }
     // The in-progress year is tagged "(FYTD)". A September release closes the
@@ -165,6 +183,12 @@ async function fetchCbpEncounters(prev) {
     const fyTotals = {};
     for (const [fy, v] of Object.entries(totals)) if (Number(fy) !== currentFy) fyTotals[fy] = v;
     const currentFyYtd = totals[currentFy];
+    const byMonth = monthly.get(currentFy);
+    const monthlyTotals = byMonth && !incompleteRows && !invalidMonths.has(currentFy)
+      && Object.keys(byMonth).length === CBP_MONTH_ORDER[monthAbbr]
+      && Object.keys(byMonth).every((key) => CBP_MONTH_ORDER[key] <= CBP_MONTH_ORDER[monthAbbr])
+      && Object.values(byMonth).reduce((sum, n) => sum + n, 0) === currentFyYtd
+      ? byMonth : null;
     // Oct–Dec fall in the prior calendar year; everything else matches the FY.
     const calYear = monthAbbr && ["OCT", "NOV", "DEC"].includes(monthAbbr) ? currentFy - 1 : currentFy;
     const reportingMonthLabel = monthAbbr ? `${MONTH_NAMES[monthAbbr]} ${calYear}` : `FY${currentFy} YTD`;
@@ -176,6 +200,7 @@ async function fetchCbpEncounters(prev) {
       reportingMonthLabel,
       currentFy,
       currentFyYtd,
+      monthlyTotals,
       fyTotals,
       datasetUrl: csvUrl,
       fetchedAt: new Date().toISOString(),
