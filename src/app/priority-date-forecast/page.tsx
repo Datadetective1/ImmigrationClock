@@ -7,6 +7,8 @@
 
 import Link from "next/link";
 import { PageHeader } from "@/components/PageHeader";
+import { Faq } from "@/components/Faq";
+import { offerById } from "@/lib/billing/offers";
 import { PriorityDateForecast } from "@/components/PriorityDateForecast";
 import { buildMetadata } from "@/lib/seo";
 import { ogImagePath } from "@/lib/share";
@@ -15,9 +17,9 @@ import { historyRange } from "@/lib/visa-bulletin/history";
 import { formatMonth } from "@/lib/visa-bulletin/forecast-format";
 
 export const metadata = buildMetadata({
-  title: "Priority Date Forecast: When Will My Green Card Date Be Current?",
+  title: "Green Card Priority Date Forecast & Visa Bulletin Changes",
   description:
-    "Estimate when your priority date may become current, by category and country, from how fast the official Visa Bulletin final action dates have moved.",
+    "Compare Final Action Dates and Dates for Filing by category and country. Estimate your green card wait and sign up for free monthly Visa Bulletin alerts.",
   path: FORECAST_PATH,
   image: ogImagePath("page", "visa-bulletin"),
   keywords: [
@@ -44,8 +46,8 @@ export default function PriorityDateForecastPage() {
     <div>
       <PageHeader
         eyebrow="Visa Bulletin"
-        title="When will my date be current?"
-        description="Pick your category, country and priority date. See when the line may reach it."
+        title="Green card priority date forecast"
+        description="Choose a category and country to compare two Visa Bulletins. Add your priority date for a personal estimate."
         crumbs={[
           { href: "/", label: "Home" },
           { href: VISA_BULLETIN_PATH, label: "Visa Bulletin" },
@@ -53,7 +55,7 @@ export default function PriorityDateForecastPage() {
         ]}
       />
       <div className="container-page max-w-3xl space-y-6 py-8">
-        <PriorityDateForecast />
+        <PriorityDateForecast alertTrialDays={offerById("free-trial").trialDays} />
 
         <section aria-labelledby="how-heading">
           <h2 id="how-heading" className="text-base font-bold text-white">
@@ -81,6 +83,20 @@ export default function PriorityDateForecastPage() {
             </Link>
           </p>
         </section>
+        <Faq heading="Reading your Visa Bulletin results" items={[
+          {
+            q: "Why are there two different dates?",
+            a: "The Final Action Date concerns visa availability. The Date for Filing is a separate cutoff for submitting paperwork. For adjustment of status in the U.S., check which chart USCIS permits that month. Neither date guarantees approval.",
+          },
+          {
+            q: "What does Current mean on a Visa Bulletin chart?",
+            a: "Current means that chart has no priority date cutoff for the listed category and country that month. When a cutoff date is listed, your priority date must be earlier than it, not equal to it.",
+          },
+          {
+            q: "Can I share the comparison without sharing my priority date?",
+            a: "Yes. Share comparison and Save image include the category, country and published cutoffs, not your date, email or personal estimate.",
+          },
+        ]} />
       </div>
     </div>
   );

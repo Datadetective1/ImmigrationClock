@@ -165,7 +165,7 @@ export default function HomePage() {
               href={FORECAST_PATH}
               className="inline-flex items-center gap-2 rounded-full border border-white/10 px-4 py-2 text-sm font-medium text-white transition-colors hover:border-accent/60"
             >
-              When will my date be current? →
+              Green card priority date forecast →
             </Link>
             <a
               href="#bulletin-alerts"

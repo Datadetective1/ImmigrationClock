@@ -127,8 +127,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   if (BULLETINS.length > 0) {
     add(VISA_BULLETIN_PATH, asDate(BULLETINS[0].verifiedAt, buildDate), "weekly", 0.9);
     for (const b of BULLETINS.slice(1)) add(bulletinPath(b), asDate(b.verifiedAt, buildDate), "yearly", 0.5);
-    // The forecast moves with each new bulletin.
-    add(FORECAST_PATH, asDate(BULLETINS[0].verifiedAt, buildDate), "monthly", 0.8);
+    // Material page edit: public comparison and alert signup. Later verified issues supersede it.
+    const forecastEdit = new Date("2026-12-31T00:00:00Z");
+    const bulletinEdit = asDate(BULLETINS[0].verifiedAt, buildDate);
+    add(FORECAST_PATH, bulletinEdit > forecastEdit ? bulletinEdit : forecastEdit, "monthly", 0.8);
     // Wait time by category and country: rebuilt from the newest bulletin.
     add(WAIT_TIME_PATH, asDate(BULLETINS[0].verifiedAt, buildDate), "monthly", 0.8);
     for (const p of WAIT_PAIRS) add(waitPath(p), asDate(BULLETINS[0].verifiedAt, buildDate), "monthly", 0.7);

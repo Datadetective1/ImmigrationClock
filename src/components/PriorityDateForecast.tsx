@@ -9,6 +9,9 @@
 // =============================================================================
 
 import Link from "next/link";
+import { BulletinAlertSignup } from "./BulletinAlertSignup";
+import { ForecastComparison } from "./ForecastComparison";
+import { publicComparison } from "@/lib/visa-bulletin/comparison";
 import { useEffect, useState } from "react";
 import {
   CHARGEABILITY,
@@ -109,13 +112,16 @@ function PaceRow({ p }: { p: Pace }) {
   );
 }
 
-export function PriorityDateForecast({ initial }: { initial?: { section?: Section; row?: Row; country?: Chargeability; date?: string } }) {
+export function PriorityDateForecast({ initial, alertTrialDays }: { alertTrialDays?: number; initial?: { section?: Section; row?: Row; country?: Chargeability; date?: string } }) {
   const [section, setSection] = useState<Section>(initial?.section ?? "employment");
   const [row, setRow] = useState<Row>(initial?.row ?? "EB2");
   const [country, setCountry] = useState<Chargeability>(initial?.country ?? "all");
   const [date, setDate] = useState(initial?.date ?? "");
-  const [answer, setAnswer] = useState<Answer | null>(null);
-  const [error, setError] = useState("");
+  const [response, setResponse] = useState<{ key: string; answer?: Answer; error?: string } | null>(null);
+  const requestKey = new URLSearchParams({ section, row, country, date }).toString();
+  const answer = response?.key === requestKey ? response.answer : undefined;
+  const error = response?.key === requestKey ? response.error : undefined;
+  const card = alertTrialDays != null ? publicComparison(section, row, country) : null;
 
   const valid = /^\d{4}-\d{2}-\d{2}$/.test(date);
 
@@ -129,33 +135,36 @@ export function PriorityDateForecast({ initial }: { initial?: { section?: Sectio
     const c = p.get("country") ?? "";
     const dt = p.get("date") ?? "";
     setSection(s);
-    if ((s === "family" ? FAMILY_ROWS : EMPLOYMENT_ROWS).includes(r as never)) setRow(r as Row);
+    const choices: readonly Row[] = s === "family" ? FAMILY_ROWS : EMPLOYMENT_ROWS;
+    setRow(choices.includes(r as Row) ? r as Row : choices[0]);
     if ((CHARGEABILITY as readonly string[]).includes(c)) setCountry(c as Chargeability);
-    if (/^\d{4}-\d{2}-\d{2}$/.test(dt)) setDate(dt);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(dt)) {
+      setDate(dt);
+      // Do not leave an incoming checker's date in the address people copy.
+      const clean = new URL(window.location.href);
+      clean.searchParams.delete("date");
+      window.history.replaceState(window.history.state, "", clean.pathname + clean.search + clean.hash);
+    }
   }, []);
 
   useEffect(() => {
-    if (!valid) {
-      setAnswer(null);
-      return;
-    }
+    setResponse(null);
+    if (!valid) return;
     const ctrl = new AbortController();
-    const q = new URLSearchParams({ section, row, country, date });
-    setError("");
-    fetch(`/api/forecast?${q}`, { signal: ctrl.signal })
+    fetch(`/api/forecast?${requestKey}`, { signal: ctrl.signal, referrerPolicy: "no-referrer" })
       .then(async (res) => {
         const body = (await res.json().catch(() => null)) as (Answer & { message?: string }) | null;
         if (!res.ok || !body) throw new Error(body?.message ?? "Could not get an estimate. Try again.");
-        setAnswer(body);
+        if (!ctrl.signal.aborted) setResponse({ key: requestKey, answer: body });
       })
       .catch((e: Error) => {
-        if (e.name !== "AbortError") setError(e.message);
+        if (!ctrl.signal.aborted) setResponse({ key: requestKey, error: e.message });
       });
     return () => ctrl.abort();
-  }, [section, row, country, date, valid]);
+  }, [requestKey, valid]);
 
   const rows: readonly Row[] = section === "family" ? FAMILY_ROWS : EMPLOYMENT_ROWS;
-  const field = "mt-1 w-full rounded-lg border border-white/15 bg-ink-900 px-3 py-2 text-sm text-white focus:border-accent focus:outline-none";
+  const field = "mt-1 min-w-0 w-full rounded-lg border border-white/15 bg-ink-900 px-3 py-2 text-base sm:text-sm text-white focus:border-accent focus:outline-none";
   const d = answer?.detail;
 
   return (
@@ -185,7 +194,7 @@ export function PriorityDateForecast({ initial }: { initial?: { section?: Sectio
       </div>
 
       <div className="mt-3 grid gap-3 sm:grid-cols-3">
-        <label className="block text-xs font-medium text-slate-400">
+        <label className="block min-w-0 text-xs font-medium text-slate-400">
           Category
           <select className={field} value={row} onChange={(e) => setRow(e.target.value as Row)}>
             {rows.map((r) => (
@@ -195,7 +204,7 @@ export function PriorityDateForecast({ initial }: { initial?: { section?: Sectio
             ))}
           </select>
         </label>
-        <label className="block text-xs font-medium text-slate-400">
+        <label className="block min-w-0 text-xs font-medium text-slate-400">
           Country of chargeability
           <select className={field} value={country} onChange={(e) => setCountry(e.target.value as Chargeability)}>
             {CHARGEABILITY.map((c) => (
@@ -205,7 +214,7 @@ export function PriorityDateForecast({ initial }: { initial?: { section?: Sectio
             ))}
           </select>
         </label>
-        <label className="block text-xs font-medium text-slate-400">
+        <label className="block min-w-0 text-xs font-medium text-slate-400">
           Your priority date
           <input type="date" className={field} value={date} min="1980-01-01" max="2100-12-31" onChange={(e) => setDate(e.target.value)} />
         </label>
@@ -220,7 +229,7 @@ export function PriorityDateForecast({ initial }: { initial?: { section?: Sectio
           <p className="mt-4 rounded-xl border border-status-red/40 bg-status-red/10 p-4 text-sm text-slate-200">{error}</p>
         ) : answer ? (
           <div className="mt-4 rounded-xl border border-accent/30 bg-accent/[0.06] p-4">
-            <div className="text-xs font-semibold uppercase tracking-wide text-slate-400">Estimate</div>
+            <div className="text-xs font-semibold uppercase tracking-wide text-slate-400">Estimate{card ? ` · ${card.after.label} bulletin` : ""}</div>
             <p className="mt-1 text-2xl font-bold text-white">{answer.teaser}</p>
 
             {d && d.kind === "estimate" && !d.beyondHorizon ? (
@@ -268,13 +277,30 @@ export function PriorityDateForecast({ initial }: { initial?: { section?: Sectio
               </p>
             ) : null}
           </div>
-        ) : null}
+        ) : (
+          <p className="mt-4 text-sm text-slate-400">Checking your date…</p>
+        )}
       </div>
 
-      <p className="mt-4 text-xs text-slate-500">
+      <p className="mt-4 text-xs text-slate-400">
         An estimate from how fast the official final action date has moved, not legal advice and not a promise. Bulletins can
         stall or move back.
       </p>
+
+      {card ? <ForecastComparison key={row + ":" + country} card={card} /> : null}
+      {alertTrialDays != null && (
+        <div className="mt-4">
+          <BulletinAlertSignup
+            key={row + ":" + country}
+            placement="forecast"
+            trialDays={alertTrialDays}
+            defaultRow={row}
+            defaultCountry={country}
+            heading="Email me the next bulletin dates for free"
+            blurb="Get both cutoffs when ImmigrationClock publishes a new month. Confirm by email. No priority date or payment needed."
+          />
+        </div>
+      )}
     </section>
   );
 }
