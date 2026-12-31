@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T18:49:06.879Z",
-  "coverageNote": "WARN notices from state data portals and biglocalnews/warn-scraper. Only the listed states are included, not a national total.",
+  "generatedAt": "2026-12-31T20:45:13.845Z",
+  "coverageNote": "WARN notices from state data portals and biglocalnews/warn-scraper. Only the listed states are included, not a national total. Previously verified data retained for unavailable feeds: CA as of 2026-12-31.",
   "sourceName": "State WARN Act notices (state open-data portals)",
   "sourceUrl": "https://www.dol.gov/agencies/eta/layoffs/warn",
   "states": [
@@ -57,6 +57,7 @@
       "agency": "California Employment Development Department",
       "pageUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/",
       "datasetUrl": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
+      "carriedFrom": "2026-12-31T18:49:06.879Z",
       "dateBasis": "notice",
       "noticeCount": 671,
       "employeesTotal": 37319,

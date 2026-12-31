@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T18:20:21.436Z",
-  "startedAt": "2026-12-31T18:20:18.653Z",
-  "finishedAt": "2026-12-31T18:20:21.436Z",
+  "generatedAt": "2026-12-31T20:45:11.303Z",
+  "startedAt": "2026-12-31T20:45:08.976Z",
+  "finishedAt": "2026-12-31T20:45:11.303Z",
   "ok": true,
   "errors": [],
   "note": "generatedAt is when this pipeline last ran. It is NOT a claim that the underlying datasets are real-time.",
@@ -10,7 +10,7 @@
     "value": 4,
     "period": "November 2026",
     "sourceUpdatedAt": "2026-11-01",
-    "fetchedAt": "2026-12-31T18:20:19.038Z",
+    "fetchedAt": "2026-12-31T20:45:09.271Z",
     "sourceName": "U.S. Bureau of Labor Statistics",
     "sourceUrl": "https://www.bls.gov/cps/",
     "note": "Seasonally adjusted national unemployment rate (LNS14000000)."
@@ -22,13 +22,17 @@
     "reportingMonthLabel": "November 2026",
     "currentFy": 2027,
     "currentFyYtd": 54950,
+    "monthlyTotals": {
+      "NOV": 27596,
+      "OCT": 27354
+    },
     "fyTotals": {
       "2024": 2901142,
       "2025": 691906,
       "2026": 382490
     },
     "datasetUrl": "https://www.cbp.gov/sites/default/files/2026-12/nationwide-encounters-fy24-fy27-nov-aor.csv",
-    "fetchedAt": "2026-12-31T18:20:19.408Z",
+    "fetchedAt": "2026-12-31T20:45:09.764Z",
     "sourceName": "CBP Nationwide Encounters",
     "sourceUrl": "https://www.cbp.gov/newsroom/stats/nationwide-encounters",
     "sourceUpdatedAt": "2026-12-31",
@@ -159,7 +163,7 @@
         "count": 2
       }
     ],
-    "fetchedAt": "2026-12-31T18:20:21.029Z",
+    "fetchedAt": "2026-12-31T20:45:10.916Z",
     "sourceName": "Texas WARN Notices (Texas Workforce Commission)",
     "sourceUrl": "https://data.texas.gov/d/8w53-c4f6",
     "datasetUrl": "https://data.texas.gov/resource/8w53-c4f6.json",
@@ -238,7 +242,7 @@
       }
     ],
     "datasetUrl": "https://www.justice.gov/eoir/media/1344791/dl?inline",
-    "fetchedAt": "2026-12-31T18:20:21.436Z",
+    "fetchedAt": "2026-12-31T20:45:11.303Z",
     "sourceName": "EOIR Adjudication Statistics",
     "sourceUrl": "https://www.justice.gov/eoir/workload-and-adjudication-statistics",
     "sourceUpdatedAt": "2026-10-28",
@@ -252,7 +256,7 @@
       "feed": "BLS Public Data API",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-31T18:20:19.038Z",
+      "lastFetchedAt": "2026-12-31T20:45:09.271Z",
       "lastError": null
     },
     {
@@ -262,7 +266,7 @@
       "feed": "CBP Nationwide Encounters (CSV)",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-31T18:20:19.408Z",
+      "lastFetchedAt": "2026-12-31T20:45:09.764Z",
       "lastError": null
     },
     {
@@ -312,7 +316,7 @@
       "feed": "Texas via data.texas.gov (Socrata), TX only; other states curated",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-31T18:20:21.029Z",
+      "lastFetchedAt": "2026-12-31T20:45:10.916Z",
       "lastError": null
     },
     {
@@ -322,7 +326,7 @@
       "feed": "EOIR adjudication statistics (PDF table)",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-31T18:20:21.436Z",
+      "lastFetchedAt": "2026-12-31T20:45:11.303Z",
       "lastError": null
     }
   ]

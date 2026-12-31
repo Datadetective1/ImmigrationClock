@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T18:49:06.879Z",
-  "coverageNote": "WARN notices from state data portals and biglocalnews/warn-scraper. Only the listed states are included, not a national total.",
+  "generatedAt": "2026-12-31T20:45:13.845Z",
+  "coverageNote": "WARN notices from state data portals and biglocalnews/warn-scraper. Only the listed states are included, not a national total. Previously verified data retained for unavailable feeds: CA as of 2026-12-31.",
   "states": [
     {
       "code": "NJ",
@@ -55,6 +55,7 @@
       "agency": "California Employment Development Department",
       "pageUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/",
       "datasetUrl": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
+      "carriedFrom": "2026-12-31T18:49:06.879Z",
       "dateBasis": "notice",
       "noticeCount": 671,
       "employeesTotal": 37319,
@@ -22765,17 +22766,6 @@
       "latestNotice": "2026-09-24"
     },
     {
-      "normalized": "HOMELESS HEALTH CARE LOS ANGELES - CROCKER STREET",
-      "name": "Homeless Health Care Los Angeles - Crocker Street",
-      "slug": "homeless-health-care-los-angeles-crocker-street",
-      "notices": 1,
-      "employees": 117,
-      "states": [
-        "CA"
-      ],
-      "latestNotice": "2026-09-02"
-    },
-    {
       "normalized": "QUALTRICS",
       "name": "Qualtrics LLC",
       "slug": "qualtrics-llc",
@@ -22783,6 +22773,17 @@
       "employees": 117,
       "states": [
         "WA"
+      ],
+      "latestNotice": "2026-09-02"
+    },
+    {
+      "normalized": "HOMELESS HEALTH CARE LOS ANGELES - CROCKER STREET",
+      "name": "Homeless Health Care Los Angeles - Crocker Street",
+      "slug": "homeless-health-care-los-angeles-crocker-street",
+      "notices": 1,
+      "employees": 117,
+      "states": [
+        "CA"
       ],
       "latestNotice": "2026-09-02"
     },
@@ -70436,42 +70437,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Sunrise Brands, LLC",
-      "normalized": "SUNRISE BRANDS",
-      "city": "Los Angeles",
-      "county": "Los Angeles",
-      "state": "CA",
-      "noticeDate": "2026-12-18",
-      "effectiveDate": "2027-02-17",
-      "employees": 60,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Genentech, Inc.",
-      "normalized": "GENENTECH",
-      "city": "San Francisco",
-      "county": "San Francisco",
-      "state": "CA",
-      "noticeDate": "2026-12-18",
-      "effectiveDate": "2027-03-02",
-      "employees": 15,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Vanta, Inc.",
-      "normalized": "VANTA",
-      "city": "San Francisco",
-      "county": "San Francisco",
-      "state": "CA",
-      "noticeDate": "2026-12-18",
-      "effectiveDate": "2026-12-18",
-      "employees": 117,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
       "employer": "Johnson & Johnson Services Inc",
       "normalized": "JOHNSON JOHNSON",
       "city": "New Brunswick",
@@ -70508,6 +70473,42 @@
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
+      "employer": "Sunrise Brands, LLC",
+      "normalized": "SUNRISE BRANDS",
+      "city": "Los Angeles",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-12-18",
+      "effectiveDate": "2027-02-17",
+      "employees": 60,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Genentech, Inc.",
+      "normalized": "GENENTECH",
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "state": "CA",
+      "noticeDate": "2026-12-18",
+      "effectiveDate": "2027-03-02",
+      "employees": 15,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Vanta, Inc.",
+      "normalized": "VANTA",
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "state": "CA",
+      "noticeDate": "2026-12-18",
+      "effectiveDate": "2026-12-18",
+      "employees": 117,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
       "employer": "Bristol Myers Squibb",
       "normalized": "BRISTOL MYERS SQUIBB",
       "city": "Princeton",
@@ -70518,18 +70519,6 @@
       "employees": 265,
       "layoffType": null,
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "University of Southern California",
-      "normalized": "UNIVERSITY OF SOUTHERN CALIFORNIA",
-      "city": "Los Angeles",
-      "county": "Los Angeles",
-      "state": "CA",
-      "noticeDate": "2026-12-16",
-      "effectiveDate": "2027-02-01",
-      "employees": 1,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Reovery Centers of America",
@@ -70544,26 +70533,14 @@
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
-      "employer": "Adventist Health White Memorial",
-      "normalized": "ADVENTIST HEALTH WHITE MEMORIAL",
+      "employer": "University of Southern California",
+      "normalized": "UNIVERSITY OF SOUTHERN CALIFORNIA",
       "city": "Los Angeles",
       "county": "Los Angeles",
       "state": "CA",
-      "noticeDate": "2026-12-15",
-      "effectiveDate": "2027-01-01",
-      "employees": 4,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Family Tree Service, Inc.",
-      "normalized": "FAMILY TREE SERVICE",
-      "city": "Laytonville",
-      "county": "Mendocino",
-      "state": "CA",
-      "noticeDate": "2026-12-15",
-      "effectiveDate": "2026-12-21",
-      "employees": 63,
+      "noticeDate": "2026-12-16",
+      "effectiveDate": "2027-02-01",
+      "employees": 1,
       "layoffType": "Layoff Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
@@ -70592,14 +70569,26 @@
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
-      "employer": "Avidity Biosciences, Inc.",
-      "normalized": "AVIDITY BIOSCIENCES",
-      "city": "San Diego",
-      "county": "San Diego",
+      "employer": "Adventist Health White Memorial",
+      "normalized": "ADVENTIST HEALTH WHITE MEMORIAL",
+      "city": "Los Angeles",
+      "county": "Los Angeles",
       "state": "CA",
-      "noticeDate": "2026-12-14",
-      "effectiveDate": "2027-01-29",
-      "employees": 1,
+      "noticeDate": "2026-12-15",
+      "effectiveDate": "2027-01-01",
+      "employees": 4,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Family Tree Service, Inc.",
+      "normalized": "FAMILY TREE SERVICE",
+      "city": "Laytonville",
+      "county": "Mendocino",
+      "state": "CA",
+      "noticeDate": "2026-12-15",
+      "effectiveDate": "2026-12-21",
+      "employees": 63,
       "layoffType": "Layoff Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
@@ -70626,6 +70615,18 @@
       "employees": 59,
       "layoffType": "Layoff",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
+    },
+    {
+      "employer": "Avidity Biosciences, Inc.",
+      "normalized": "AVIDITY BIOSCIENCES",
+      "city": "San Diego",
+      "county": "San Diego",
+      "state": "CA",
+      "noticeDate": "2026-12-14",
+      "effectiveDate": "2027-01-29",
+      "employees": 1,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Barrette Outdoor Living",
@@ -70664,6 +70665,18 @@
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
+      "employer": "Boeing",
+      "normalized": "BOEING",
+      "city": "Puget Sound",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-12-10",
+      "effectiveDate": "2027-01-22",
+      "employees": 835,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
       "employer": "Gap Inc.",
       "normalized": "GAP",
       "city": "San Francisco",
@@ -70676,16 +70689,16 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Boeing",
-      "normalized": "BOEING",
-      "city": "Puget Sound",
+      "employer": "Mundy Maintenance Services and Operations LLC",
+      "normalized": "MUNDY MAINTENANCE AND OPERATIONS",
+      "city": "Waynesboro VA",
       "county": null,
-      "state": "WA",
-      "noticeDate": "2026-12-10",
-      "effectiveDate": "2027-01-22",
-      "employees": 835,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+      "state": "VA",
+      "noticeDate": "2026-12-09",
+      "effectiveDate": null,
+      "employees": 61,
+      "layoffType": "Layoff",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
       "employer": "Sapporo U.S.A.",
@@ -70760,18 +70773,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Mundy Maintenance Services and Operations LLC",
-      "normalized": "MUNDY MAINTENANCE AND OPERATIONS",
-      "city": "Waynesboro VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-12-09",
-      "effectiveDate": null,
-      "employees": 61,
-      "layoffType": "Layoff",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
-    },
-    {
       "employer": "Summit BHC Egypt, LLC-Great Oaks Recovery Center",
       "normalized": "SUMMIT BHC EGYPT -GREAT OAKS RECOVERY CENTER",
       "city": "Egypt",
@@ -70782,18 +70783,6 @@
       "employees": 53,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
-    },
-    {
-      "employer": "Vevo, LLC",
-      "normalized": "VEVO",
-      "city": "Marina Del Rey",
-      "county": "Los Angeles",
-      "state": "CA",
-      "noticeDate": "2026-12-08",
-      "effectiveDate": "2027-01-08",
-      "employees": 33,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Amentum",
@@ -70818,6 +70807,18 @@
       "employees": 90,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Vevo, LLC",
+      "normalized": "VEVO",
+      "city": "Marina Del Rey",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-12-08",
+      "effectiveDate": "2027-01-08",
+      "employees": 33,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Optum",
@@ -71000,6 +71001,42 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
+      "employer": "James River Insurance",
+      "normalized": "JAMES RIVER INSURANCE",
+      "city": "Richmond VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-12-02",
+      "effectiveDate": null,
+      "employees": 17,
+      "layoffType": "Layoff",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
+    },
+    {
+      "employer": "Milgard Windows and Doors",
+      "normalized": "MILGARD WINDOWS AND DOORS",
+      "city": "Fife",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-12-02",
+      "effectiveDate": "2027-02-12",
+      "employees": 131,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "SSP America",
+      "normalized": "SSP AMERICA",
+      "city": "Seattle",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-12-02",
+      "effectiveDate": "2027-01-31",
+      "employees": 70,
+      "layoffType": "Temporary",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
       "employer": "Roseville Facial Plastic Surgery",
       "normalized": "ROSEVILLE FACIAL PLASTIC SURGERY",
       "city": "Roseville",
@@ -71084,40 +71121,28 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "James River Insurance",
-      "normalized": "JAMES RIVER INSURANCE",
-      "city": "Richmond VA",
+      "employer": "The Catalight Foundation",
+      "normalized": "THE CATALIGHT FOUNDATION",
+      "city": "Virginia VA",
       "county": null,
       "state": "VA",
-      "noticeDate": "2026-12-02",
+      "noticeDate": "2026-12-01",
       "effectiveDate": null,
-      "employees": 17,
+      "employees": 1,
       "layoffType": "Layoff",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
-      "employer": "Milgard Windows and Doors",
-      "normalized": "MILGARD WINDOWS AND DOORS",
-      "city": "Fife",
+      "employer": "Leidos",
+      "normalized": "LEIDOS",
+      "city": "Ashburn VA",
       "county": null,
-      "state": "WA",
-      "noticeDate": "2026-12-02",
-      "effectiveDate": "2027-02-12",
-      "employees": 131,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
-      "employer": "SSP America",
-      "normalized": "SSP AMERICA",
-      "city": "Seattle",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-12-02",
-      "effectiveDate": "2027-01-31",
-      "employees": 70,
-      "layoffType": "Temporary",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+      "state": "VA",
+      "noticeDate": "2026-12-01",
+      "effectiveDate": null,
+      "employees": 84,
+      "layoffType": "Layoff",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
       "employer": "Hot 8 Yoga LLC",
@@ -71142,30 +71167,6 @@
       "employees": 83,
       "layoffType": "Closure Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "The Catalight Foundation",
-      "normalized": "THE CATALIGHT FOUNDATION",
-      "city": "Virginia VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-12-01",
-      "effectiveDate": null,
-      "employees": 1,
-      "layoffType": "Layoff",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
-    },
-    {
-      "employer": "Leidos",
-      "normalized": "LEIDOS",
-      "city": "Ashburn VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-12-01",
-      "effectiveDate": null,
-      "employees": 84,
-      "layoffType": "Layoff",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
       "employer": "Psychemedics Corporation",
@@ -71420,18 +71421,6 @@
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
-      "employer": "DesigneRx Pharmaceuticals, Inc.",
-      "normalized": "DESIGNERX PHARMACEUTICALS",
-      "city": "Vacaville",
-      "county": "Solano",
-      "state": "CA",
-      "noticeDate": "2026-11-25",
-      "effectiveDate": "2027-01-26",
-      "employees": 15,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
       "employer": "UBS",
       "normalized": "UBS",
       "city": "Weehawken",
@@ -71442,6 +71431,18 @@
       "employees": 41,
       "layoffType": null,
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "DesigneRx Pharmaceuticals, Inc.",
+      "normalized": "DESIGNERX PHARMACEUTICALS",
+      "city": "Vacaville",
+      "county": "Solano",
+      "state": "CA",
+      "noticeDate": "2026-11-25",
+      "effectiveDate": "2027-01-26",
+      "employees": 15,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Owens &amp; Minor (Avid Medical LLC)",
@@ -71636,6 +71637,18 @@
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
     },
     {
+      "employer": "Cellares Corporation",
+      "normalized": "CELLARES",
+      "city": "Bridgewater",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-11-19",
+      "employees": 68,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
       "employer": "TOMS Shoes, LLC",
       "normalized": "TOMS SHOES",
       "city": "Culver City",
@@ -71720,16 +71733,16 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Cellares Corporation",
-      "normalized": "CELLARES",
-      "city": "Bridgewater",
+      "employer": "WHC Payroll Company, dba The Westin Seattle",
+      "normalized": "WHC PAYROLL DBA THE WESTIN SEATTLE",
+      "city": "Seattle",
       "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-11-19",
-      "employees": 68,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+      "state": "WA",
+      "noticeDate": "2026-11-18",
+      "effectiveDate": "2027-01-26",
+      "employees": 423,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "Paper Bag Division (Ampac Mobile Holdings LLC)",
@@ -71766,18 +71779,6 @@
       "employees": 116,
       "layoffType": "Closure Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "WHC Payroll Company, dba The Westin Seattle",
-      "normalized": "WHC PAYROLL DBA THE WESTIN SEATTLE",
-      "city": "Seattle",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-11-18",
-      "effectiveDate": "2027-01-26",
-      "employees": 423,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "M&M Manufacturing, Inc.",
@@ -71826,6 +71827,18 @@
       "employees": 380,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
+    },
+    {
+      "employer": "Grocery Delivery E-Services USA, Inc DBA Hello Fresh",
+      "normalized": "GROCERY DELIVERY E- DBA HELLO FRESH",
+      "city": "Swedesboro",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-11-17",
+      "employees": 374,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
       "employer": "Dole Packaged Foods LLC",
@@ -71922,18 +71935,6 @@
       "employees": 48,
       "layoffType": "Layoff Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Grocery Delivery E-Services USA, Inc DBA Hello Fresh",
-      "normalized": "GROCERY DELIVERY E- DBA HELLO FRESH",
-      "city": "Swedesboro",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-11-17",
-      "employees": 374,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
       "employer": "Renewable Solar, Inc.",
@@ -72054,6 +72055,18 @@
       "employees": 19,
       "layoffType": "Layoff Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Huntington Ingalls Mission Technologies",
+      "normalized": "HUNTINGTON INGALLS MISSION",
+      "city": "Virginia Beach VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-11-13",
+      "effectiveDate": null,
+      "employees": 58,
+      "layoffType": "Layoff",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
       "employer": "Qualcomm Incorporated (3165 Kifer Road)",
@@ -72212,18 +72225,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Huntington Ingalls Mission Technologies",
-      "normalized": "HUNTINGTON INGALLS MISSION",
-      "city": "Virginia Beach VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-11-13",
-      "effectiveDate": null,
-      "employees": 58,
-      "layoffType": "Layoff",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
-    },
-    {
       "employer": "Corteva Agriscience LLC",
       "normalized": "CORTEVA AGRISCIENCE",
       "city": "Pittsburg",
@@ -72246,6 +72247,18 @@
       "employees": 14,
       "layoffType": "Layoff Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Wells Fargo",
+      "normalized": "WELLS FARGO",
+      "city": "Roanoke VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-11-10",
+      "effectiveDate": null,
+      "employees": 88,
+      "layoffType": "Layoff",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
       "employer": "Black Tie Event Services, Inc. dba StaffworkX",
@@ -72344,16 +72357,16 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Wells Fargo",
-      "normalized": "WELLS FARGO",
-      "city": "Roanoke VA",
+      "employer": "Educational Testing Service",
+      "normalized": "EDUCATIONAL TESTING SERVICE",
+      "city": "Princeton",
       "county": null,
-      "state": "VA",
-      "noticeDate": "2026-11-10",
-      "effectiveDate": null,
-      "employees": 88,
-      "layoffType": "Layoff",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-11-09",
+      "employees": 62,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
       "employer": "Wright Tree Service of the West, Inc. (32134 Auberry Rd)",
@@ -72536,18 +72549,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Educational Testing Service",
-      "normalized": "EDUCATIONAL TESTING SERVICE",
-      "city": "Princeton",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-11-09",
-      "employees": 62,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
       "employer": "VCA Corporate Support Office",
       "normalized": "VCA CORPORATE SUPPORT OFFICE",
       "city": "Los Angeles",
@@ -72656,6 +72657,30 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
+      "employer": "UBS",
+      "normalized": "UBS",
+      "city": "Weehawken",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-11-04",
+      "employees": 58,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "Seattle Marriott Redmond",
+      "normalized": "SEATTLE MARRIOTT REDMOND",
+      "city": "Redmond",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-11-04",
+      "effectiveDate": "2027-01-05",
+      "employees": 91,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
       "employer": "ServiceNow, Inc.",
       "normalized": "SERVICENOW",
       "city": "Santa Clara",
@@ -72714,30 +72739,6 @@
       "employees": 167,
       "layoffType": "Closure Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "UBS",
-      "normalized": "UBS",
-      "city": "Weehawken",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-11-04",
-      "employees": 58,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "Seattle Marriott Redmond",
-      "normalized": "SEATTLE MARRIOTT REDMOND",
-      "city": "Redmond",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-11-04",
-      "effectiveDate": "2027-01-05",
-      "employees": 91,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "Family Endeavors, Inc. (“Endeavors”)",
@@ -73640,6 +73641,18 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
+      "employer": "Amazon",
+      "normalized": "AMAZON",
+      "city": "Sumner, Pasco, Bellevue, Redmond, Seattle and Remote",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-11-02",
+      "effectiveDate": "2026-12-07",
+      "employees": 95,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
       "employer": "Chick-fil-A - Worthy Integrated Holdings LLC",
       "normalized": "CHICK-FIL-A - WORTHY INTEGRATED HOLDINGS",
       "city": "Oxnard",
@@ -73688,18 +73701,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Amazon",
-      "normalized": "AMAZON",
-      "city": "Sumner, Pasco, Bellevue, Redmond, Seattle and Remote",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-11-02",
-      "effectiveDate": "2026-12-07",
-      "employees": 95,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
       "employer": "BASF Corporation",
       "normalized": "BASF",
       "city": "Florham Park",
@@ -73722,6 +73723,54 @@
       "employees": 59,
       "layoffType": null,
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "JP Morgan Chase",
+      "normalized": "JP MORGAN CHASE",
+      "city": "Jersey City",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-10-30",
+      "employees": 91,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "General Dynamics Information Technology",
+      "normalized": "GENERAL DYNAMICS INFORMATION",
+      "city": "Herdon VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-10-30",
+      "effectiveDate": null,
+      "employees": 153,
+      "layoffType": "Layoff",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
+    },
+    {
+      "employer": "Haynes Furniture Company Inc.",
+      "normalized": "HAYNES FURNITURE",
+      "city": "Virginia Beach VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-10-30",
+      "effectiveDate": null,
+      "employees": 83,
+      "layoffType": "Closure",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
+    },
+    {
+      "employer": "Alaska Airlines",
+      "normalized": "ALASKA AIRLINES",
+      "city": "Seattle, Spokane, Renton",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-10-30",
+      "effectiveDate": "2026-12-31",
+      "employees": 121,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "The Vons Companies Inc.",
@@ -73844,50 +73893,26 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "JP Morgan Chase",
-      "normalized": "JP MORGAN CHASE",
-      "city": "Jersey City",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-10-30",
-      "employees": 91,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "General Dynamics Information Technology",
-      "normalized": "GENERAL DYNAMICS INFORMATION",
-      "city": "Herdon VA",
+      "employer": "Endeavors",
+      "normalized": "ENDEAVORS",
+      "city": "Statewide VA",
       "county": null,
       "state": "VA",
-      "noticeDate": "2026-10-30",
+      "noticeDate": "2026-10-29",
       "effectiveDate": null,
-      "employees": 153,
-      "layoffType": "Layoff",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
-    },
-    {
-      "employer": "Haynes Furniture Company Inc.",
-      "normalized": "HAYNES FURNITURE",
-      "city": "Virginia Beach VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-10-30",
-      "effectiveDate": null,
-      "employees": 83,
+      "employees": 20,
       "layoffType": "Closure",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
-      "employer": "Alaska Airlines",
-      "normalized": "ALASKA AIRLINES",
-      "city": "Seattle, Spokane, Renton",
+      "employer": "Comcast",
+      "normalized": "COMCAST",
+      "city": "Statewide",
       "county": null,
       "state": "WA",
-      "noticeDate": "2026-10-30",
+      "noticeDate": "2026-10-29",
       "effectiveDate": "2026-12-31",
-      "employees": 121,
+      "employees": 159,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
@@ -74096,27 +74121,39 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Endeavors",
-      "normalized": "ENDEAVORS",
-      "city": "Statewide VA",
+      "employer": "Buitoni",
+      "normalized": "BUITONI",
+      "city": "Danville VA",
       "county": null,
       "state": "VA",
-      "noticeDate": "2026-10-29",
+      "noticeDate": "2026-10-28",
       "effectiveDate": null,
-      "employees": 20,
+      "employees": 251,
       "layoffType": "Closure",
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
-      "employer": "Comcast",
-      "normalized": "COMCAST",
-      "city": "Statewide",
+      "employer": "NIC Global Manufacturing Solutions",
+      "normalized": "NIC GLOBAL MANUFACTURING",
+      "city": "Woodinville",
       "county": null,
       "state": "WA",
-      "noticeDate": "2026-10-29",
-      "effectiveDate": "2026-12-31",
-      "employees": 159,
+      "noticeDate": "2026-10-28",
+      "effectiveDate": "2027-01-18",
+      "employees": 103,
       "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Double M Orchards",
+      "normalized": "DOUBLE M ORCHARDS",
+      "city": "Quincy",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-10-28",
+      "effectiveDate": "2026-12-18",
+      "employees": 220,
+      "layoffType": "Temporary",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
@@ -74252,42 +74289,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Buitoni",
-      "normalized": "BUITONI",
-      "city": "Danville VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-10-28",
-      "effectiveDate": null,
-      "employees": 251,
-      "layoffType": "Closure",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
-    },
-    {
-      "employer": "NIC Global Manufacturing Solutions",
-      "normalized": "NIC GLOBAL MANUFACTURING",
-      "city": "Woodinville",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-10-28",
-      "effectiveDate": "2027-01-18",
-      "employees": 103,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
-      "employer": "Double M Orchards",
-      "normalized": "DOUBLE M ORCHARDS",
-      "city": "Quincy",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-10-28",
-      "effectiveDate": "2026-12-18",
-      "employees": 220,
-      "layoffType": "Temporary",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
       "employer": "Herzog Contracting Corp",
       "normalized": "HERZOG CONTRACTING",
       "city": "Austin",
@@ -74322,6 +74323,18 @@
       "employees": 84,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
+    },
+    {
+      "employer": "Henry Bosma Orchards",
+      "normalized": "HENRY BOSMA ORCHARDS",
+      "city": "Granger",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-10-27",
+      "effectiveDate": "2026-11-30",
+      "employees": 90,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "Frontapp, Inc.",
@@ -74396,18 +74409,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Henry Bosma Orchards",
-      "normalized": "HENRY BOSMA ORCHARDS",
-      "city": "Granger",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-10-27",
-      "effectiveDate": "2026-11-30",
-      "employees": 90,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
       "employer": "Tawa, Inc. dba 99 Ranch Market",
       "normalized": "TAWA DBA 99 RANCH MARKET",
       "city": "Chino",
@@ -74466,6 +74467,30 @@
       "employees": 90,
       "layoffType": "Closure Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "DCS Corporation",
+      "normalized": "DCS",
+      "city": "Fort Belvoir VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-10-23",
+      "effectiveDate": null,
+      "employees": 65,
+      "layoffType": "Layoff",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
+    },
+    {
+      "employer": "HMS Host",
+      "normalized": "HMS HOST",
+      "city": "Seatac, Seattle",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-10-23",
+      "effectiveDate": "2026-12-31",
+      "employees": 135,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "Conduent State & Local Solutions, Inc.",
@@ -74528,30 +74553,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "DCS Corporation",
-      "normalized": "DCS",
-      "city": "Fort Belvoir VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-10-23",
-      "effectiveDate": null,
-      "employees": 65,
-      "layoffType": "Layoff",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
-    },
-    {
-      "employer": "HMS Host",
-      "normalized": "HMS HOST",
-      "city": "Seatac, Seattle",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-10-23",
-      "effectiveDate": "2026-12-31",
-      "employees": 135,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
       "employer": "Georg Fischer Signet LLC",
       "normalized": "GEORG FISCHER SIGNET",
       "city": "Baldwin Park",
@@ -74574,6 +74575,18 @@
       "employees": 67,
       "layoffType": "Layoff Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "DSquared Hospitality Company dba Sidekicks Pub",
+      "normalized": "DSQUARED HOSPITALITY DBA SIDEKICKS PUB",
+      "city": "Bellevue",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-10-21",
+      "effectiveDate": "2026-12-20",
+      "employees": 83,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "eBay Inc.",
@@ -74610,18 +74623,6 @@
       "employees": 751,
       "layoffType": "Closure Temporary",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "DSquared Hospitality Company dba Sidekicks Pub",
-      "normalized": "DSQUARED HOSPITALITY DBA SIDEKICKS PUB",
-      "city": "Bellevue",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-10-21",
-      "effectiveDate": "2026-12-20",
-      "employees": 83,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "Dreyer's Grand Ice Cream",
@@ -74744,30 +74745,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Netflix, Inc.",
-      "normalized": "NETFLIX",
-      "city": "Los Angeles",
-      "county": "Los Angeles",
-      "state": "CA",
-      "noticeDate": "2026-10-16",
-      "effectiveDate": "2026-09-14",
-      "employees": 267,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Netflix, Inc.",
-      "normalized": "NETFLIX",
-      "city": "Los Gatos",
-      "county": "Santa Clara",
-      "state": "CA",
-      "noticeDate": "2026-10-16",
-      "effectiveDate": "2026-09-14",
-      "employees": 227,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
       "employer": "Mars WrigleyConfectionary US, LLC",
       "normalized": "MARS WRIGLEYCONFECTIONARY",
       "city": "Newark",
@@ -74790,6 +74767,30 @@
       "employees": 282,
       "layoffType": null,
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "Netflix, Inc.",
+      "normalized": "NETFLIX",
+      "city": "Los Angeles",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-10-16",
+      "effectiveDate": "2026-09-14",
+      "employees": 267,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Netflix, Inc.",
+      "normalized": "NETFLIX",
+      "city": "Los Gatos",
+      "county": "Santa Clara",
+      "state": "CA",
+      "noticeDate": "2026-10-16",
+      "effectiveDate": "2026-09-14",
+      "employees": 227,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Fender Musical Instruments Corporation",
@@ -74972,18 +74973,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Jacuzzi",
-      "normalized": "JACUZZI",
-      "city": "Chino",
-      "county": "San Bernardino",
-      "state": "CA",
-      "noticeDate": "2026-10-08",
-      "effectiveDate": "2026-12-07",
-      "employees": 42,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
       "employer": "Petvet Care Centers LLC",
       "normalized": "PETVET CARE CENTERS",
       "city": "Egg Harbor Twp",
@@ -74996,6 +74985,18 @@
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
+      "employer": "Jacuzzi",
+      "normalized": "JACUZZI",
+      "city": "Chino",
+      "county": "San Bernardino",
+      "state": "CA",
+      "noticeDate": "2026-10-08",
+      "effectiveDate": "2026-12-07",
+      "employees": 42,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
       "employer": "Provider Partner Care Management L.P",
       "normalized": "PROVIDER PARTNER CARE MANAGEMENT L P",
       "city": "Fort Worth",
@@ -75006,18 +75007,6 @@
       "employees": 79,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
-    },
-    {
-      "employer": "Haas Automation, Inc.",
-      "normalized": "HAAS AUTOMATION",
-      "city": "Oxnard",
-      "county": "Ventura",
-      "state": "CA",
-      "noticeDate": "2026-10-07",
-      "effectiveDate": "2027-01-04",
-      "employees": 74,
-      "layoffType": "Relocation Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "The Washington Post",
@@ -75044,6 +75033,18 @@
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
+      "employer": "Haas Automation, Inc.",
+      "normalized": "HAAS AUTOMATION",
+      "city": "Oxnard",
+      "county": "Ventura",
+      "state": "CA",
+      "noticeDate": "2026-10-07",
+      "effectiveDate": "2027-01-04",
+      "employees": 74,
+      "layoffType": "Relocation Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
       "employer": "Cayuga Home for Children",
       "normalized": "CAYUGA HOME FOR CHILDREN",
       "city": "Arlington",
@@ -75054,6 +75055,18 @@
       "employees": 18,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
+    },
+    {
+      "employer": "Digital Room LLC",
+      "normalized": "DIGITAL ROOM",
+      "city": "Saddle Brook",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-10-06",
+      "employees": 69,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
       "employer": "Caribou Biosciences, Inc.",
@@ -75080,16 +75093,16 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Digital Room LLC",
-      "normalized": "DIGITAL ROOM",
-      "city": "Saddle Brook",
+      "employer": "Jack in the Box",
+      "normalized": "JACK IN THE BOX",
+      "city": "Kent",
       "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-10-06",
-      "employees": 69,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+      "state": "WA",
+      "noticeDate": "2026-10-05",
+      "effectiveDate": "2026-12-02",
+      "employees": 15,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "Kaiser Foundation Hospitals and Kaiser Foundation Health Plan, Inc.",
@@ -75176,18 +75189,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Jack in the Box",
-      "normalized": "JACK IN THE BOX",
-      "city": "Kent",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-10-05",
-      "effectiveDate": "2026-12-02",
-      "employees": 15,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
       "employer": "Grunt Style, LLC (San Antonio)",
       "normalized": "GRUNT STYLE (SAN ANTONIO)",
       "city": "San Antonio",
@@ -75210,18 +75211,6 @@
       "employees": 9,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
-    },
-    {
-      "employer": "Blue Diamond Growers",
-      "normalized": "BLUE DIAMOND GROWERS",
-      "city": "Sacramento",
-      "county": "Sacramento",
-      "state": "CA",
-      "noticeDate": "2026-10-02",
-      "effectiveDate": "2026-12-04",
-      "employees": 3,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Novartis Pharmaceuticals Corporation",
@@ -75296,63 +75285,15 @@
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
-      "employer": "TruFusion West Hollywood LLC",
-      "normalized": "TRUFUSION WEST HOLLYWOOD",
-      "city": "Los Angeles",
-      "county": "Los Angeles",
+      "employer": "Blue Diamond Growers",
+      "normalized": "BLUE DIAMOND GROWERS",
+      "city": "Sacramento",
+      "county": "Sacramento",
       "state": "CA",
-      "noticeDate": "2026-10-01",
-      "effectiveDate": "2026-11-30",
-      "employees": 92,
+      "noticeDate": "2026-10-02",
+      "effectiveDate": "2026-12-04",
+      "employees": 3,
       "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Magic Leap, Inc.",
-      "normalized": "MAGIC LEAP",
-      "city": "Sunnyvale",
-      "county": "Santa Clara",
-      "state": "CA",
-      "noticeDate": "2026-10-01",
-      "effectiveDate": "2026-12-01",
-      "employees": 5,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "ODS Technologies LP and Betfair Interactive US LLC",
-      "normalized": "ODS AND BETFAIR INTERACTIVE",
-      "city": "Los Angeles",
-      "county": "Los Angeles",
-      "state": "CA",
-      "noticeDate": "2026-10-01",
-      "effectiveDate": "2026-11-30",
-      "employees": 2,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Baloian Farms",
-      "normalized": "BALOIAN FARMS",
-      "city": "Fresno",
-      "county": "Fresno",
-      "state": "CA",
-      "noticeDate": "2026-10-01",
-      "effectiveDate": "2026-10-30",
-      "employees": 106,
-      "layoffType": "Layoff Temporary",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "24Hr Homecare",
-      "normalized": "24HR HOMECARE",
-      "city": "El Segundo",
-      "county": "Los Angeles",
-      "state": "CA",
-      "noticeDate": "2026-10-01",
-      "effectiveDate": "2026-12-17",
-      "employees": 875,
-      "layoffType": "Layoff Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
@@ -75416,6 +75357,66 @@
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
+      "employer": "TruFusion West Hollywood LLC",
+      "normalized": "TRUFUSION WEST HOLLYWOOD",
+      "city": "Los Angeles",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-10-01",
+      "effectiveDate": "2026-11-30",
+      "employees": 92,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Magic Leap, Inc.",
+      "normalized": "MAGIC LEAP",
+      "city": "Sunnyvale",
+      "county": "Santa Clara",
+      "state": "CA",
+      "noticeDate": "2026-10-01",
+      "effectiveDate": "2026-12-01",
+      "employees": 5,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "ODS Technologies LP and Betfair Interactive US LLC",
+      "normalized": "ODS AND BETFAIR INTERACTIVE",
+      "city": "Los Angeles",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-10-01",
+      "effectiveDate": "2026-11-30",
+      "employees": 2,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Baloian Farms",
+      "normalized": "BALOIAN FARMS",
+      "city": "Fresno",
+      "county": "Fresno",
+      "state": "CA",
+      "noticeDate": "2026-10-01",
+      "effectiveDate": "2026-10-30",
+      "employees": 106,
+      "layoffType": "Layoff Temporary",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "24Hr Homecare",
+      "normalized": "24HR HOMECARE",
+      "city": "El Segundo",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-10-01",
+      "effectiveDate": "2026-12-17",
+      "employees": 875,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
       "employer": "Charter Next Generation",
       "normalized": "CHARTER NEXT GENERATION",
       "city": "Grand Prairie",
@@ -75426,6 +75427,30 @@
       "employees": 56,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
+    },
+    {
+      "employer": "Samsung Electronics America, Inc.",
+      "normalized": "SAMSUNG ELECTRONICS AMERICA",
+      "city": "Englewood Cliffs",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-09-30",
+      "employees": 739,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "Carry-On-Trailer Inc (American Trailor World Corp-ATW)",
+      "normalized": "CARRY-ON-TRAILER (AMERICAN TRAILOR WORLD -ATW)",
+      "city": "Montross VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-09-30",
+      "effectiveDate": null,
+      "employees": 179,
+      "layoffType": "Closure",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
       "employer": "DLVR (A Corp)",
@@ -75512,28 +75537,16 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Samsung Electronics America, Inc.",
-      "normalized": "SAMSUNG ELECTRONICS AMERICA",
-      "city": "Englewood Cliffs",
+      "employer": "Haak Administrative Services LLC",
+      "normalized": "HAAK ADMINISTRATIVE",
+      "city": "Yakima County",
       "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-09-30",
-      "employees": 739,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "Carry-On-Trailer Inc (American Trailor World Corp-ATW)",
-      "normalized": "CARRY-ON-TRAILER (AMERICAN TRAILOR WORLD -ATW)",
-      "city": "Montross VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-09-30",
-      "effectiveDate": null,
-      "employees": 179,
-      "layoffType": "Closure",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
+      "state": "WA",
+      "noticeDate": "2026-09-29",
+      "effectiveDate": "2026-11-30",
+      "employees": 110,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "Workday Inc.",
@@ -75884,18 +75897,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Haak Administrative Services LLC",
-      "normalized": "HAAK ADMINISTRATIVE",
-      "city": "Yakima County",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-09-29",
-      "effectiveDate": "2026-11-30",
-      "employees": 110,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
       "employer": "Hello Bello Consumer Wellness",
       "normalized": "HELLO BELLO CONSUMER WELLNESS",
       "city": "Waco",
@@ -75906,42 +75907,6 @@
       "employees": 67,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
-    },
-    {
-      "employer": "Covenant Aviation Security, LLC",
-      "normalized": "COVENANT AVIATION SECURITY",
-      "city": "San Francisco",
-      "county": "San Francisco",
-      "state": "CA",
-      "noticeDate": "2026-09-28",
-      "effectiveDate": "2026-11-30",
-      "employees": 1279,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Corteva Agriscience LLC",
-      "normalized": "CORTEVA AGRISCIENCE",
-      "city": "Pittsburg",
-      "county": "Contra Costa",
-      "state": "CA",
-      "noticeDate": "2026-09-28",
-      "effectiveDate": "2026-10-30",
-      "employees": 2,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "McKinley Paper and Packaging Company",
-      "normalized": "MCKINLEY PAPER AND PACKAGING",
-      "city": "Cerritos",
-      "county": "Los Angeles",
-      "state": "CA",
-      "noticeDate": "2026-09-28",
-      "effectiveDate": "2026-11-30",
-      "employees": 45,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Kay and Associates Inc",
@@ -76064,6 +76029,42 @@
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
+      "employer": "Covenant Aviation Security, LLC",
+      "normalized": "COVENANT AVIATION SECURITY",
+      "city": "San Francisco",
+      "county": "San Francisco",
+      "state": "CA",
+      "noticeDate": "2026-09-28",
+      "effectiveDate": "2026-11-30",
+      "employees": 1279,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Corteva Agriscience LLC",
+      "normalized": "CORTEVA AGRISCIENCE",
+      "city": "Pittsburg",
+      "county": "Contra Costa",
+      "state": "CA",
+      "noticeDate": "2026-09-28",
+      "effectiveDate": "2026-10-30",
+      "employees": 2,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "McKinley Paper and Packaging Company",
+      "normalized": "MCKINLEY PAPER AND PACKAGING",
+      "city": "Cerritos",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-09-28",
+      "effectiveDate": "2026-11-30",
+      "employees": 45,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
       "employer": "Arl-La-Tex Financia Services",
       "normalized": "ARL-LA-TEX FINANCIA",
       "city": "Plano",
@@ -76098,6 +76099,18 @@
       "employees": 3445,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "International Paper, Barrington Box Plant",
+      "normalized": "INTERNATIONAL PAPER BARRINGTON BOX PLANT",
+      "city": "Barrington",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-09-24",
+      "employees": 126,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
       "employer": "Randstad Inhouse Services, LLC (Dreyer's)",
@@ -76172,18 +76185,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "International Paper, Barrington Box Plant",
-      "normalized": "INTERNATIONAL PAPER BARRINGTON BOX PLANT",
-      "city": "Barrington",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-09-24",
-      "employees": 126,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
       "employer": "Capstone Delivery Inc.",
       "normalized": "CAPSTONE DELIVERY",
       "city": "South Gate",
@@ -76230,6 +76231,30 @@
       "employees": 73,
       "layoffType": "Layoff Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Expedia, Inc.",
+      "normalized": "EXPEDIA",
+      "city": "Seattle",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-09-22",
+      "effectiveDate": "2026-11-21",
+      "employees": 58,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Microsoft",
+      "normalized": "MICROSOFT",
+      "city": "Redmond",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-09-22",
+      "effectiveDate": "2026-11-21",
+      "employees": 277,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "RTX",
@@ -76280,26 +76305,38 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Expedia, Inc.",
-      "normalized": "EXPEDIA",
-      "city": "Seattle",
+      "employer": "DNS Farm Services LLC",
+      "normalized": "DNS FARM",
+      "city": "Grant and Chelan Counties",
       "county": null,
       "state": "WA",
-      "noticeDate": "2026-09-22",
-      "effectiveDate": "2026-11-21",
-      "employees": 58,
+      "noticeDate": "2026-09-21",
+      "effectiveDate": "2026-09-17",
+      "employees": 238,
+      "layoffType": "Temporary",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "2EZY LLC",
+      "normalized": "2EZY",
+      "city": "Airway Heights",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-09-21",
+      "effectiveDate": "2026-09-30",
+      "employees": 120,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
-      "employer": "Microsoft",
-      "normalized": "MICROSOFT",
-      "city": "Redmond",
+      "employer": "BM Administrative Services",
+      "normalized": "BM ADMINISTRATIVE",
+      "city": "Yakima County",
       "county": null,
       "state": "WA",
-      "noticeDate": "2026-09-22",
-      "effectiveDate": "2026-11-21",
-      "employees": 277,
+      "noticeDate": "2026-09-21",
+      "effectiveDate": "2026-11-30",
+      "employees": 321,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
@@ -76472,38 +76509,62 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "DNS Farm Services LLC",
-      "normalized": "DNS FARM",
-      "city": "Grant and Chelan Counties",
+      "employer": "Verizon Corp Resources Group LLC",
+      "normalized": "VERIZON RESOURCES GROUP",
+      "city": "Basking Ridge",
       "county": null,
-      "state": "WA",
-      "noticeDate": "2026-09-21",
-      "effectiveDate": "2026-09-17",
-      "employees": 238,
-      "layoffType": "Temporary",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-09-18",
+      "employees": 35,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
-      "employer": "2EZY LLC",
-      "normalized": "2EZY",
-      "city": "Airway Heights",
+      "employer": "Prudential Insurance Company of America",
+      "normalized": "PRUDENTIAL INSURANCE OF AMERICA",
+      "city": "Newark",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-09-18",
+      "employees": 89,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "King Fuji Ranch, Inc.",
+      "normalized": "KING FUJI RANCH",
+      "city": "Mattawa",
       "county": null,
       "state": "WA",
-      "noticeDate": "2026-09-21",
-      "effectiveDate": "2026-09-30",
-      "employees": 120,
+      "noticeDate": "2026-09-18",
+      "effectiveDate": "2026-11-27",
+      "employees": 286,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
-      "employer": "BM Administrative Services",
-      "normalized": "BM ADMINISTRATIVE",
-      "city": "Yakima County",
+      "employer": "Comprehensive Life Resources",
+      "normalized": "COMPREHENSIVE LIFE RESOURCES",
+      "city": "Tacoma",
       "county": null,
       "state": "WA",
-      "noticeDate": "2026-09-21",
-      "effectiveDate": "2026-11-30",
-      "employees": 321,
+      "noticeDate": "2026-09-18",
+      "effectiveDate": "2026-11-21",
+      "employees": 92,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Providence Health & Services",
+      "normalized": "PROVIDENCE HEALTH",
+      "city": "Olympia",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-09-18",
+      "effectiveDate": "2026-11-18",
+      "employees": 3,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
@@ -76580,102 +76641,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Verizon Corp Resources Group LLC",
-      "normalized": "VERIZON RESOURCES GROUP",
-      "city": "Basking Ridge",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-09-18",
-      "employees": 35,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "Prudential Insurance Company of America",
-      "normalized": "PRUDENTIAL INSURANCE OF AMERICA",
-      "city": "Newark",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-09-18",
-      "employees": 89,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "King Fuji Ranch, Inc.",
-      "normalized": "KING FUJI RANCH",
-      "city": "Mattawa",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-09-18",
-      "effectiveDate": "2026-11-27",
-      "employees": 286,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
-      "employer": "Comprehensive Life Resources",
-      "normalized": "COMPREHENSIVE LIFE RESOURCES",
-      "city": "Tacoma",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-09-18",
-      "effectiveDate": "2026-11-21",
-      "employees": 92,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
-      "employer": "Providence Health & Services",
-      "normalized": "PROVIDENCE HEALTH",
-      "city": "Olympia",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-09-18",
-      "effectiveDate": "2026-11-18",
-      "employees": 3,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
-      "employer": "Amy's Kitchen, LLC",
-      "normalized": "AMY'S KITCHEN",
-      "city": "Santa Rosa",
-      "county": "Sonoma",
-      "state": "CA",
-      "noticeDate": "2026-09-17",
-      "effectiveDate": "2026-12-18",
-      "employees": 200,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Safeway, Inc. - Stoneridge Mall Road",
-      "normalized": "SAFEWAY - STONERIDGE MALL ROAD",
-      "city": "Pleasanton",
-      "county": "Alameda",
-      "state": "CA",
-      "noticeDate": "2026-09-17",
-      "effectiveDate": "2026-11-20",
-      "employees": 4,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Safeway, Inc. - Dublin Canyon Road",
-      "normalized": "SAFEWAY - DUBLIN CANYON ROAD",
-      "city": "Pleasanton",
-      "county": "Alameda",
-      "state": "CA",
-      "noticeDate": "2026-09-17",
-      "effectiveDate": "2026-11-20",
-      "employees": 46,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
       "employer": "TLC Orchards LLC",
       "normalized": "TLC ORCHARDS",
       "city": "Wapato",
@@ -76724,15 +76689,39 @@
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
-      "employer": "Maya Cinemas Fresno 16",
-      "normalized": "MAYA CINEMAS FRESNO 16",
-      "city": "Fresno",
-      "county": "Fresno",
+      "employer": "Amy's Kitchen, LLC",
+      "normalized": "AMY'S KITCHEN",
+      "city": "Santa Rosa",
+      "county": "Sonoma",
       "state": "CA",
-      "noticeDate": "2026-09-16",
-      "effectiveDate": "2026-09-15",
-      "employees": 86,
+      "noticeDate": "2026-09-17",
+      "effectiveDate": "2026-12-18",
+      "employees": 200,
       "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Safeway, Inc. - Stoneridge Mall Road",
+      "normalized": "SAFEWAY - STONERIDGE MALL ROAD",
+      "city": "Pleasanton",
+      "county": "Alameda",
+      "state": "CA",
+      "noticeDate": "2026-09-17",
+      "effectiveDate": "2026-11-20",
+      "employees": 4,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Safeway, Inc. - Dublin Canyon Road",
+      "normalized": "SAFEWAY - DUBLIN CANYON ROAD",
+      "city": "Pleasanton",
+      "county": "Alameda",
+      "state": "CA",
+      "noticeDate": "2026-09-17",
+      "effectiveDate": "2026-11-20",
+      "employees": 46,
+      "layoffType": "Layoff Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
@@ -76760,6 +76749,18 @@
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
+      "employer": "Maya Cinemas Fresno 16",
+      "normalized": "MAYA CINEMAS FRESNO 16",
+      "city": "Fresno",
+      "county": "Fresno",
+      "state": "CA",
+      "noticeDate": "2026-09-16",
+      "effectiveDate": "2026-09-15",
+      "employees": 86,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
       "employer": "Truist Bank",
       "normalized": "TRUIST BANK",
       "city": "Arlington",
@@ -76770,6 +76771,42 @@
       "employees": 205,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
+    },
+    {
+      "employer": "AT&T",
+      "normalized": "AT T",
+      "city": "Cumberland County",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-09-15",
+      "employees": 146,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "Bechtel Power Corporation",
+      "normalized": "BECHTEL POWER",
+      "city": "Reston VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-09-15",
+      "effectiveDate": null,
+      "employees": 200,
+      "layoffType": "Closure",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
+    },
+    {
+      "employer": "Loftus Administrative Services LLC",
+      "normalized": "LOFTUS ADMINISTRATIVE",
+      "city": "Yakima County",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-09-15",
+      "effectiveDate": "2026-11-15",
+      "employees": 376,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "Full Steam Staffing (2121 Boeing Way)",
@@ -76844,38 +76881,26 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "AT&T",
-      "normalized": "AT T",
-      "city": "Cumberland County",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-09-15",
-      "employees": 146,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "Bechtel Power Corporation",
-      "normalized": "BECHTEL POWER",
-      "city": "Reston VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-09-15",
-      "effectiveDate": null,
-      "employees": 200,
-      "layoffType": "Closure",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
-    },
-    {
-      "employer": "Loftus Administrative Services LLC",
-      "normalized": "LOFTUS ADMINISTRATIVE",
-      "city": "Yakima County",
+      "employer": "Oracle America, Inc.",
+      "normalized": "ORACLE AMERICA",
+      "city": "Seattle",
       "county": null,
       "state": "WA",
-      "noticeDate": "2026-09-15",
-      "effectiveDate": "2026-11-15",
-      "employees": 376,
+      "noticeDate": "2026-09-14",
+      "effectiveDate": "2026-11-13",
+      "employees": 359,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Blue Cascade Orchards",
+      "normalized": "BLUE CASCADE ORCHARDS",
+      "city": "Yakima, Okanogan, Franklin, Grant, Adams, Walla Walla, and Benton Counties",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-09-14",
+      "effectiveDate": "2026-11-20",
+      "employees": 792,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
@@ -76928,30 +76953,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Oracle America, Inc.",
-      "normalized": "ORACLE AMERICA",
-      "city": "Seattle",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-09-14",
-      "effectiveDate": "2026-11-13",
-      "employees": 359,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
-      "employer": "Blue Cascade Orchards",
-      "normalized": "BLUE CASCADE ORCHARDS",
-      "city": "Yakima, Okanogan, Franklin, Grant, Adams, Walla Walla, and Benton Counties",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-09-14",
-      "effectiveDate": "2026-11-20",
-      "employees": 792,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
       "employer": "4XH Logistics LLC",
       "normalized": "4XH LOGISTICS",
       "city": "San Antonio",
@@ -76974,18 +76975,6 @@
       "employees": 121,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
-    },
-    {
-      "employer": "LeeMah Electronics",
-      "normalized": "LEEMAH ELECTRONICS",
-      "city": "Brisbane",
-      "county": "San Mateo",
-      "state": "CA",
-      "noticeDate": "2026-09-11",
-      "effectiveDate": "2026-12-21",
-      "employees": 62,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Fiserv Solutions LLC",
@@ -77024,15 +77013,15 @@
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
-      "employer": "Fuji Food Products, Inc.",
-      "normalized": "FUJI FOOD PRODUCTS",
-      "city": "Santa Fe Springs",
-      "county": "Los Angeles",
+      "employer": "LeeMah Electronics",
+      "normalized": "LEEMAH ELECTRONICS",
+      "city": "Brisbane",
+      "county": "San Mateo",
       "state": "CA",
-      "noticeDate": "2026-09-10",
-      "effectiveDate": "2026-11-13",
-      "employees": 35,
-      "layoffType": "Layoff Permanent",
+      "noticeDate": "2026-09-11",
+      "effectiveDate": "2026-12-21",
+      "employees": 62,
+      "layoffType": "Closure Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
@@ -77057,6 +77046,30 @@
       "effectiveDate": "2026-11-10",
       "employees": 1220,
       "layoffType": "Temporary",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Fuji Food Products, Inc.",
+      "normalized": "FUJI FOOD PRODUCTS",
+      "city": "Santa Fe Springs",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-09-10",
+      "effectiveDate": "2026-11-13",
+      "employees": 35,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Cascade View Fruit & Cold Storage, LLC",
+      "normalized": "CASCADE VIEW FRUIT COLD STORAGE",
+      "city": "Selah",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-09-09",
+      "effectiveDate": "2026-11-15",
+      "employees": 259,
+      "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
@@ -77228,18 +77241,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Cascade View Fruit & Cold Storage, LLC",
-      "normalized": "CASCADE VIEW FRUIT COLD STORAGE",
-      "city": "Selah",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-09-09",
-      "effectiveDate": "2026-11-15",
-      "employees": 259,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
       "employer": "Conifer's Health Solutions",
       "normalized": "CONIFER'S HEALTH",
       "city": "Dallas",
@@ -77300,6 +77301,18 @@
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
     },
     {
+      "employer": "Merck & Co",
+      "normalized": "MERCK",
+      "city": "Rahway",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-09-04",
+      "employees": 88,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
       "employer": "SonTek (Xylem, Inc.)",
       "normalized": "SONTEK (XYLEM )",
       "city": "San Diego",
@@ -77336,16 +77349,16 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Merck & Co",
-      "normalized": "MERCK",
-      "city": "Rahway",
+      "employer": "Gilbert Orchards, Inc.",
+      "normalized": "GILBERT ORCHARDS",
+      "city": "Yakima, Franklin and Grant Counties",
       "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-09-04",
-      "employees": 88,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+      "state": "WA",
+      "noticeDate": "2026-09-03",
+      "effectiveDate": "2026-11-22",
+      "employees": 518,
+      "layoffType": "Temporary",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "OVG Hospitality",
@@ -77360,14 +77373,38 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Gilbert Orchards, Inc.",
-      "normalized": "GILBERT ORCHARDS",
-      "city": "Yakima, Franklin and Grant Counties",
+      "employer": "Qualtrics LLC",
+      "normalized": "QUALTRICS",
+      "city": "Seattle",
       "county": null,
       "state": "WA",
-      "noticeDate": "2026-09-03",
-      "effectiveDate": "2026-11-22",
-      "employees": 518,
+      "noticeDate": "2026-09-02",
+      "effectiveDate": "2026-10-18",
+      "employees": 117,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Uber Technologies Inc",
+      "normalized": "UBER",
+      "city": "Seattle",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-09-02",
+      "effectiveDate": "2026-11-02",
+      "employees": 93,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Sundquist Fruit, LLC",
+      "normalized": "SUNDQUIST FRUIT",
+      "city": "Yakima and Franklin Counties",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-09-02",
+      "effectiveDate": "2026-11-15",
+      "employees": 243,
       "layoffType": "Temporary",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
@@ -77480,42 +77517,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Qualtrics LLC",
-      "normalized": "QUALTRICS",
-      "city": "Seattle",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-09-02",
-      "effectiveDate": "2026-10-18",
-      "employees": 117,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
-      "employer": "Uber Technologies Inc",
-      "normalized": "UBER",
-      "city": "Seattle",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-09-02",
-      "effectiveDate": "2026-11-02",
-      "employees": 93,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
-      "employer": "Sundquist Fruit, LLC",
-      "normalized": "SUNDQUIST FRUIT",
-      "city": "Yakima and Franklin Counties",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-09-02",
-      "effectiveDate": "2026-11-15",
-      "employees": 243,
-      "layoffType": "Temporary",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
       "employer": "Louisiana-Pacific",
       "normalized": "LOUISIANA-PACIFIC",
       "city": "Jasper",
@@ -77526,6 +77527,30 @@
       "employees": 150,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
+    },
+    {
+      "employer": "Gerresheimer",
+      "normalized": "GERRESHEIMER",
+      "city": "Vineland",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-09-01",
+      "employees": 139,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "Georgia-Pacific Gypsum LLC",
+      "normalized": "GEORGIA-PACIFIC GYPSUM",
+      "city": "Tacoma",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-09-01",
+      "effectiveDate": "2026-10-30",
+      "employees": 120,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "Renewal by Andersen LLC",
@@ -77600,26 +77625,38 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Gerresheimer",
-      "normalized": "GERRESHEIMER",
-      "city": "Vineland",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-09-01",
-      "employees": 139,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "Georgia-Pacific Gypsum LLC",
-      "normalized": "GEORGIA-PACIFIC GYPSUM",
-      "city": "Tacoma",
+      "employer": "Amazon",
+      "normalized": "AMAZON",
+      "city": "Seattle, Bellevue, Sumner",
       "county": null,
       "state": "WA",
-      "noticeDate": "2026-09-01",
-      "effectiveDate": "2026-10-30",
-      "employees": 120,
+      "noticeDate": "2026-08-31",
+      "effectiveDate": "2026-10-01",
+      "employees": 121,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Maverick Washington LLC / Riverside Casino",
+      "normalized": "MAVERICK WASHINGTON / RIVERSIDE CASINO",
+      "city": "Tukwila",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-08-31",
+      "effectiveDate": "2026-11-01",
+      "employees": 142,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Maverick Washington LLC / Great American Casino",
+      "normalized": "MAVERICK WASHINGTON / GREAT AMERICAN CASINO",
+      "city": "Tukwila",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-08-31",
+      "effectiveDate": "2026-11-01",
+      "employees": 96,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
@@ -77672,42 +77709,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Amazon",
-      "normalized": "AMAZON",
-      "city": "Seattle, Bellevue, Sumner",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-08-31",
-      "effectiveDate": "2026-10-01",
-      "employees": 121,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
-      "employer": "Maverick Washington LLC / Riverside Casino",
-      "normalized": "MAVERICK WASHINGTON / RIVERSIDE CASINO",
-      "city": "Tukwila",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-08-31",
-      "effectiveDate": "2026-11-01",
-      "employees": 142,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
-      "employer": "Maverick Washington LLC / Great American Casino",
-      "normalized": "MAVERICK WASHINGTON / GREAT AMERICAN CASINO",
-      "city": "Tukwila",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-08-31",
-      "effectiveDate": "2026-11-01",
-      "employees": 96,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
       "employer": "MCD Innovations (2026)",
       "normalized": "MCD INNOVATIONS (2026)",
       "city": "McKinney",
@@ -77718,6 +77719,30 @@
       "employees": 54,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
+    },
+    {
+      "employer": "Crothall Healthcare",
+      "normalized": "CROTHALL HEALTHCARE",
+      "city": "Richmond VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-08-28",
+      "effectiveDate": null,
+      "employees": 545,
+      "layoffType": "Closure",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
+    },
+    {
+      "employer": "Columbia Hospitality, Inc",
+      "normalized": "COLUMBIA HOSPITALITY",
+      "city": "Kenmore",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-08-28",
+      "effectiveDate": "2026-10-30",
+      "employees": 86,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "Stanford Health Care - 1830 Embarcadero Rd.",
@@ -77862,30 +77887,6 @@
       "employees": 108,
       "layoffType": "Closure Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Crothall Healthcare",
-      "normalized": "CROTHALL HEALTHCARE",
-      "city": "Richmond VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-08-28",
-      "effectiveDate": null,
-      "employees": 545,
-      "layoffType": "Closure",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
-    },
-    {
-      "employer": "Columbia Hospitality, Inc",
-      "normalized": "COLUMBIA HOSPITALITY",
-      "city": "Kenmore",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-08-28",
-      "effectiveDate": "2026-10-30",
-      "employees": 86,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "CTI Foods Bean, LLC",
@@ -78212,6 +78213,66 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
+      "employer": "Novartis Group",
+      "normalized": "NOVARTIS GROUP",
+      "city": "East Hanover",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-08-21",
+      "employees": 76,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "Johnson & Johnson",
+      "normalized": "JOHNSON JOHNSON",
+      "city": "New Brunswick",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-08-21",
+      "employees": 86,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "Cenlar FSB",
+      "normalized": "CENLAR FSB",
+      "city": "Ewing Twp.",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-08-21",
+      "employees": 50,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "Twin City Foods, Inc.",
+      "normalized": "TWIN CITY FOODS",
+      "city": "Ellensburg",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-08-21",
+      "effectiveDate": "2026-11-02",
+      "employees": 109,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Borton & Sons, Inc.",
+      "normalized": "BORTON SONS",
+      "city": "Yakima, Zillah, Pasco, Burbank, Prescott, Soap Lake, Othello, Mesa",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-08-21",
+      "effectiveDate": "2026-11-08",
+      "employees": 928,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
       "employer": "Blue Shield of California",
       "normalized": "BLUE SHIELD OF CALIFORNIA",
       "city": "Oakland",
@@ -78320,62 +78381,26 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Novartis Group",
-      "normalized": "NOVARTIS GROUP",
-      "city": "East Hanover",
+      "employer": "Meta",
+      "normalized": "META",
+      "city": "Statewide",
       "county": null,
       "state": "NJ",
       "noticeDate": null,
-      "effectiveDate": "2026-08-21",
-      "employees": 76,
+      "effectiveDate": "2026-08-20",
+      "employees": 74,
       "layoffType": null,
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
-      "employer": "Johnson & Johnson",
-      "normalized": "JOHNSON JOHNSON",
-      "city": "New Brunswick",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-08-21",
-      "employees": 86,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "Cenlar FSB",
-      "normalized": "CENLAR FSB",
-      "city": "Ewing Twp.",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-08-21",
-      "employees": 50,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "Twin City Foods, Inc.",
-      "normalized": "TWIN CITY FOODS",
-      "city": "Ellensburg",
+      "employer": "Starbucks",
+      "normalized": "STARBUCKS",
+      "city": "Seattle",
       "county": null,
       "state": "WA",
-      "noticeDate": "2026-08-21",
-      "effectiveDate": "2026-11-02",
-      "employees": 109,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
-      "employer": "Borton & Sons, Inc.",
-      "normalized": "BORTON SONS",
-      "city": "Yakima, Zillah, Pasco, Burbank, Prescott, Soap Lake, Othello, Mesa",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-08-21",
-      "effectiveDate": "2026-11-08",
-      "employees": 928,
+      "noticeDate": "2026-08-20",
+      "effectiveDate": "2026-10-19",
+      "employees": 224,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
@@ -78428,28 +78453,16 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Meta",
-      "normalized": "META",
-      "city": "Statewide",
+      "employer": "JP Morgan Chase",
+      "normalized": "JP MORGAN CHASE",
+      "city": "Jersey City",
       "county": null,
       "state": "NJ",
       "noticeDate": null,
-      "effectiveDate": "2026-08-20",
-      "employees": 74,
+      "effectiveDate": "2026-08-19",
+      "employees": 63,
       "layoffType": null,
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "Starbucks",
-      "normalized": "STARBUCKS",
-      "city": "Seattle",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-08-20",
-      "effectiveDate": "2026-10-19",
-      "employees": 224,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "Stone Brewing Co., LLC - Executive Place",
@@ -78500,16 +78513,16 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "JP Morgan Chase",
-      "normalized": "JP MORGAN CHASE",
-      "city": "Jersey City",
+      "employer": "TT Commerce & Global Services",
+      "normalized": "TT COMMERCE GLOBAL",
+      "city": "Bellevue",
       "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-08-19",
-      "employees": 63,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+      "state": "WA",
+      "noticeDate": "2026-08-18",
+      "effectiveDate": "2026-10-19",
+      "employees": 75,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "Corteva Agriscience LLC",
@@ -78896,16 +78909,16 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "TT Commerce & Global Services",
-      "normalized": "TT COMMERCE GLOBAL",
-      "city": "Bellevue",
+      "employer": "TekSynap Corporation",
+      "normalized": "TEKSYNAP",
+      "city": "Statewide VA",
       "county": null,
-      "state": "WA",
-      "noticeDate": "2026-08-18",
-      "effectiveDate": "2026-10-19",
-      "employees": 75,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+      "state": "VA",
+      "noticeDate": "2026-08-17",
+      "effectiveDate": null,
+      "employees": 9,
+      "layoffType": "Layoff",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
       "employer": "Roskam Baking Company dba Organic Milling",
@@ -78944,18 +78957,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "TekSynap Corporation",
-      "normalized": "TEKSYNAP",
-      "city": "Statewide VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-08-17",
-      "effectiveDate": null,
-      "employees": 9,
-      "layoffType": "Layoff",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
-    },
-    {
       "employer": "Acme Markets Inc.",
       "normalized": "ACME MARKETS",
       "city": "Edgewater",
@@ -78966,18 +78967,6 @@
       "employees": 115,
       "layoffType": null,
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "Flying Food Group, LLC",
-      "normalized": "FLYING FOOD GROUP",
-      "city": "Burlingame",
-      "county": "San Mateo",
-      "state": "CA",
-      "noticeDate": "2026-08-14",
-      "effectiveDate": "2026-10-13",
-      "employees": 72,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Embassy Suites by Hilton",
@@ -79004,6 +78993,18 @@
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
+      "employer": "Flying Food Group, LLC",
+      "normalized": "FLYING FOOD GROUP",
+      "city": "Burlingame",
+      "county": "San Mateo",
+      "state": "CA",
+      "noticeDate": "2026-08-14",
+      "effectiveDate": "2026-10-13",
+      "employees": 72,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
       "employer": "Universal City Studios Productions LLLP",
       "normalized": "UNIVERSAL CITY STUDIOS PRODUCTIONS LLLP",
       "city": "Universal City",
@@ -79028,18 +79029,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Silgan Containers",
-      "normalized": "SILGAN CONTAINERS",
-      "city": "Riverbank",
-      "county": "Stanislaus",
-      "state": "CA",
-      "noticeDate": "2026-08-12",
-      "effectiveDate": "2026-10-12",
-      "employees": 120,
-      "layoffType": "Layoff Temporary",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
       "employer": "Jack in the Box",
       "normalized": "JACK IN THE BOX",
       "city": "Everett",
@@ -79050,6 +79039,18 @@
       "employees": 24,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Silgan Containers",
+      "normalized": "SILGAN CONTAINERS",
+      "city": "Riverbank",
+      "county": "Stanislaus",
+      "state": "CA",
+      "noticeDate": "2026-08-12",
+      "effectiveDate": "2026-10-12",
+      "employees": 120,
+      "layoffType": "Layoff Temporary",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Postal Center International, Inc",
@@ -79460,30 +79461,6 @@
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
     },
     {
-      "employer": "Renteria Vineyard Management",
-      "normalized": "RENTERIA VINEYARD MANAGEMENT",
-      "city": "Napa",
-      "county": "Napa",
-      "state": "CA",
-      "noticeDate": "2026-08-07",
-      "effectiveDate": "2026-10-15",
-      "employees": 91,
-      "layoffType": "Layoff Temporary",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "G3 Enterprises",
-      "normalized": "G3 ENTERPRISES",
-      "city": "Modesto",
-      "county": "Stanislaus",
-      "state": "CA",
-      "noticeDate": "2026-08-07",
-      "effectiveDate": "2026-10-06",
-      "employees": 66,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
       "employer": "Verizon",
       "normalized": "VERIZON",
       "city": "Basking Ridge",
@@ -79518,6 +79495,30 @@
       "employees": 156,
       "layoffType": null,
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "Renteria Vineyard Management",
+      "normalized": "RENTERIA VINEYARD MANAGEMENT",
+      "city": "Napa",
+      "county": "Napa",
+      "state": "CA",
+      "noticeDate": "2026-08-07",
+      "effectiveDate": "2026-10-15",
+      "employees": 91,
+      "layoffType": "Layoff Temporary",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "G3 Enterprises",
+      "normalized": "G3 ENTERPRISES",
+      "city": "Modesto",
+      "county": "Stanislaus",
+      "state": "CA",
+      "noticeDate": "2026-08-07",
+      "effectiveDate": "2026-10-06",
+      "employees": 66,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "LAZ Parking California (9610 Sky Way)",
@@ -79568,6 +79569,30 @@
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
     },
     {
+      "employer": "Google",
+      "normalized": "GOOGLE",
+      "city": "Various locations in Washington",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-08-05",
+      "effectiveDate": "2026-09-06",
+      "employees": 52,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Salesforce, Inc.",
+      "normalized": "SALESFORCE",
+      "city": "Seattle, Bellevue",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-08-05",
+      "effectiveDate": "2026-10-05",
+      "employees": 59,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
       "employer": "Eclipse Advantage, LLC",
       "normalized": "ECLIPSE ADVANTAGE",
       "city": "Ontario",
@@ -79604,30 +79629,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Google",
-      "normalized": "GOOGLE",
-      "city": "Various locations in Washington",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-08-05",
-      "effectiveDate": "2026-09-06",
-      "employees": 52,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
-      "employer": "Salesforce, Inc.",
-      "normalized": "SALESFORCE",
-      "city": "Seattle, Bellevue",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-08-05",
-      "effectiveDate": "2026-10-05",
-      "employees": 59,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
       "employer": "Essendant",
       "normalized": "ESSENDANT",
       "city": "Irving",
@@ -79638,18 +79639,6 @@
       "employees": 136,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
-    },
-    {
-      "employer": "Nutanix, Inc.",
-      "normalized": "NUTANIX",
-      "city": "San Jose",
-      "county": "Santa Clara",
-      "state": "CA",
-      "noticeDate": "2026-08-04",
-      "effectiveDate": "2026-10-05",
-      "employees": 65,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Danone North America",
@@ -79676,6 +79665,18 @@
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
+      "employer": "Nutanix, Inc.",
+      "normalized": "NUTANIX",
+      "city": "San Jose",
+      "county": "Santa Clara",
+      "state": "CA",
+      "noticeDate": "2026-08-04",
+      "effectiveDate": "2026-10-05",
+      "employees": 65,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
       "employer": "80 Acres Farms",
       "normalized": "80 ACRES FARMS",
       "city": "San Antonio",
@@ -79686,30 +79687,6 @@
       "employees": 166,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
-    },
-    {
-      "employer": "Essendant Co.",
-      "normalized": "ESSENDANT",
-      "city": "Perris",
-      "county": "Riverside",
-      "state": "CA",
-      "noticeDate": "2026-08-03",
-      "effectiveDate": "2026-10-03",
-      "employees": 4,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Essendant Co.",
-      "normalized": "ESSENDANT",
-      "city": "Sacramento",
-      "county": "Sacramento",
-      "state": "CA",
-      "noticeDate": "2026-08-03",
-      "effectiveDate": "2026-10-03",
-      "employees": 99,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Federal Express Corporation",
@@ -79758,6 +79735,30 @@
       "employees": 55,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Essendant Co.",
+      "normalized": "ESSENDANT",
+      "city": "Perris",
+      "county": "Riverside",
+      "state": "CA",
+      "noticeDate": "2026-08-03",
+      "effectiveDate": "2026-10-03",
+      "employees": 4,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Essendant Co.",
+      "normalized": "ESSENDANT",
+      "city": "Sacramento",
+      "county": "Sacramento",
+      "state": "CA",
+      "noticeDate": "2026-08-03",
+      "effectiveDate": "2026-10-03",
+      "employees": 99,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "DoubleTree by Hilton",
@@ -79830,6 +79831,42 @@
       "employees": 59,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
+    },
+    {
+      "employer": "Fulton Bank",
+      "normalized": "FULTON BANK",
+      "city": "Parsippany",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-07-31",
+      "employees": 95,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "Visa",
+      "normalized": "VISA",
+      "city": "Bellevue",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-07-31",
+      "effectiveDate": "2026-10-01",
+      "employees": 70,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "I.Q. Data International, Inc.",
+      "normalized": "I Q DATA INTERNATIONAL",
+      "city": "Bothell",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-07-31",
+      "effectiveDate": "2026-10-01",
+      "employees": 101,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "WeDriveU, Inc.",
@@ -79940,42 +79977,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Fulton Bank",
-      "normalized": "FULTON BANK",
-      "city": "Parsippany",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-07-31",
-      "employees": 95,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "Visa",
-      "normalized": "VISA",
-      "city": "Bellevue",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-07-31",
-      "effectiveDate": "2026-10-01",
-      "employees": 70,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
-      "employer": "I.Q. Data International, Inc.",
-      "normalized": "I Q DATA INTERNATIONAL",
-      "city": "Bothell",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-07-31",
-      "effectiveDate": "2026-10-01",
-      "employees": 101,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
       "employer": "Veritone, Inc.",
       "normalized": "VERITONE",
       "city": "Irvine",
@@ -80022,6 +80023,18 @@
       "employees": 62,
       "layoffType": "Closure Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "No Meat Factory USA Inc",
+      "normalized": "NO MEAT FACTORY",
+      "city": "Stanwood",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-07-28",
+      "effectiveDate": "2026-07-27",
+      "employees": 113,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
       "employer": "ServiceNow, Inc.",
@@ -80096,16 +80109,16 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "No Meat Factory USA Inc",
-      "normalized": "NO MEAT FACTORY",
-      "city": "Stanwood",
+      "employer": "FreshRealm, Inc.",
+      "normalized": "FRESHREALM",
+      "city": "Linden",
       "county": null,
-      "state": "WA",
-      "noticeDate": "2026-07-28",
+      "state": "NJ",
+      "noticeDate": null,
       "effectiveDate": "2026-07-27",
-      "employees": 113,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+      "employees": 628,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
       "employer": "PD Systems",
@@ -80300,14 +80313,14 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "FreshRealm, Inc.",
-      "normalized": "FRESHREALM",
-      "city": "Linden",
+      "employer": "Novartis",
+      "normalized": "NOVARTIS",
+      "city": "East Hanover",
       "county": null,
       "state": "NJ",
       "noticeDate": null,
-      "effectiveDate": "2026-07-27",
-      "employees": 628,
+      "effectiveDate": "2026-07-24",
+      "employees": 60,
       "layoffType": null,
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
@@ -80382,18 +80395,6 @@
       "employees": 164,
       "layoffType": "Closure Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Novartis",
-      "normalized": "NOVARTIS",
-      "city": "East Hanover",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-07-24",
-      "employees": 60,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
       "employer": "Fortrex",
@@ -80552,6 +80553,30 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
+      "employer": "Alan Ritchey, Inc.",
+      "normalized": "ALAN RITCHEY",
+      "city": "Phillipsburg",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-07-17",
+      "employees": 176,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
+      "employer": "Prudential Insurance Company of America",
+      "normalized": "PRUDENTIAL INSURANCE OF AMERICA",
+      "city": "Newark",
+      "county": null,
+      "state": "NJ",
+      "noticeDate": null,
+      "effectiveDate": "2026-07-17",
+      "employees": 53,
+      "layoffType": null,
+      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
+    },
+    {
       "employer": "NBCUniversal Media, LLC - 1320",
       "normalized": "NBCUNIVERSAL MEDIA - 1320",
       "city": "Universal City",
@@ -80624,30 +80649,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Alan Ritchey, Inc.",
-      "normalized": "ALAN RITCHEY",
-      "city": "Phillipsburg",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-07-17",
-      "employees": 176,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "Prudential Insurance Company of America",
-      "normalized": "PRUDENTIAL INSURANCE OF AMERICA",
-      "city": "Newark",
-      "county": null,
-      "state": "NJ",
-      "noticeDate": null,
-      "effectiveDate": "2026-07-17",
-      "employees": 53,
-      "layoffType": null,
-      "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
       "employer": "International Paper- (Carrollton)",
       "normalized": "INTERNATIONAL PAPER- (CARROLLTON)",
       "city": "Carrollton",
@@ -80658,30 +80659,6 @@
       "employees": 58,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
-    },
-    {
-      "employer": "Phillips 66",
-      "normalized": "PHILLIPS 66",
-      "city": "Wilmington",
-      "county": "Los Angeles",
-      "state": "CA",
-      "noticeDate": "2026-07-16",
-      "effectiveDate": "2026-09-16",
-      "employees": 5,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Aramark Campus, LLC",
-      "normalized": "ARAMARK CAMPUS",
-      "city": "Redlands",
-      "county": "San Bernardino",
-      "state": "CA",
-      "noticeDate": "2026-07-16",
-      "effectiveDate": "2026-07-31",
-      "employees": 94,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Bristol Myers Squibb",
@@ -80706,6 +80683,30 @@
       "employees": 54,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Phillips 66",
+      "normalized": "PHILLIPS 66",
+      "city": "Wilmington",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-07-16",
+      "effectiveDate": "2026-09-16",
+      "employees": 5,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Aramark Campus, LLC",
+      "normalized": "ARAMARK CAMPUS",
+      "city": "Redlands",
+      "county": "San Bernardino",
+      "state": "CA",
+      "noticeDate": "2026-07-16",
+      "effectiveDate": "2026-07-31",
+      "employees": 94,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Eargo, Inc.",
@@ -80864,6 +80865,18 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
+      "employer": "Emerson",
+      "normalized": "EMERSON",
+      "city": "Charlottesville  VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2026-07-09",
+      "effectiveDate": null,
+      "employees": 139,
+      "layoffType": "Closure",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
+    },
+    {
       "employer": "Xpress Delivery LLC (DSJ9)",
       "normalized": "XPRESS DELIVERY (DSJ9)",
       "city": "Oakland",
@@ -80888,18 +80901,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Emerson",
-      "normalized": "EMERSON",
-      "city": "Charlottesville  VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2026-07-09",
-      "effectiveDate": null,
-      "employees": 139,
-      "layoffType": "Closure",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
-    },
-    {
       "employer": "Charter Communications,LLC",
       "normalized": "CHARTER COMMUNICATIONS",
       "city": "Austin",
@@ -80910,18 +80911,6 @@
       "employees": 112,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
-    },
-    {
-      "employer": "Sentinel Restaurant & Hospitality Group LLC",
-      "normalized": "SENTINEL RESTAURANT HOSPITALITY GROUP",
-      "city": "Laguna Beach",
-      "county": "Orange",
-      "state": "CA",
-      "noticeDate": "2026-07-08",
-      "effectiveDate": "2026-09-08",
-      "employees": 113,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "JP Morgan Chase",
@@ -80958,6 +80947,18 @@
       "employees": 3,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Sentinel Restaurant & Hospitality Group LLC",
+      "normalized": "SENTINEL RESTAURANT HOSPITALITY GROUP",
+      "city": "Laguna Beach",
+      "county": "Orange",
+      "state": "CA",
+      "noticeDate": "2026-07-08",
+      "effectiveDate": "2026-09-08",
+      "employees": 113,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "LeeMAH Electronics",
@@ -81008,6 +81009,18 @@
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
     },
     {
+      "employer": "Microsoft",
+      "normalized": "MICROSOFT",
+      "city": "Redmond",
+      "county": null,
+      "state": "WA",
+      "noticeDate": "2026-07-06",
+      "effectiveDate": "2026-09-04",
+      "employees": 605,
+      "layoffType": "Permanent",
+      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
       "employer": "Obsidian",
       "normalized": "OBSIDIAN",
       "city": "Irvine",
@@ -81032,18 +81045,6 @@
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
-      "employer": "Microsoft",
-      "normalized": "MICROSOFT",
-      "city": "Redmond",
-      "county": null,
-      "state": "WA",
-      "noticeDate": "2026-07-06",
-      "effectiveDate": "2026-09-04",
-      "employees": 605,
-      "layoffType": "Permanent",
-      "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
-    },
-    {
       "employer": "Winfit LLC",
       "normalized": "WINFIT",
       "city": "Mercer County",
@@ -81066,42 +81067,6 @@
       "employees": 83,
       "layoffType": null,
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
-    },
-    {
-      "employer": "Blue Diamond Growers",
-      "normalized": "BLUE DIAMOND GROWERS",
-      "city": "Sacramento",
-      "county": "Sacramento",
-      "state": "CA",
-      "noticeDate": "2026-07-02",
-      "effectiveDate": "2026-09-04",
-      "employees": 31,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Kingdom Animalia, LLC (Hourglass Cosmetics)",
-      "normalized": "KINGDOM ANIMALIA (HOURGLASS COSMETICS)",
-      "city": "Carson",
-      "county": "Los Angeles",
-      "state": "CA",
-      "noticeDate": "2026-07-02",
-      "effectiveDate": "2026-09-15",
-      "employees": 7,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "DHL Supply Chain",
-      "normalized": "DHL SUPPLY CHAIN",
-      "city": "Fullerton",
-      "county": "Orange",
-      "state": "CA",
-      "noticeDate": "2026-07-02",
-      "effectiveDate": "2026-09-03",
-      "employees": 33,
-      "layoffType": "Closure Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Notions Marketing",
@@ -81140,6 +81105,42 @@
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
     },
     {
+      "employer": "Blue Diamond Growers",
+      "normalized": "BLUE DIAMOND GROWERS",
+      "city": "Sacramento",
+      "county": "Sacramento",
+      "state": "CA",
+      "noticeDate": "2026-07-02",
+      "effectiveDate": "2026-09-04",
+      "employees": 31,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Kingdom Animalia, LLC (Hourglass Cosmetics)",
+      "normalized": "KINGDOM ANIMALIA (HOURGLASS COSMETICS)",
+      "city": "Carson",
+      "county": "Los Angeles",
+      "state": "CA",
+      "noticeDate": "2026-07-02",
+      "effectiveDate": "2026-09-15",
+      "employees": 7,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "DHL Supply Chain",
+      "normalized": "DHL SUPPLY CHAIN",
+      "city": "Fullerton",
+      "county": "Orange",
+      "state": "CA",
+      "noticeDate": "2026-07-02",
+      "effectiveDate": "2026-09-03",
+      "employees": 33,
+      "layoffType": "Closure Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
       "employer": "Baker Hughes Company",
       "normalized": "BAKER HUGHES",
       "city": "Houston",
@@ -81150,18 +81151,6 @@
       "employees": 174,
       "layoffType": null,
       "sourceUrl": "https://data.texas.gov/d/8w53-c4f6"
-    },
-    {
-      "employer": "Chevron",
-      "normalized": "CHEVRON",
-      "city": "San Ramon",
-      "county": "Contra Costa",
-      "state": "CA",
-      "noticeDate": "2026-07-01",
-      "effectiveDate": "2026-09-01",
-      "employees": 180,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "T&amp;H Services LLC",
@@ -81186,6 +81175,18 @@
       "employees": 75,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Chevron",
+      "normalized": "CHEVRON",
+      "city": "San Ramon",
+      "county": "Contra Costa",
+      "state": "CA",
+      "noticeDate": "2026-07-01",
+      "effectiveDate": "2026-09-01",
+      "employees": 180,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "McDonald's Corporation",
@@ -81272,30 +81273,6 @@
       "sourceUrl": "https://www.nj.gov/labor/employer-services/warn/"
     },
     {
-      "employer": "Genentech, Inc.",
-      "normalized": "GENENTECH",
-      "city": "South San Francisco",
-      "county": "San Mateo",
-      "state": "CA",
-      "noticeDate": "2026-06-26",
-      "effectiveDate": "2026-07-29",
-      "employees": 103,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Conduent",
-      "normalized": "CONDUENT",
-      "city": "Cypress",
-      "county": "Orange",
-      "state": "CA",
-      "noticeDate": "2026-06-26",
-      "effectiveDate": "2026-08-28",
-      "employees": 51,
-      "layoffType": "Layoff Permanent",
-      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
       "employer": "Novartis",
       "normalized": "NOVARTIS",
       "city": "East Hanover",
@@ -81330,6 +81307,30 @@
       "employees": 108,
       "layoffType": "Permanent",
       "sourceUrl": "https://esd.wa.gov/about-employees/WARN"
+    },
+    {
+      "employer": "Genentech, Inc.",
+      "normalized": "GENENTECH",
+      "city": "South San Francisco",
+      "county": "San Mateo",
+      "state": "CA",
+      "noticeDate": "2026-06-26",
+      "effectiveDate": "2026-07-29",
+      "employees": 103,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
+    },
+    {
+      "employer": "Conduent",
+      "normalized": "CONDUENT",
+      "city": "Cypress",
+      "county": "Orange",
+      "state": "CA",
+      "noticeDate": "2026-06-26",
+      "effectiveDate": "2026-08-28",
+      "employees": 51,
+      "layoffType": "Layoff Permanent",
+      "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
     },
     {
       "employer": "Bungie, Inc/Sony Interactive Entertainment",
@@ -96392,6 +96393,18 @@
       "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
+      "employer": "Great Minds",
+      "normalized": "GREAT MINDS",
+      "city": "Richmond VA",
+      "county": null,
+      "state": "VA",
+      "noticeDate": "2023-11-03",
+      "effectiveDate": null,
+      "employees": 79,
+      "layoffType": "Layoff",
+      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
+    },
+    {
       "employer": "Merakey (3880 Marrow Ln.)",
       "normalized": "MERAKEY (3880 MARROW LN )",
       "city": "Chico",
@@ -96438,18 +96451,6 @@
       "employees": 17,
       "layoffType": "Layoff Permanent",
       "sourceUrl": "https://edd.ca.gov/en/jobs_and_training/Layoff_Services_WARN/"
-    },
-    {
-      "employer": "Great Minds",
-      "normalized": "GREAT MINDS",
-      "city": "Richmond VA",
-      "county": null,
-      "state": "VA",
-      "noticeDate": "2023-11-03",
-      "effectiveDate": null,
-      "employees": 79,
-      "layoffType": "Layoff",
-      "sourceUrl": "https://www.vec.virginia.gov/warn-notices"
     },
     {
       "employer": "Bristol Myers Squibb",
