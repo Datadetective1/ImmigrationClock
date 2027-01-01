@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T20:45:11.303Z",
-  "startedAt": "2026-12-31T20:45:08.976Z",
-  "finishedAt": "2026-12-31T20:45:11.303Z",
+  "generatedAt": "2027-01-01T18:40:03.779Z",
+  "startedAt": "2027-01-01T18:40:01.917Z",
+  "finishedAt": "2027-01-01T18:40:03.779Z",
   "ok": true,
   "errors": [],
   "note": "generatedAt is when this pipeline last ran. It is NOT a claim that the underlying datasets are real-time.",
@@ -10,7 +10,7 @@
     "value": 4,
     "period": "November 2026",
     "sourceUpdatedAt": "2026-11-01",
-    "fetchedAt": "2026-12-31T20:45:09.271Z",
+    "fetchedAt": "2027-01-01T18:40:02.204Z",
     "sourceName": "U.S. Bureau of Labor Statistics",
     "sourceUrl": "https://www.bls.gov/cps/",
     "note": "Seasonally adjusted national unemployment rate (LNS14000000)."
@@ -32,22 +32,22 @@
       "2026": 382490
     },
     "datasetUrl": "https://www.cbp.gov/sites/default/files/2026-12/nationwide-encounters-fy24-fy27-nov-aor.csv",
-    "fetchedAt": "2026-12-31T20:45:09.764Z",
+    "fetchedAt": "2027-01-01T18:40:02.554Z",
     "sourceName": "CBP Nationwide Encounters",
     "sourceUrl": "https://www.cbp.gov/newsroom/stats/nationwide-encounters",
-    "sourceUpdatedAt": "2026-12-31",
+    "sourceUpdatedAt": "2027-01-01",
     "note": "Nationwide encounters summed from CBP's published CSV. FY2027 is year-to-date through November 2026."
   },
   "warn": {
     "ok": true,
     "stale": false,
     "state": "TX",
-    "ytdYear": 2026,
-    "ytdTotal": 18446,
-    "ytdCount": 123,
-    "prevYear": 2025,
-    "prevTotal": 26606,
-    "prevCount": 287,
+    "ytdYear": 2027,
+    "ytdTotal": 0,
+    "ytdCount": 0,
+    "prevYear": 2026,
+    "prevTotal": 18446,
+    "prevCount": 123,
     "recent": [
       {
         "noticeDate": "2026-12-08",
@@ -163,12 +163,12 @@
         "count": 2
       }
     ],
-    "fetchedAt": "2026-12-31T20:45:10.916Z",
+    "fetchedAt": "2027-01-01T18:40:03.433Z",
     "sourceName": "Texas WARN Notices (Texas Workforce Commission)",
     "sourceUrl": "https://data.texas.gov/d/8w53-c4f6",
     "datasetUrl": "https://data.texas.gov/resource/8w53-c4f6.json",
-    "sourceUpdatedAt": "2026-12-31",
-    "note": "Texas WARN layoff notices via data.texas.gov. 2026 YTD: 18446 employees across 123 notices. Texas only — not national."
+    "sourceUpdatedAt": "2027-01-01",
+    "note": "Texas WARN layoff notices via data.texas.gov. 2027 YTD: 0 employees across 0 notices. Texas only — not national."
   },
   "eoir": {
     "ok": true,
@@ -242,7 +242,7 @@
       }
     ],
     "datasetUrl": "https://www.justice.gov/eoir/media/1344791/dl?inline",
-    "fetchedAt": "2026-12-31T20:45:11.303Z",
+    "fetchedAt": "2027-01-01T18:40:03.778Z",
     "sourceName": "EOIR Adjudication Statistics",
     "sourceUrl": "https://www.justice.gov/eoir/workload-and-adjudication-statistics",
     "sourceUpdatedAt": "2026-10-28",
@@ -256,7 +256,7 @@
       "feed": "BLS Public Data API",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-31T20:45:09.271Z",
+      "lastFetchedAt": "2027-01-01T18:40:02.204Z",
       "lastError": null
     },
     {
@@ -266,7 +266,7 @@
       "feed": "CBP Nationwide Encounters (CSV)",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-31T20:45:09.764Z",
+      "lastFetchedAt": "2027-01-01T18:40:02.554Z",
       "lastError": null
     },
     {
@@ -316,7 +316,7 @@
       "feed": "Texas via data.texas.gov (Socrata), TX only; other states curated",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-31T20:45:10.916Z",
+      "lastFetchedAt": "2027-01-01T18:40:03.433Z",
       "lastError": null
     },
     {
@@ -326,7 +326,7 @@
       "feed": "EOIR adjudication statistics (PDF table)",
       "auto": true,
       "status": "ok",
-      "lastFetchedAt": "2026-12-31T20:45:11.303Z",
+      "lastFetchedAt": "2027-01-01T18:40:03.778Z",
       "lastError": null
     }
   ]
