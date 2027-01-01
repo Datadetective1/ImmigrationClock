@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:48:46.626Z",
+  "updatedAt": "2027-01-01T01:48:28.405Z",
   "items": [
     {
       "id": "event:federal_register:2026-26468::breaking_change",
@@ -7081,6 +7081,16 @@
           "at": "2026-12-31T20:48:46.626Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2027-01-01T01:48:28.405Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2027-01-01T01:48:28.405Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
         }
       ]
     },
@@ -7695,6 +7705,16 @@
         },
         {
           "at": "2026-12-31T20:48:46.626Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2027-01-01T01:48:28.405Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2027-01-01T01:48:28.405Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
         }
@@ -8335,6 +8355,16 @@
         },
         {
           "at": "2026-12-31T20:48:46.626Z",
+          "status": "rejected",
+          "reason": "expired on 2026-10-18"
+        },
+        {
+          "at": "2027-01-01T01:48:28.405Z",
+          "status": "verified",
+          "reason": "re-entered the candidates"
+        },
+        {
+          "at": "2027-01-01T01:48:28.405Z",
           "status": "rejected",
           "reason": "expired on 2026-10-18"
         }
