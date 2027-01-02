@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:40:06.506Z",
+  "generatedAt": "2027-01-02T17:14:01.912Z",
   "coverageNote": "WARN notices from state data portals and biglocalnews/warn-scraper. Only the listed states are included, not a national total. Previously verified data retained for unavailable feeds: CA as of 2026-12-31.",
   "sourceName": "State WARN Act notices (state open-data portals)",
   "sourceUrl": "https://www.dol.gov/agencies/eta/layoffs/warn",
