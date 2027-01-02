@@ -47,6 +47,9 @@ const CANDIDATES: { row: Row; country: Chargeability; date: string }[] = [
   { row: "EB3", country: "china", date: "2022-06-01" },
   { row: "EB1", country: "india", date: "2023-06-01" },
   { row: "EB2", country: "india", date: "2014-06-01" },
+  // When earlier samples have been reached or give a single month, try later dates.
+  { row: "EB2", country: "china", date: "2023-01-01" },
+  { row: "EB3", country: "china", date: "2024-06-01" },
 ];
 
 function formatDay(iso: string): string {
